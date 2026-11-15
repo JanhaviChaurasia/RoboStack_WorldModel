@@ -90,9 +90,10 @@ def calibration(config, target=1):
 
 
 class RecoveryController:
-    def __init__(self, sim, target=1):
+    def __init__(self, sim, target=1, color="blue"):
         self.sim = sim
         self.target = target
+        self.color = color
         self.offset, self.opened, self.closed = calibration(
             sim.config, target
         )
@@ -148,7 +149,27 @@ class RecoveryController:
                 )
                 return True
 
+        wrist = self.sim.proprio()[:3].astype(float)
+        target = np.asarray(desired, dtype=float)
+
         print(f"  FAILED: {phase}", flush=True)
+        print("  final wrist:", wrist.round(5), flush=True)
+        print("  desired wrist:", target.round(5), flush=True)
+        print(
+            "  residual error (cm):",
+            (100 * (target - wrist)).round(3),
+            flush=True
+        )
+        print(
+            "  actuator wrist targets:",
+            self.sim.targets[:3].round(5),
+            flush=True
+        )
+        print(
+            "  simulator status:",
+            self.sim.status,
+            flush=True
+        )
         return False
 
     def triangulate_pixels(self, pixels):
@@ -169,7 +190,7 @@ class RecoveryController:
         detections = [
             [
                 d for d in components(
-                    color_masks(frames[c])["blue"]
+                    color_masks(frames[c])[self.color]
                 )
                 if 15 <= d["area"] <= 300
             ]
@@ -270,11 +291,48 @@ class RecoveryController:
         ]
 
         for name, desired, limits, budget, tolerance in stages:
-            if not self.move(
+            reached = self.move(
                 name, desired, self.opened,
                 limits, budget, tolerance
-            ):
-                return False
+            )
+
+            if not reached:
+                if name != "DESCEND" or self.color != "purple":
+                    return False
+
+                actual = self.sim.proprio()[:3].astype(float)
+                xy_error = float(np.linalg.norm(
+                    actual[:2] - desired[:2]
+                ))
+                z_error = float(actual[2] - desired[2])
+
+                # Experimental fallback for a tall purple box.
+                # Do not force the wrist further downward.
+                if not (
+                    xy_error < .006
+                    and .005 < z_error < .025
+                    and self.sim.status == "running"
+                ):
+                    return False
+
+                print(
+                    "[GRASP FALLBACK] Testing reachable height",
+                    flush=True
+                )
+                print(
+                    "[GRASP FALLBACK] Actual wrist:",
+                    actual.round(5),
+                    flush=True
+                )
+                print(
+                    "[GRASP FALLBACK] Z above target (cm):",
+                    round(100*z_error, 3),
+                    flush=True
+                )
+
+                # Use actual proprioception, not privileged
+                # object position, for the grasp command.
+                grasp = actual.copy()
 
         print("[RECOVERY] CLOSE", flush=True)
 
@@ -607,6 +665,109 @@ class RecoveryController:
         )
         return None
 
+
+    def nonterminal_withdraw(self):
+        """Replicate V2 finalization motion without ending episode.
+
+        Uses ordinary policy actions:
+          open + lift -> park -> settle
+
+        No privileged state is used to control the hand.
+        """
+        print(
+            "\\n========== NONTERMINAL WITHDRAW ==========",
+            flush=True
+        )
+
+        sim = self.sim
+
+        if sim.status != "running":
+            return False
+
+        retreat_xy = sim.proprio()[:2].astype(float)
+
+        lift = np.r_[
+            retreat_xy, .70, self.opened
+        ]
+        park = np.r_[
+            -.35, -.25, .70, self.opened
+        ]
+
+        # Match the bounded actuator motion used by
+        # MixedStackEnv.finalize_step().
+        lift_steps = int(np.ceil(np.max(
+            np.abs(lift - sim.targets) / sim.action_scale
+        ))) + 10
+
+        park_steps = int(np.ceil(np.max(
+            np.abs(park - lift) / sim.action_scale
+        ))) + 10
+
+        print(
+            "[WITHDRAW] lift_steps=", lift_steps,
+            "park_steps=", park_steps,
+            flush=True
+        )
+
+        def apply(desired):
+            if sim.status != "running":
+                return False
+
+            action = np.clip(
+                (desired - sim.targets) / sim.action_scale,
+                -1, 1
+            ).astype(np.float32)
+
+            sim.step(action)
+            self.steps += 1
+
+            return sim.status == "running"
+
+        for _ in range(lift_steps):
+            if not apply(lift):
+                return False
+
+        for _ in range(park_steps):
+            if not apply(park):
+                return False
+
+        # Match the 31-step hands-off verification window.
+        for _ in range(31):
+            if sim.status != "running":
+                return False
+
+            sim.step(np.zeros_like(
+                sim.action_scale, dtype=np.float32
+            ))
+            self.steps += 1
+
+        wrist = sim.proprio()[:3].astype(float)
+
+        park_error = float(np.max(
+            np.abs(wrist - park[:3])
+        ))
+
+        print(
+            "[WITHDRAW] Final wrist:",
+            wrist.round(5),
+            flush=True
+        )
+        print(
+            "[WITHDRAW] Park error (cm):",
+            round(100 * park_error, 3),
+            flush=True
+        )
+        print(
+            "[WITHDRAW] Episode status:",
+            sim.status,
+            flush=True
+        )
+
+        return (
+            sim.status == "running"
+            and park_error < .005
+        )
+
     def placement(self, estimate, rest_z):
         """Conservative visual lowering near the support."""
         print("\n========== PLACEMENT ==========", flush=True)
@@ -875,6 +1036,70 @@ def main(scene):
                             released
                         )
                         details["placement_reason"] = placement_reason
+
+                        # Perform terminal-equivalent withdrawal
+                        # without terminating the episode.
+                        withdrawn = controller.nonterminal_withdraw()
+                        details["nonterminal_withdraw_succeeded"] = bool(
+                            withdrawn
+                        )
+
+                        if withdrawn:
+                            # Evaluation-only diagnostic.
+                            # Never used to command the robot.
+                            provisional = sim.score(window=31)
+
+                            details["provisional_height_m"] = float(
+                                provisional["height_m"]
+                            )
+                            details["provisional_scored_objects"] = [
+                                int(i) for i in
+                                provisional["object_indices"]
+                            ]
+
+                            print(
+                                "\\n========== FIRST LAYER CHECK ==========",
+                                flush=True
+                            )
+                            print(
+                                "Episode still running:",
+                                sim.status == "running",
+                                flush=True
+                            )
+                            print(
+                                "Provisional stable height (m):",
+                                provisional["height_m"],
+                                flush=True
+                            )
+                            print(
+                                "Provisional scored objects:",
+                                provisional["object_indices"],
+                                flush=True
+                            )
+
+                        if withdrawn:
+                            from experiments.candidate_audit.two_phase import (
+                                snapshot
+                            )
+
+                            output = ROOT / "first_layer_running_snapshot.pt"
+
+                            torch.save({
+                                "config": sim.config,
+                                "sim": snapshot(sim),
+                                "scene": scene,
+                                "first_box": controller.target,
+                                "goal_xy": controller.goal.copy(),
+                                "stable_height_offline": float(
+                                    provisional["height_m"]
+                                ),
+                            }, output)
+
+                            print(
+                                "[SAVED] Running first-layer state:",
+                                output,
+                                flush=True
+                            )
 
                         record["result"] = "placement_attempted"
                         record["placement_reason"] = placement_reason
