@@ -1,0 +1,187 @@
+[
+  {
+    "scene": 100038,
+    "peak": 2,
+    "final": 2,
+    "success": false,
+    "goal_index": 7,
+    "steps": 1795,
+    "stage_steps": [
+      323,
+      884
+    ],
+    "recorded_steps": [
+      400,
+      1000
+    ]
+  },
+  {
+    "scene": 100057,
+    "peak": 1,
+    "final": 1,
+    "success": false,
+    "goal_index": 7,
+    "steps": 1795,
+    "stage_steps": [
+      311
+    ],
+    "recorded_steps": [
+      400,
+      1000
+    ]
+  },
+  {
+    "scene": 100069,
+    "peak": 1,
+    "final": 1,
+    "success": false,
+    "goal_index": 3,
+    "steps": 1795,
+    "stage_steps": [
+      234
+    ],
+    "recorded_steps": [
+      400,
+      1000
+    ]
+  },
+  {
+    "scene": 100072,
+    "peak": 1,
+    "final": 1,
+    "success": false,
+    "goal_index": 7,
+    "steps": 1795,
+    "stage_steps": [
+      329
+    ],
+    "recorded_steps": [
+      400,
+      1000
+    ]
+  },
+  {
+    "scene": 100078,
+    "peak": 2,
+    "final": 2,
+    "success": false,
+    "goal_index": 11,
+    "steps": 1795,
+    "stage_steps": [
+      317,
+      1437
+    ],
+    "recorded_steps": [
+      400,
+      1000
+    ]
+  },
+  {
+    "scene": 100087,
+    "peak": 2,
+    "final": 2,
+    "success": false,
+    "goal_index": 7,
+    "steps": 1795,
+    "stage_steps": [
+      312,
+      1179
+    ],
+    "recorded_steps": [
+      400,
+      1000
+    ]
+  },
+  {
+    "scene": 100102,
+    "peak": 3,
+    "final": 1,
+    "success": false,
+    "goal_index": 11,
+    "steps": 1795,
+    "stage_steps": [
+      262,
+      569,
+      1318
+    ],
+    "recorded_steps": [
+      400,
+      1000
+    ]
+  },
+  {
+    "scene": 100137,
+    "peak": 3,
+    "final": 1,
+    "success": false,
+    "goal_index": 12,
+    "steps": 1795,
+    "stage_steps": [
+      262,
+      625,
+      1025
+    ],
+    "recorded_steps": [
+      400,
+      1000
+    ]
+  },
+  {
+    "scene": 100145,
+    "peak": 1,
+    "final": 1,
+    "success": false,
+    "goal_index": 7,
+    "steps": 1795,
+    "stage_steps": [
+      327
+    ],
+    "recorded_steps": [
+      400,
+      1000
+    ]
+  },
+  {
+    "scene": 100164,
+    "peak": 0,
+    "final": 0,
+    "success": false,
+    "goal_index": 2,
+    "steps": 1795,
+    "stage_steps": [],
+    "recorded_steps": [
+      400,
+      1000
+    ]
+  },
+  {
+    "scene": 100166,
+    "peak": 1,
+    "final": 1,
+    "success": false,
+    "goal_index": 4,
+    "steps": 1795,
+    "stage_steps": [
+      351
+    ],
+    "recorded_steps": [
+      400,
+      1000
+    ]
+  },
+  {
+    "scene": 100169,
+    "peak": 1,
+    "final": 1,
+    "success": false,
+    "goal_index": 7,
+    "steps": 1795,
+    "stage_steps": [
+      332
+    ],
+    "recorded_steps": [
+      400,
+      1000
+    ]
+  }
+]

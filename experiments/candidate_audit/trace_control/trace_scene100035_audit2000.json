@@ -1,0 +1,2515 @@
+[
+  {
+    "step": 0,
+    "frame": "b1c0653a4dfbfc03",
+    "action": "6b7af9703601d3f3",
+    "goal": 0,
+    "selected_cost": 2.852102756500244
+  },
+  {
+    "step": 5,
+    "frame": "04685cdf6d29e233",
+    "action": "c4580c09d532a1f4",
+    "goal": 0,
+    "selected_cost": 0.5173348784446716
+  },
+  {
+    "step": 10,
+    "frame": "0ae9aae6b798e229",
+    "action": "c3f07e26452c6e51",
+    "goal": 0,
+    "selected_cost": 0.7432648539543152
+  },
+  {
+    "step": 15,
+    "frame": "e13e60917de6e4a0",
+    "action": "0ee9f400ff0e187e",
+    "goal": 0,
+    "selected_cost": 2.552501678466797
+  },
+  {
+    "step": 20,
+    "frame": "6819decb18120baa",
+    "action": "4e2113d641261222",
+    "goal": 0,
+    "selected_cost": 5.285345077514648
+  },
+  {
+    "step": 25,
+    "frame": "a3877bc8dfec4c2b",
+    "action": "ed2b7b29f7bbb261",
+    "goal": 0,
+    "selected_cost": 7.07820463180542
+  },
+  {
+    "step": 30,
+    "frame": "96b74fda4722951a",
+    "action": "167584a497a8caba",
+    "goal": 0,
+    "selected_cost": 8.477330207824707
+  },
+  {
+    "step": 35,
+    "frame": "fce9202a096e2116",
+    "action": "7b878f55a84f6727",
+    "goal": 0,
+    "selected_cost": 9.106155395507812
+  },
+  {
+    "step": 40,
+    "frame": "2cb96e0769833801",
+    "action": "7f2379cac71d8b20",
+    "goal": 0,
+    "selected_cost": 12.792917251586914
+  },
+  {
+    "step": 45,
+    "frame": "7072756a0af97a91",
+    "action": "e187babb2efe2c11",
+    "goal": 0,
+    "selected_cost": 15.747045516967773
+  },
+  {
+    "step": 50,
+    "frame": "f55939cef00502b1",
+    "action": "27bafb7080be0095",
+    "goal": 0,
+    "selected_cost": 19.260616302490234
+  },
+  {
+    "step": 55,
+    "frame": "f4c1493d842e8eeb",
+    "action": "ed4cbdd9b1ffa961",
+    "goal": 1,
+    "selected_cost": 6.732236862182617
+  },
+  {
+    "step": 60,
+    "frame": "f7dc32733b332876",
+    "action": "e2803f215f51fbbf",
+    "goal": 1,
+    "selected_cost": 3.4964518547058105
+  },
+  {
+    "step": 65,
+    "frame": "0908d6b41c540c6b",
+    "action": "2aab22304059175f",
+    "goal": 1,
+    "selected_cost": 0.955126166343689
+  },
+  {
+    "step": 70,
+    "frame": "c6e87aa343339a64",
+    "action": "fd3545a154c802c3",
+    "goal": 1,
+    "selected_cost": 0.38326895236968994
+  },
+  {
+    "step": 75,
+    "frame": "17d28a3192d16481",
+    "action": "228a17bb1a31c21c",
+    "goal": 1,
+    "selected_cost": 0.10288774967193604
+  },
+  {
+    "step": 80,
+    "frame": "bc8b600956a79be2",
+    "action": "12aec11c2d723889",
+    "goal": 1,
+    "selected_cost": 0.188604474067688
+  },
+  {
+    "step": 85,
+    "frame": "3629961a8e22c634",
+    "action": "25f9de0deadfc6c5",
+    "goal": 1,
+    "selected_cost": 0.36766862869262695
+  },
+  {
+    "step": 90,
+    "frame": "67152c12ea2f6224",
+    "action": "94de72c8084ebf93",
+    "goal": 1,
+    "selected_cost": 0.6038599610328674
+  },
+  {
+    "step": 95,
+    "frame": "9631d1e4a177c59f",
+    "action": "d7fe546c14d8ed81",
+    "goal": 1,
+    "selected_cost": 0.8862236142158508
+  },
+  {
+    "step": 100,
+    "frame": "191d946765eff224",
+    "action": "9d574307cdeb894c",
+    "goal": 1,
+    "selected_cost": 1.4415109157562256
+  },
+  {
+    "step": 105,
+    "frame": "2498a4019c82b790",
+    "action": "e4ad64fb9d0edeba",
+    "goal": 1,
+    "selected_cost": 2.103912830352783
+  },
+  {
+    "step": 110,
+    "frame": "de63fb0f5ea36b73",
+    "action": "4e1811363a06db6b",
+    "goal": 1,
+    "selected_cost": 2.7094674110412598
+  },
+  {
+    "step": 115,
+    "frame": "2a7e38168a32c13e",
+    "action": "95ad941477ddfd6f",
+    "goal": 1,
+    "selected_cost": 3.9100711345672607
+  },
+  {
+    "step": 120,
+    "frame": "44d70aaae584a646",
+    "action": "719b3e957d12c3e6",
+    "goal": 2,
+    "selected_cost": 9.086007118225098
+  },
+  {
+    "step": 125,
+    "frame": "d7ecc18cabc12f1b",
+    "action": "78c889485f8013c3",
+    "goal": 2,
+    "selected_cost": 7.311953067779541
+  },
+  {
+    "step": 130,
+    "frame": "201db8fbf7d523da",
+    "action": "1a769239b5ef6be4",
+    "goal": 2,
+    "selected_cost": 5.377162933349609
+  },
+  {
+    "step": 135,
+    "frame": "8e3f4bf9b8bf6fd2",
+    "action": "aee995868ba27575",
+    "goal": 2,
+    "selected_cost": 4.503879070281982
+  },
+  {
+    "step": 140,
+    "frame": "37d5a7f20aca9492",
+    "action": "05eeabdf942be825",
+    "goal": 2,
+    "selected_cost": 2.6249136924743652
+  },
+  {
+    "step": 145,
+    "frame": "5154d3f45053e4d5",
+    "action": "b0be97184fa9d0e0",
+    "goal": 2,
+    "selected_cost": 0.8890635967254639
+  },
+  {
+    "step": 150,
+    "frame": "1767437a56bdcfaf",
+    "action": "6824ea7e4faf8856",
+    "goal": 2,
+    "selected_cost": 0.2607024908065796
+  },
+  {
+    "step": 155,
+    "frame": "d5fefebea7eb816d",
+    "action": "94fa9611f91d4e8d",
+    "goal": 2,
+    "selected_cost": 0.14184769988059998
+  },
+  {
+    "step": 160,
+    "frame": "03c56281beb80393",
+    "action": "30467de4d2a2a50e",
+    "goal": 2,
+    "selected_cost": 0.6858255863189697
+  },
+  {
+    "step": 165,
+    "frame": "eab8e52c04691d47",
+    "action": "1446a05b88482b92",
+    "goal": 2,
+    "selected_cost": 2.569228172302246
+  },
+  {
+    "step": 170,
+    "frame": "b19e2c0dfa43e7d9",
+    "action": "709a14525130a64e",
+    "goal": 2,
+    "selected_cost": 9.135470390319824
+  },
+  {
+    "step": 175,
+    "frame": "e4c75e0afc3f9eaf",
+    "action": "482611b31b34c9b4",
+    "goal": 2,
+    "selected_cost": 32.622596740722656
+  },
+  {
+    "step": 180,
+    "frame": "a37e6aa87898d6aa",
+    "action": "6777014177b1f138",
+    "goal": 2,
+    "selected_cost": 42.454742431640625
+  },
+  {
+    "step": 185,
+    "frame": "3725b7d8b00e882c",
+    "action": "cf34069176092011",
+    "goal": 2,
+    "selected_cost": 44.03550720214844
+  },
+  {
+    "step": 190,
+    "frame": "32c980fe2d6caa59",
+    "action": "8a86e8e2b663b69a",
+    "goal": 2,
+    "selected_cost": 48.19671630859375
+  },
+  {
+    "step": 195,
+    "frame": "d78813dc5c7f3d06",
+    "action": "3f771c02b71207dc",
+    "goal": 2,
+    "selected_cost": 58.39403533935547
+  },
+  {
+    "step": 200,
+    "frame": "d195372071cbb3c5",
+    "action": "92f8348488cc20ce",
+    "goal": 2,
+    "selected_cost": 67.16899871826172
+  },
+  {
+    "step": 205,
+    "frame": "73618c35459996e4",
+    "action": "9dfcd5b3c864ee88",
+    "goal": 2,
+    "selected_cost": 72.12759399414062
+  },
+  {
+    "step": 210,
+    "frame": "88c981754ee82d77",
+    "action": "12ceb5f0940d47ff",
+    "goal": 3,
+    "selected_cost": 2.7758355140686035
+  },
+  {
+    "step": 215,
+    "frame": "8f45d8e97c5691a2",
+    "action": "aca099cc0a0e2492",
+    "goal": 3,
+    "selected_cost": 1.8342195749282837
+  },
+  {
+    "step": 220,
+    "frame": "4cc2321a206be78e",
+    "action": "9209331a585c40d6",
+    "goal": 3,
+    "selected_cost": 1.6842371225357056
+  },
+  {
+    "step": 225,
+    "frame": "4bb7c0c009332bb7",
+    "action": "6d23855a574e4cb1",
+    "goal": 3,
+    "selected_cost": 1.0496418476104736
+  },
+  {
+    "step": 230,
+    "frame": "59c0087b2a5a368d",
+    "action": "21a69e4ed83ea0a3",
+    "goal": 3,
+    "selected_cost": 0.7673234939575195
+  },
+  {
+    "step": 235,
+    "frame": "a79c8c50698144b1",
+    "action": "0b4208e71b6c588d",
+    "goal": 3,
+    "selected_cost": 0.6155036687850952
+  },
+  {
+    "step": 240,
+    "frame": "98f674aeffaf0782",
+    "action": "c223b3718aa1af1c",
+    "goal": 3,
+    "selected_cost": 9.37397575378418
+  },
+  {
+    "step": 245,
+    "frame": "5109545b510e2a8e",
+    "action": "cefd4954388ed505",
+    "goal": 3,
+    "selected_cost": 19.715618133544922
+  },
+  {
+    "step": 250,
+    "frame": "12ad508668a6dcdc",
+    "action": "485c29a95da0abcf",
+    "goal": 3,
+    "selected_cost": 27.840585708618164
+  },
+  {
+    "step": 255,
+    "frame": "3e4736aeda6d9b2e",
+    "action": "371dde433c885265",
+    "goal": 3,
+    "selected_cost": 31.44755744934082
+  },
+  {
+    "step": 260,
+    "frame": "5819109c9372f043",
+    "action": "f31647b70165743d",
+    "goal": 4,
+    "selected_cost": 27.8441219329834
+  },
+  {
+    "step": 265,
+    "frame": "90dae2163ce5866b",
+    "action": "b99fb06e1bf2a798",
+    "goal": 4,
+    "selected_cost": 20.024415969848633
+  },
+  {
+    "step": 270,
+    "frame": "de92e56df596d24e",
+    "action": "08abd989d1642411",
+    "goal": 4,
+    "selected_cost": 15.28587532043457
+  },
+  {
+    "step": 275,
+    "frame": "cb03980276fea651",
+    "action": "05dfe7d46c3b7106",
+    "goal": 4,
+    "selected_cost": 5.534735202789307
+  },
+  {
+    "step": 280,
+    "frame": "344d8b688ea325f9",
+    "action": "aaeb17c524a62125",
+    "goal": 4,
+    "selected_cost": 7.846184253692627
+  },
+  {
+    "step": 285,
+    "frame": "c281668b8c7a9670",
+    "action": "04e1b8e94e955436",
+    "goal": 4,
+    "selected_cost": 4.573142051696777
+  },
+  {
+    "step": 290,
+    "frame": "87b56c66deabde67",
+    "action": "1082d9ac33d9dff1",
+    "goal": 4,
+    "selected_cost": 2.6639764308929443
+  },
+  {
+    "step": 295,
+    "frame": "f155091293f60e35",
+    "action": "c6daf8f28466afd6",
+    "goal": 4,
+    "selected_cost": 1.1867883205413818
+  },
+  {
+    "step": 300,
+    "frame": "f41761a0394fa6a6",
+    "action": "00d31b244726db50",
+    "goal": 4,
+    "selected_cost": 0.20373421907424927
+  },
+  {
+    "step": 305,
+    "frame": "581ea7d0e435d1ce",
+    "action": "4f3aad238d6999b3",
+    "goal": 4,
+    "selected_cost": 0.616032600402832
+  },
+  {
+    "step": 310,
+    "frame": "565118a63ff5d4a9",
+    "action": "45f5e727922ac5d5",
+    "goal": 4,
+    "selected_cost": 2.045675039291382
+  },
+  {
+    "step": 315,
+    "frame": "88734e85e20d0f00",
+    "action": "28531d84038b6b33",
+    "goal": 4,
+    "selected_cost": 2.474224090576172
+  },
+  {
+    "step": 320,
+    "frame": "d3547f1056646679",
+    "action": "5095b9097c18d2f1",
+    "goal": 4,
+    "selected_cost": 2.8924407958984375
+  },
+  {
+    "step": 325,
+    "frame": "7d71837331a4f118",
+    "action": "65a379da25753055",
+    "goal": 4,
+    "selected_cost": 2.190868616104126
+  },
+  {
+    "step": 330,
+    "frame": "07e0fe5385939280",
+    "action": "04e94490b2681ffc",
+    "goal": 4,
+    "selected_cost": 14.024419784545898
+  },
+  {
+    "step": 335,
+    "frame": "0fa58398b1de7d79",
+    "action": "90229a16ddd336a0",
+    "goal": 5,
+    "selected_cost": 22.319805145263672
+  },
+  {
+    "step": 340,
+    "frame": "aa2063f88d071eb9",
+    "action": "96bcc9c4cf20fb75",
+    "goal": 5,
+    "selected_cost": 11.489313125610352
+  },
+  {
+    "step": 345,
+    "frame": "8f913f8811325598",
+    "action": "c93bca02ba20f56c",
+    "goal": 5,
+    "selected_cost": 5.1044535636901855
+  },
+  {
+    "step": 350,
+    "frame": "96dcd1566a20437f",
+    "action": "ba687c2262d75cb6",
+    "goal": 5,
+    "selected_cost": 4.865204811096191
+  },
+  {
+    "step": 355,
+    "frame": "f15c543340860e6f",
+    "action": "104c8ceffd85071c",
+    "goal": 5,
+    "selected_cost": 2.8876020908355713
+  },
+  {
+    "step": 360,
+    "frame": "1999d1a0dd35e70d",
+    "action": "fba92e5ccb2ba1b6",
+    "goal": 5,
+    "selected_cost": 3.3388051986694336
+  },
+  {
+    "step": 365,
+    "frame": "2fdd98a8a28d34b8",
+    "action": "7986a021187bb795",
+    "goal": 5,
+    "selected_cost": 2.1977529525756836
+  },
+  {
+    "step": 370,
+    "frame": "bb1b1730524ed027",
+    "action": "f5485183fcd865f5",
+    "goal": 5,
+    "selected_cost": 0.930416464805603
+  },
+  {
+    "step": 375,
+    "frame": "ea06b94f8b6bcfe6",
+    "action": "c7c1d715690cf264",
+    "goal": 5,
+    "selected_cost": 0.26245442032814026
+  },
+  {
+    "step": 380,
+    "frame": "54ba93e3151f9aec",
+    "action": "70972ec92ff987bb",
+    "goal": 5,
+    "selected_cost": 0.06849954277276993
+  },
+  {
+    "step": 385,
+    "frame": "919c08f885bf85ae",
+    "action": "0a6bf2030c985801",
+    "goal": 5,
+    "selected_cost": 0.2604575753211975
+  },
+  {
+    "step": 390,
+    "frame": "e9355c47a3573307",
+    "action": "03cc3d308b6877ec",
+    "goal": 5,
+    "selected_cost": 0.9678962826728821
+  },
+  {
+    "step": 395,
+    "frame": "8289b9cd2774c43a",
+    "action": "83f7ba2538583bab",
+    "goal": 5,
+    "selected_cost": 1.892543077468872
+  },
+  {
+    "step": 400,
+    "frame": "ce6963c9edca37fd",
+    "action": "376e5937aba79e0d",
+    "goal": 5,
+    "selected_cost": 3.6076889038085938
+  },
+  {
+    "step": 405,
+    "frame": "7e66b3f955197e47",
+    "action": "242af391911c5eca",
+    "goal": 5,
+    "selected_cost": 4.922454357147217
+  },
+  {
+    "step": 410,
+    "frame": "2e52a2561c5e32d2",
+    "action": "5d2041f0d6beb2c8",
+    "goal": 5,
+    "selected_cost": 7.23915958404541
+  },
+  {
+    "step": 415,
+    "frame": "cbedea3f6cb7a16e",
+    "action": "332a061d4dcfdba7",
+    "goal": 5,
+    "selected_cost": 7.784676551818848
+  },
+  {
+    "step": 420,
+    "frame": "2aab77a28e18bff4",
+    "action": "3a0dce2f1e736445",
+    "goal": 5,
+    "selected_cost": 11.07254409790039
+  },
+  {
+    "step": 425,
+    "frame": "6c0a20630f1395fc",
+    "action": "5659b36f335efc2f",
+    "goal": 5,
+    "selected_cost": 14.450489044189453
+  },
+  {
+    "step": 430,
+    "frame": "87542199f7c3236e",
+    "action": "2425c9e97caab850",
+    "goal": 5,
+    "selected_cost": 16.978349685668945
+  },
+  {
+    "step": 435,
+    "frame": "f96b1e6510764213",
+    "action": "d2b58f36a5e09dfb",
+    "goal": 6,
+    "selected_cost": 5.748085021972656
+  },
+  {
+    "step": 440,
+    "frame": "2c4ea537b61609fb",
+    "action": "a7530e4be51d51ec",
+    "goal": 6,
+    "selected_cost": 3.9233741760253906
+  },
+  {
+    "step": 445,
+    "frame": "be62917cbe9a1e5e",
+    "action": "2230dc92ebc6f031",
+    "goal": 6,
+    "selected_cost": 2.1353893280029297
+  },
+  {
+    "step": 450,
+    "frame": "2832384c0dd15917",
+    "action": "25e7fae8a493e324",
+    "goal": 6,
+    "selected_cost": 0.969821035861969
+  },
+  {
+    "step": 455,
+    "frame": "c211d7dc7f63b44e",
+    "action": "3065e5e6e5c9ba0a",
+    "goal": 6,
+    "selected_cost": 0.2814651131629944
+  },
+  {
+    "step": 460,
+    "frame": "64d4cc09ffc0e1c6",
+    "action": "ebaddb5983f87e89",
+    "goal": 6,
+    "selected_cost": 0.11825454235076904
+  },
+  {
+    "step": 465,
+    "frame": "1bbae5244000ce26",
+    "action": "d4c1a1fa711a5f40",
+    "goal": 6,
+    "selected_cost": 0.5308423042297363
+  },
+  {
+    "step": 470,
+    "frame": "331b477173b73be4",
+    "action": "954d6149f0104ed9",
+    "goal": 6,
+    "selected_cost": 0.777442216873169
+  },
+  {
+    "step": 475,
+    "frame": "be2d968ecef52c58",
+    "action": "89575ee4caa901b8",
+    "goal": 6,
+    "selected_cost": 1.2775309085845947
+  },
+  {
+    "step": 480,
+    "frame": "75a04e477f4c79a5",
+    "action": "481db92777df486e",
+    "goal": 6,
+    "selected_cost": 1.7557932138442993
+  },
+  {
+    "step": 485,
+    "frame": "e3b3b4f927389128",
+    "action": "3606c424af71ec5f",
+    "goal": 6,
+    "selected_cost": 2.489744186401367
+  },
+  {
+    "step": 490,
+    "frame": "5e21bf4b3e23bf92",
+    "action": "852a650ab45ab4a9",
+    "goal": 6,
+    "selected_cost": 3.293349266052246
+  },
+  {
+    "step": 495,
+    "frame": "b007e298c449b495",
+    "action": "e49d2a6248a20ca0",
+    "goal": 6,
+    "selected_cost": 4.992937088012695
+  },
+  {
+    "step": 500,
+    "frame": "26f75e59b069f003",
+    "action": "a3f5ea8953178035",
+    "goal": 6,
+    "selected_cost": 4.590025424957275
+  },
+  {
+    "step": 505,
+    "frame": "8c00942044381c61",
+    "action": "b76bc8b5650a9078",
+    "goal": 7,
+    "selected_cost": 31.18196678161621
+  },
+  {
+    "step": 510,
+    "frame": "a9880691d97d7125",
+    "action": "94ea920ca4abb20d",
+    "goal": 7,
+    "selected_cost": 33.47425842285156
+  },
+  {
+    "step": 515,
+    "frame": "8a2af3a74bf8e2ed",
+    "action": "3b35656f73764822",
+    "goal": 7,
+    "selected_cost": 31.678646087646484
+  },
+  {
+    "step": 520,
+    "frame": "b56fb82ca95809cc",
+    "action": "5c263fe06ea44359",
+    "goal": 7,
+    "selected_cost": 27.313058853149414
+  },
+  {
+    "step": 525,
+    "frame": "e9dd2d3a42975f06",
+    "action": "a47a34d3d3c82fd7",
+    "goal": 7,
+    "selected_cost": 15.876551628112793
+  },
+  {
+    "step": 530,
+    "frame": "fdc3c9533b5ff437",
+    "action": "055b200f733a9aaf",
+    "goal": 7,
+    "selected_cost": 14.614072799682617
+  },
+  {
+    "step": 535,
+    "frame": "e1378bb946ef33d0",
+    "action": "2099238d8c92466c",
+    "goal": 7,
+    "selected_cost": 0.7461493015289307
+  },
+  {
+    "step": 540,
+    "frame": "7be3b0ae4a441759",
+    "action": "255277f50bd74776",
+    "goal": 7,
+    "selected_cost": 0.3076830208301544
+  },
+  {
+    "step": 545,
+    "frame": "e7df0dbec262b34f",
+    "action": "b396ac63322e3dde",
+    "goal": 7,
+    "selected_cost": 0.3117755651473999
+  },
+  {
+    "step": 550,
+    "frame": "57eca7dbe37b7921",
+    "action": "9f26ed5a079aa308",
+    "goal": 7,
+    "selected_cost": 0.8660016655921936
+  },
+  {
+    "step": 555,
+    "frame": "1c96c5877e4fc680",
+    "action": "e78478c388c175c0",
+    "goal": 7,
+    "selected_cost": 9.820121765136719
+  },
+  {
+    "step": 560,
+    "frame": "b19534cfc1dfe86a",
+    "action": "0247c669d02c970b",
+    "goal": 7,
+    "selected_cost": 26.585529327392578
+  },
+  {
+    "step": 565,
+    "frame": "3bcc60d5e86f82f3",
+    "action": "2547c052aeae0f9b",
+    "goal": 7,
+    "selected_cost": 25.392316818237305
+  },
+  {
+    "step": 570,
+    "frame": "53e29a5b1b0cfdf1",
+    "action": "38fa184a3b7112ab",
+    "goal": 7,
+    "selected_cost": 24.152008056640625
+  },
+  {
+    "step": 575,
+    "frame": "3d9dd669c1e583a9",
+    "action": "0ca13561cb38aabc",
+    "goal": 7,
+    "selected_cost": 19.70518684387207
+  },
+  {
+    "step": 580,
+    "frame": "c0879871d947fb4a",
+    "action": "94c1cf098eaa7134",
+    "goal": 7,
+    "selected_cost": 18.427244186401367
+  },
+  {
+    "step": 585,
+    "frame": "a4ebc70a86918e31",
+    "action": "89a98536d04189a2",
+    "goal": 7,
+    "selected_cost": 12.322317123413086
+  },
+  {
+    "step": 590,
+    "frame": "f2203dd6c2c6ca33",
+    "action": "2c4d8c3de49632b5",
+    "goal": 7,
+    "selected_cost": 15.337114334106445
+  },
+  {
+    "step": 595,
+    "frame": "d0e7ba50c6e8471d",
+    "action": "004b9bcd3b737ba4",
+    "goal": 7,
+    "selected_cost": 14.824216842651367
+  },
+  {
+    "step": 600,
+    "frame": "22e002198d256305",
+    "action": "7766fbde18fcf0ca",
+    "goal": 7,
+    "selected_cost": 24.29045867919922
+  },
+  {
+    "step": 605,
+    "frame": "d582096e0aebad4d",
+    "action": "a2dc5cc29f879206",
+    "goal": 7,
+    "selected_cost": 19.700021743774414
+  },
+  {
+    "step": 610,
+    "frame": "929966704c60af23",
+    "action": "f811736398d5d3b7",
+    "goal": 7,
+    "selected_cost": 26.72924041748047
+  },
+  {
+    "step": 615,
+    "frame": "049b06d4c04a1b7e",
+    "action": "38b2ccecb9af0fe3",
+    "goal": 7,
+    "selected_cost": 31.428924560546875
+  },
+  {
+    "step": 620,
+    "frame": "5448295f0f203872",
+    "action": "bc638432a224d71c",
+    "goal": 8,
+    "selected_cost": 1.7106902599334717
+  },
+  {
+    "step": 625,
+    "frame": "5c9705724b3fdca9",
+    "action": "4874739910a25516",
+    "goal": 8,
+    "selected_cost": 10.779279708862305
+  },
+  {
+    "step": 630,
+    "frame": "a7dd78ab5254dab2",
+    "action": "f8a7775ae1d64b4b",
+    "goal": 8,
+    "selected_cost": 16.360340118408203
+  },
+  {
+    "step": 635,
+    "frame": "72dc2ffc4f9437d4",
+    "action": "87996753aa8503a6",
+    "goal": 8,
+    "selected_cost": 2.8371596336364746
+  },
+  {
+    "step": 640,
+    "frame": "c62657e749c90dc0",
+    "action": "63a96af2101c27d0",
+    "goal": 8,
+    "selected_cost": 4.558142185211182
+  },
+  {
+    "step": 645,
+    "frame": "c0cb47fe50e94f4a",
+    "action": "d6eddd4c12b09841",
+    "goal": 8,
+    "selected_cost": 4.75556755065918
+  },
+  {
+    "step": 650,
+    "frame": "8ca738ae32cc2a93",
+    "action": "7485793939b1a17a",
+    "goal": 8,
+    "selected_cost": 16.354084014892578
+  },
+  {
+    "step": 655,
+    "frame": "5647e84778907ed1",
+    "action": "e13ed95b236120df",
+    "goal": 8,
+    "selected_cost": 12.200752258300781
+  },
+  {
+    "step": 660,
+    "frame": "d48cb378ff34a689",
+    "action": "b74b5cb8b3ab7133",
+    "goal": 8,
+    "selected_cost": 11.761368751525879
+  },
+  {
+    "step": 665,
+    "frame": "0c1707e793d650dc",
+    "action": "84b7ea01f59255d6",
+    "goal": 8,
+    "selected_cost": 8.294278144836426
+  },
+  {
+    "step": 670,
+    "frame": "1e4e6f767d2d3e95",
+    "action": "34ee810e2084ebf6",
+    "goal": 8,
+    "selected_cost": 7.742687225341797
+  },
+  {
+    "step": 675,
+    "frame": "51a3561b279b05e3",
+    "action": "6e0a6fc3dd0198b3",
+    "goal": 8,
+    "selected_cost": 3.4101762771606445
+  },
+  {
+    "step": 680,
+    "frame": "c5f73db22da11240",
+    "action": "2591f7890f8ac9c7",
+    "goal": 8,
+    "selected_cost": 10.306570053100586
+  },
+  {
+    "step": 685,
+    "frame": "d2add5f85cd9eb1e",
+    "action": "bf150d794cdda415",
+    "goal": 8,
+    "selected_cost": 5.54581356048584
+  },
+  {
+    "step": 690,
+    "frame": "a2ab65bbbc86533e",
+    "action": "9cab983535c5d6b3",
+    "goal": 8,
+    "selected_cost": 11.829448699951172
+  },
+  {
+    "step": 695,
+    "frame": "419d6afc99773116",
+    "action": "8e41d264401ef21d",
+    "goal": 8,
+    "selected_cost": 15.906951904296875
+  },
+  {
+    "step": 700,
+    "frame": "7380de81162e30d7",
+    "action": "d42149d7cc9f9ee8",
+    "goal": 8,
+    "selected_cost": 19.70644760131836
+  },
+  {
+    "step": 705,
+    "frame": "68359f405002c35d",
+    "action": "279eeaa6fb3f96b5",
+    "goal": 8,
+    "selected_cost": 24.189132690429688
+  },
+  {
+    "step": 710,
+    "frame": "44cad108fd670eb2",
+    "action": "d5705949e6f7da1c",
+    "goal": 8,
+    "selected_cost": 27.72764778137207
+  },
+  {
+    "step": 715,
+    "frame": "ac688daeeea0cf57",
+    "action": "5a11f3497773cb37",
+    "goal": 8,
+    "selected_cost": 31.472139358520508
+  },
+  {
+    "step": 720,
+    "frame": "ae4a14221257e8c4",
+    "action": "0131bac0dfe3b6c4",
+    "goal": 8,
+    "selected_cost": 32.98447799682617
+  },
+  {
+    "step": 725,
+    "frame": "900c00bef3cc9b86",
+    "action": "bf57e3ee1bf03ce4",
+    "goal": 8,
+    "selected_cost": 37.5524787902832
+  },
+  {
+    "step": 730,
+    "frame": "8d3d8606e4440ee4",
+    "action": "fb3a12287e18656f",
+    "goal": 9,
+    "selected_cost": 23.543827056884766
+  },
+  {
+    "step": 735,
+    "frame": "390b62f1ea7b6b10",
+    "action": "d0681349e188c71e",
+    "goal": 9,
+    "selected_cost": 11.62283706665039
+  },
+  {
+    "step": 740,
+    "frame": "7de11269b127895f",
+    "action": "6168a09e9876336a",
+    "goal": 9,
+    "selected_cost": 8.576478958129883
+  },
+  {
+    "step": 745,
+    "frame": "1e35da3873a824a5",
+    "action": "e3066a72eca7c09d",
+    "goal": 9,
+    "selected_cost": 7.006462574005127
+  },
+  {
+    "step": 750,
+    "frame": "e27c5f1971a87ca8",
+    "action": "638e45a8fd5f491f",
+    "goal": 9,
+    "selected_cost": 7.875817775726318
+  },
+  {
+    "step": 755,
+    "frame": "2831e35d87632718",
+    "action": "172afd92f3ae1339",
+    "goal": 9,
+    "selected_cost": 8.644729614257812
+  },
+  {
+    "step": 760,
+    "frame": "d6e475857995c6bf",
+    "action": "ede9fac37c264b40",
+    "goal": 9,
+    "selected_cost": 10.199620246887207
+  },
+  {
+    "step": 765,
+    "frame": "d01d59fefee80245",
+    "action": "078d3c7b76e7eb26",
+    "goal": 9,
+    "selected_cost": 10.811590194702148
+  },
+  {
+    "step": 770,
+    "frame": "1246fe348d9c0177",
+    "action": "7d8c2d696f494fd0",
+    "goal": 9,
+    "selected_cost": 17.243812561035156
+  },
+  {
+    "step": 775,
+    "frame": "4e88f4bdcdb90fb2",
+    "action": "928dbb0b7889dadb",
+    "goal": 9,
+    "selected_cost": 18.577877044677734
+  },
+  {
+    "step": 780,
+    "frame": "44e7198d21706003",
+    "action": "d559917439151b18",
+    "goal": 9,
+    "selected_cost": 20.72066307067871
+  },
+  {
+    "step": 785,
+    "frame": "38775923dbf2c140",
+    "action": "151cdb75c3b56476",
+    "goal": 9,
+    "selected_cost": 14.105865478515625
+  },
+  {
+    "step": 790,
+    "frame": "bf36838ff9553516",
+    "action": "ce8bdb9685985527",
+    "goal": 9,
+    "selected_cost": 34.28020095825195
+  },
+  {
+    "step": 795,
+    "frame": "a793e3c90ba10b34",
+    "action": "5f0374dc244d3cf5",
+    "goal": 9,
+    "selected_cost": 49.04345703125
+  },
+  {
+    "step": 800,
+    "frame": "061ef55f50f2efa8",
+    "action": "33fd8ef93d9404f7",
+    "goal": 9,
+    "selected_cost": 42.09117889404297
+  },
+  {
+    "step": 805,
+    "frame": "3f5c515bfcbbd200",
+    "action": "a2b9ae632cc2c873",
+    "goal": 9,
+    "selected_cost": 37.3299560546875
+  },
+  {
+    "step": 810,
+    "frame": "bd3aa8f5405a0a0a",
+    "action": "2d3a46d955838e39",
+    "goal": 9,
+    "selected_cost": 49.892784118652344
+  },
+  {
+    "step": 815,
+    "frame": "20bf078d4b41843f",
+    "action": "6f68fa506b5bde3e",
+    "goal": 10,
+    "selected_cost": 14.61756706237793
+  },
+  {
+    "step": 820,
+    "frame": "1243131ff24fec10",
+    "action": "28ee3970ecabd2d5",
+    "goal": 10,
+    "selected_cost": 11.472824096679688
+  },
+  {
+    "step": 825,
+    "frame": "fb8483f6db22e8e7",
+    "action": "0ab8e8eb52673956",
+    "goal": 10,
+    "selected_cost": 11.870899200439453
+  },
+  {
+    "step": 830,
+    "frame": "a51d5f2be26be520",
+    "action": "48091e53cd4aa9c3",
+    "goal": 10,
+    "selected_cost": 7.293492317199707
+  },
+  {
+    "step": 835,
+    "frame": "ff5f443be206cd4b",
+    "action": "260b234560c20bd3",
+    "goal": 10,
+    "selected_cost": 8.938395500183105
+  },
+  {
+    "step": 840,
+    "frame": "fa69e3ef0a2df2bd",
+    "action": "eae43bb3197be18e",
+    "goal": 10,
+    "selected_cost": 8.363211631774902
+  },
+  {
+    "step": 845,
+    "frame": "1792a522a84969f0",
+    "action": "fa17410a823d0e60",
+    "goal": 10,
+    "selected_cost": 8.386428833007812
+  },
+  {
+    "step": 850,
+    "frame": "578a9faad25b4d2b",
+    "action": "8900950498431aef",
+    "goal": 10,
+    "selected_cost": 40.275184631347656
+  },
+  {
+    "step": 855,
+    "frame": "ff9028b7cb06cfaf",
+    "action": "90e3b39b1976fd44",
+    "goal": 10,
+    "selected_cost": 9.982183456420898
+  },
+  {
+    "step": 860,
+    "frame": "0ca7121f133e69c2",
+    "action": "2d7702032fc39f0c",
+    "goal": 10,
+    "selected_cost": 11.457462310791016
+  },
+  {
+    "step": 865,
+    "frame": "0acf29004b76db4f",
+    "action": "314d9e7b63fbf120",
+    "goal": 10,
+    "selected_cost": 13.241963386535645
+  },
+  {
+    "step": 870,
+    "frame": "94f45bd95d30f533",
+    "action": "21c4dac00570221b",
+    "goal": 10,
+    "selected_cost": 6.345589637756348
+  },
+  {
+    "step": 875,
+    "frame": "b28cdf9e9d732b08",
+    "action": "955f21bc0800022c",
+    "goal": 10,
+    "selected_cost": 17.6198787689209
+  },
+  {
+    "step": 880,
+    "frame": "51554c5d3b1a52c9",
+    "action": "16dd83509954872a",
+    "goal": 10,
+    "selected_cost": 18.952106475830078
+  },
+  {
+    "step": 885,
+    "frame": "6e694276f9be2a8b",
+    "action": "a689438eb1af0dc9",
+    "goal": 10,
+    "selected_cost": 21.309288024902344
+  },
+  {
+    "step": 890,
+    "frame": "cfdba40dfffa574d",
+    "action": "433985dcc4c8ee18",
+    "goal": 10,
+    "selected_cost": 23.784835815429688
+  },
+  {
+    "step": 895,
+    "frame": "cb3a6f59471bbcd2",
+    "action": "773094f63d4aa5b4",
+    "goal": 10,
+    "selected_cost": 23.048866271972656
+  },
+  {
+    "step": 900,
+    "frame": "673f3241cb5a4ab9",
+    "action": "a5d41cca2e7b81c8",
+    "goal": 10,
+    "selected_cost": 24.13191795349121
+  },
+  {
+    "step": 905,
+    "frame": "281a9b60aeb9ad30",
+    "action": "cae853ad240d94ac",
+    "goal": 10,
+    "selected_cost": 24.084060668945312
+  },
+  {
+    "step": 910,
+    "frame": "2d3950e6e4565e1e",
+    "action": "5362af0361442807",
+    "goal": 11,
+    "selected_cost": 18.242080688476562
+  },
+  {
+    "step": 915,
+    "frame": "159f7318edd380e6",
+    "action": "020a0f321b3812a5",
+    "goal": 11,
+    "selected_cost": 18.46063995361328
+  },
+  {
+    "step": 920,
+    "frame": "0e92844b4015695a",
+    "action": "608908a62056c086",
+    "goal": 11,
+    "selected_cost": 16.462753295898438
+  },
+  {
+    "step": 925,
+    "frame": "125d379e5bdecb3d",
+    "action": "49d15884fb7b5eb3",
+    "goal": 11,
+    "selected_cost": 16.98255157470703
+  },
+  {
+    "step": 930,
+    "frame": "74100e3125d21c9f",
+    "action": "e528be5b630a005e",
+    "goal": 11,
+    "selected_cost": 16.491634368896484
+  },
+  {
+    "step": 935,
+    "frame": "759f8e8241d165ed",
+    "action": "da7a784ee6f7a193",
+    "goal": 11,
+    "selected_cost": 12.353836059570312
+  },
+  {
+    "step": 940,
+    "frame": "fba550c33dbb1ceb",
+    "action": "9101c23d4f21cb8d",
+    "goal": 11,
+    "selected_cost": 15.591817855834961
+  },
+  {
+    "step": 945,
+    "frame": "a8035a70d2fda388",
+    "action": "569e451c086b70a8",
+    "goal": 11,
+    "selected_cost": 12.022198677062988
+  },
+  {
+    "step": 950,
+    "frame": "7e01aa19b4fdeba8",
+    "action": "63bf7a7e80cb9eb2",
+    "goal": 11,
+    "selected_cost": 12.031368255615234
+  },
+  {
+    "step": 955,
+    "frame": "bd0724f765b2c717",
+    "action": "a72edc41ac7425dd",
+    "goal": 11,
+    "selected_cost": 10.140016555786133
+  },
+  {
+    "step": 960,
+    "frame": "84f346ec9f87bea5",
+    "action": "d749df6220b5bb13",
+    "goal": 11,
+    "selected_cost": 10.393074989318848
+  },
+  {
+    "step": 965,
+    "frame": "8ae1ac2b7941e08a",
+    "action": "ce035076210b840f",
+    "goal": 11,
+    "selected_cost": 8.892644882202148
+  },
+  {
+    "step": 970,
+    "frame": "260e2bf246c652ea",
+    "action": "5fda31f699820b67",
+    "goal": 11,
+    "selected_cost": 9.811211585998535
+  },
+  {
+    "step": 975,
+    "frame": "7db0ba7f9918669f",
+    "action": "ab2fbf1b5b10f56b",
+    "goal": 11,
+    "selected_cost": 20.56337547302246
+  },
+  {
+    "step": 980,
+    "frame": "dc00a1183ccbc548",
+    "action": "93f05ed4d817b1fa",
+    "goal": 11,
+    "selected_cost": 16.729290008544922
+  },
+  {
+    "step": 985,
+    "frame": "0a8574627bcb4f34",
+    "action": "86fe1c365a8e41bb",
+    "goal": 11,
+    "selected_cost": 12.5139799118042
+  },
+  {
+    "step": 990,
+    "frame": "aeebdf897b36869c",
+    "action": "e90a404a72db4a14",
+    "goal": 11,
+    "selected_cost": 12.691020011901855
+  },
+  {
+    "step": 995,
+    "frame": "e542a76b455961ee",
+    "action": "aeed760b26ce6e2f",
+    "goal": 11,
+    "selected_cost": 14.294303894042969
+  },
+  {
+    "step": 1000,
+    "frame": "c8fb25e959528356",
+    "action": "438b7b0055e4c122",
+    "goal": 11,
+    "selected_cost": 22.862123489379883
+  },
+  {
+    "step": 1005,
+    "frame": "84ae1ee05345f9c0",
+    "action": "307c1b44c11b420d",
+    "goal": 11,
+    "selected_cost": 24.727397918701172
+  },
+  {
+    "step": 1010,
+    "frame": "936209ee82889447",
+    "action": "eef006a4ec81ff6a",
+    "goal": 11,
+    "selected_cost": 26.67470359802246
+  },
+  {
+    "step": 1015,
+    "frame": "f9f2c4418e881413",
+    "action": "fedf6996e2095b91",
+    "goal": 11,
+    "selected_cost": 25.440414428710938
+  },
+  {
+    "step": 1020,
+    "frame": "b08437aa896ccf91",
+    "action": "cadad2da0e4b7e52",
+    "goal": 11,
+    "selected_cost": 36.04206848144531
+  },
+  {
+    "step": 1025,
+    "frame": "b12b3ec8026fdbd4",
+    "action": "6896d5ad654832d2",
+    "goal": 11,
+    "selected_cost": 35.271060943603516
+  },
+  {
+    "step": 1030,
+    "frame": "9967a4527b21cc04",
+    "action": "d3f8f0afa3a937fd",
+    "goal": 11,
+    "selected_cost": 49.899879455566406
+  },
+  {
+    "step": 1035,
+    "frame": "e43ab35810b03624",
+    "action": "2984f4443a4d32af",
+    "goal": 11,
+    "selected_cost": 38.54656219482422
+  },
+  {
+    "step": 1040,
+    "frame": "60c6bee648ba8e1c",
+    "action": "1096ca6f032a6347",
+    "goal": 11,
+    "selected_cost": 36.39025115966797
+  },
+  {
+    "step": 1045,
+    "frame": "73c5a34aa3d22ef3",
+    "action": "48dada3c16e56bee",
+    "goal": 11,
+    "selected_cost": 43.32158660888672
+  },
+  {
+    "step": 1050,
+    "frame": "97b8ac0ba2af920f",
+    "action": "aa41c2aeec6d8d35",
+    "goal": 11,
+    "selected_cost": 38.775482177734375
+  },
+  {
+    "step": 1055,
+    "frame": "b9c153631d32dd0b",
+    "action": "7ebae1725faa2284",
+    "goal": 11,
+    "selected_cost": 34.99015808105469
+  },
+  {
+    "step": 1060,
+    "frame": "1317f83872a7252b",
+    "action": "7fff34a20f6f2fe1",
+    "goal": 11,
+    "selected_cost": 37.998451232910156
+  },
+  {
+    "step": 1065,
+    "frame": "383938a546c6d274",
+    "action": "bf5c11f4d369b90b",
+    "goal": 11,
+    "selected_cost": 47.9991455078125
+  },
+  {
+    "step": 1070,
+    "frame": "50d30787b8a49f42",
+    "action": "38f8983737073b98",
+    "goal": 11,
+    "selected_cost": 43.83845138549805
+  },
+  {
+    "step": 1075,
+    "frame": "1e3b094f8467f6ef",
+    "action": "e10b51e2a08d3d3f",
+    "goal": 11,
+    "selected_cost": 43.86652755737305
+  },
+  {
+    "step": 1080,
+    "frame": "ad8687c0ef99ea26",
+    "action": "c43ca43b46e71aa5",
+    "goal": 11,
+    "selected_cost": 39.677467346191406
+  },
+  {
+    "step": 1085,
+    "frame": "ac8e43c33c938d81",
+    "action": "53cdc8157dfdc8af",
+    "goal": 11,
+    "selected_cost": 35.62898254394531
+  },
+  {
+    "step": 1090,
+    "frame": "937c4ce7a7ed5620",
+    "action": "523eeaab991ce5aa",
+    "goal": 11,
+    "selected_cost": 47.73239517211914
+  },
+  {
+    "step": 1095,
+    "frame": "52a106f66b72c761",
+    "action": "814dd97d7b1e9d2a",
+    "goal": 11,
+    "selected_cost": 82.26129150390625
+  },
+  {
+    "step": 1100,
+    "frame": "fc4dcbd6eaa874e1",
+    "action": "6f8fda54a5587d98",
+    "goal": 11,
+    "selected_cost": 96.88460540771484
+  },
+  {
+    "step": 1105,
+    "frame": "7cd0f5c060326192",
+    "action": "9e1b08c9384dae28",
+    "goal": 11,
+    "selected_cost": 104.44364929199219
+  },
+  {
+    "step": 1110,
+    "frame": "40f2c8af9d5e0f1e",
+    "action": "d04ab29d31ded0e4",
+    "goal": 11,
+    "selected_cost": 66.18562316894531
+  },
+  {
+    "step": 1115,
+    "frame": "d848fc35222bc362",
+    "action": "38afae387d3715ff",
+    "goal": 11,
+    "selected_cost": 95.564208984375
+  },
+  {
+    "step": 1120,
+    "frame": "ca72fb177714e7ee",
+    "action": "ef44bafb27ebb6d8",
+    "goal": 11,
+    "selected_cost": 88.75749206542969
+  },
+  {
+    "step": 1125,
+    "frame": "7c4325212a787ffe",
+    "action": "fe6070a9b76b4d29",
+    "goal": 11,
+    "selected_cost": 87.44939422607422
+  },
+  {
+    "step": 1130,
+    "frame": "508d74b5b3ab8c85",
+    "action": "44885c013ccf4dde",
+    "goal": 11,
+    "selected_cost": 95.79933166503906
+  },
+  {
+    "step": 1135,
+    "frame": "c92f0755d9e39448",
+    "action": "0665644d93872146",
+    "goal": 11,
+    "selected_cost": 96.10564422607422
+  },
+  {
+    "step": 1140,
+    "frame": "6b1f27cf6c129e32",
+    "action": "f90431bd1134bf97",
+    "goal": 11,
+    "selected_cost": 99.466796875
+  },
+  {
+    "step": 1145,
+    "frame": "49a4577908394140",
+    "action": "ce56686731b98193",
+    "goal": 11,
+    "selected_cost": 99.4445571899414
+  },
+  {
+    "step": 1150,
+    "frame": "e5811e7e5b405fd6",
+    "action": "f3b9f013905b383a",
+    "goal": 11,
+    "selected_cost": 82.95358276367188
+  },
+  {
+    "step": 1155,
+    "frame": "bd65077c3344d025",
+    "action": "955586e694da7390",
+    "goal": 11,
+    "selected_cost": 82.01466369628906
+  },
+  {
+    "step": 1160,
+    "frame": "b7fd704b8954ae94",
+    "action": "31e19b6b48b6c842",
+    "goal": 11,
+    "selected_cost": 82.93647766113281
+  },
+  {
+    "step": 1165,
+    "frame": "dfdd3691dbf40e0e",
+    "action": "2418efc11deffea7",
+    "goal": 11,
+    "selected_cost": 84.09320068359375
+  },
+  {
+    "step": 1170,
+    "frame": "b1fa7f866c0ddaeb",
+    "action": "388026fa66727bed",
+    "goal": 11,
+    "selected_cost": 84.73999786376953
+  },
+  {
+    "step": 1175,
+    "frame": "c42013d506d4bae9",
+    "action": "8aedabaea7056ad2",
+    "goal": 11,
+    "selected_cost": 84.62974548339844
+  },
+  {
+    "step": 1180,
+    "frame": "147f9887afdd4846",
+    "action": "23e02d0981c18baa",
+    "goal": 11,
+    "selected_cost": 83.33027648925781
+  },
+  {
+    "step": 1185,
+    "frame": "bec3c52d7ff72bec",
+    "action": "386a2f273b69d241",
+    "goal": 11,
+    "selected_cost": 81.85209655761719
+  },
+  {
+    "step": 1190,
+    "frame": "030000682a10f801",
+    "action": "5bd4561a64b050ec",
+    "goal": 11,
+    "selected_cost": 83.52364349365234
+  },
+  {
+    "step": 1195,
+    "frame": "d1b3a8d4cb3c4ca8",
+    "action": "e80e92efd71e91e3",
+    "goal": 11,
+    "selected_cost": 84.64887237548828
+  },
+  {
+    "step": 1200,
+    "frame": "702196ebf9472d9d",
+    "action": "0eaa53be4f04557c",
+    "goal": 11,
+    "selected_cost": 86.38467407226562
+  },
+  {
+    "step": 1205,
+    "frame": "99c5cdfb1743447a",
+    "action": "0c9db902b09e51ff",
+    "goal": 11,
+    "selected_cost": 92.66230773925781
+  },
+  {
+    "step": 1210,
+    "frame": "e5a438a0c4c9e16f",
+    "action": "86152743b3343db3",
+    "goal": 11,
+    "selected_cost": 95.62186431884766
+  },
+  {
+    "step": 1215,
+    "frame": "9ffcdba0b422d800",
+    "action": "5abe1e7fd604492e",
+    "goal": 11,
+    "selected_cost": 95.4127197265625
+  },
+  {
+    "step": 1220,
+    "frame": "5b10295f2b32050e",
+    "action": "aec48d2f316bf7cc",
+    "goal": 11,
+    "selected_cost": 107.16497802734375
+  },
+  {
+    "step": 1225,
+    "frame": "448b0284575c69fe",
+    "action": "2a25d08ef0137a0e",
+    "goal": 11,
+    "selected_cost": 93.64344787597656
+  },
+  {
+    "step": 1230,
+    "frame": "b736150b289f6570",
+    "action": "8b8e7607c17c5f50",
+    "goal": 11,
+    "selected_cost": 87.8240966796875
+  },
+  {
+    "step": 1235,
+    "frame": "6d715d4596fcdcf7",
+    "action": "5ff114c5162638c2",
+    "goal": 11,
+    "selected_cost": 77.76210021972656
+  },
+  {
+    "step": 1240,
+    "frame": "842504a6916aadb3",
+    "action": "799f02d55ba9c594",
+    "goal": 11,
+    "selected_cost": 88.73603057861328
+  },
+  {
+    "step": 1245,
+    "frame": "a96321d5661408aa",
+    "action": "9c7dfdd942f8d18a",
+    "goal": 11,
+    "selected_cost": 73.44441223144531
+  },
+  {
+    "step": 1250,
+    "frame": "2641bfa0dde6c3fa",
+    "action": "16f8366507c63c15",
+    "goal": 11,
+    "selected_cost": 63.39611053466797
+  },
+  {
+    "step": 1255,
+    "frame": "e593fe8c58798002",
+    "action": "2da57901af8ce2ff",
+    "goal": 11,
+    "selected_cost": 60.33784866333008
+  },
+  {
+    "step": 1260,
+    "frame": "79e51bc3f7b53990",
+    "action": "93b3d62448ff4623",
+    "goal": 11,
+    "selected_cost": 65.53975677490234
+  },
+  {
+    "step": 1265,
+    "frame": "c3d4cfa20c2187c7",
+    "action": "b13a7d9534e1d2ee",
+    "goal": 11,
+    "selected_cost": 56.5350456237793
+  },
+  {
+    "step": 1270,
+    "frame": "95d6ad71b6db2be3",
+    "action": "54ceda659b35b5e2",
+    "goal": 11,
+    "selected_cost": 56.10735321044922
+  },
+  {
+    "step": 1275,
+    "frame": "cba13b54764e8d9f",
+    "action": "72b44e12df424d96",
+    "goal": 11,
+    "selected_cost": 53.083831787109375
+  },
+  {
+    "step": 1280,
+    "frame": "d069731cf4f77f2f",
+    "action": "ae48a8b7869ec46f",
+    "goal": 11,
+    "selected_cost": 39.062984466552734
+  },
+  {
+    "step": 1285,
+    "frame": "0303e53adad18309",
+    "action": "a81ba35edb936e0e",
+    "goal": 11,
+    "selected_cost": 47.063838958740234
+  },
+  {
+    "step": 1290,
+    "frame": "1814af27ccbc5c3f",
+    "action": "bab43a9cf425592f",
+    "goal": 11,
+    "selected_cost": 52.00446319580078
+  },
+  {
+    "step": 1295,
+    "frame": "c74cc47368ae4a6f",
+    "action": "c18aa78eedec457a",
+    "goal": 11,
+    "selected_cost": 36.673789978027344
+  },
+  {
+    "step": 1300,
+    "frame": "00ef6d7076cf90b6",
+    "action": "6e9bb4348c297c57",
+    "goal": 11,
+    "selected_cost": 42.318572998046875
+  },
+  {
+    "step": 1305,
+    "frame": "994237e0f4a20af6",
+    "action": "f3a40105b696c809",
+    "goal": 11,
+    "selected_cost": 38.47576904296875
+  },
+  {
+    "step": 1310,
+    "frame": "33a685f98d617c5c",
+    "action": "bf9f730e4d1bf4d3",
+    "goal": 11,
+    "selected_cost": 38.35741424560547
+  },
+  {
+    "step": 1315,
+    "frame": "fbb1da50ca0f0bc8",
+    "action": "5af14710145f9d83",
+    "goal": 11,
+    "selected_cost": 37.45246887207031
+  },
+  {
+    "step": 1320,
+    "frame": "85050f8eae0e5cfe",
+    "action": "dc7a2961b8654e6a",
+    "goal": 11,
+    "selected_cost": 38.93622589111328
+  },
+  {
+    "step": 1325,
+    "frame": "6802fa2df02b9ff6",
+    "action": "e693b851e81375c3",
+    "goal": 11,
+    "selected_cost": 38.12525177001953
+  },
+  {
+    "step": 1330,
+    "frame": "ed53e3fcdc699d08",
+    "action": "eb60c3415a0dc3bb",
+    "goal": 11,
+    "selected_cost": 31.479473114013672
+  },
+  {
+    "step": 1335,
+    "frame": "1771696f362d5979",
+    "action": "cb05bce0adc807af",
+    "goal": 11,
+    "selected_cost": 37.20457458496094
+  },
+  {
+    "step": 1340,
+    "frame": "fed5d3e7823e1d1c",
+    "action": "5c22fd248c950b5d",
+    "goal": 11,
+    "selected_cost": 32.81712341308594
+  },
+  {
+    "step": 1345,
+    "frame": "e13528c9e4fec923",
+    "action": "49ab3745733be6ba",
+    "goal": 11,
+    "selected_cost": 31.13231086730957
+  },
+  {
+    "step": 1350,
+    "frame": "6a7e7c26d9535591",
+    "action": "ccab21e724db94f9",
+    "goal": 11,
+    "selected_cost": 22.215055465698242
+  },
+  {
+    "step": 1355,
+    "frame": "8b0efbe96bebe14e",
+    "action": "f7acff47c861525f",
+    "goal": 11,
+    "selected_cost": 28.31464385986328
+  },
+  {
+    "step": 1360,
+    "frame": "ca5599d5f1f94954",
+    "action": "71d97f952c0b19f9",
+    "goal": 11,
+    "selected_cost": 25.10253143310547
+  },
+  {
+    "step": 1365,
+    "frame": "fc99404ed11e1376",
+    "action": "3b5d5aaed4d2b939",
+    "goal": 11,
+    "selected_cost": 20.177711486816406
+  },
+  {
+    "step": 1370,
+    "frame": "219b08c0b94677ba",
+    "action": "d188f4ba8b2c7d29",
+    "goal": 11,
+    "selected_cost": 22.762027740478516
+  },
+  {
+    "step": 1375,
+    "frame": "0a4c134944a0a1d4",
+    "action": "3ca6885b68ba46a7",
+    "goal": 11,
+    "selected_cost": 19.777637481689453
+  },
+  {
+    "step": 1380,
+    "frame": "2c5533f69a67ff95",
+    "action": "0e19a57649d2113e",
+    "goal": 11,
+    "selected_cost": 19.16478157043457
+  },
+  {
+    "step": 1385,
+    "frame": "a9202fd30528669a",
+    "action": "138622545d07230e",
+    "goal": 11,
+    "selected_cost": 19.538860321044922
+  },
+  {
+    "step": 1390,
+    "frame": "a4ccb0ccc7a50113",
+    "action": "4edc20ecddde30f8",
+    "goal": 11,
+    "selected_cost": 13.63701343536377
+  },
+  {
+    "step": 1395,
+    "frame": "3624656ac5468f19",
+    "action": "738f728cae87f01a",
+    "goal": 11,
+    "selected_cost": 14.57077407836914
+  },
+  {
+    "step": 1400,
+    "frame": "25c205c4827b27b5",
+    "action": "53f2ba9e562ff86c",
+    "goal": 11,
+    "selected_cost": 16.620018005371094
+  },
+  {
+    "step": 1405,
+    "frame": "06af9234a40d39bf",
+    "action": "98783f3884707531",
+    "goal": 11,
+    "selected_cost": 34.34002685546875
+  },
+  {
+    "step": 1410,
+    "frame": "c918c709f34c0884",
+    "action": "610772a83495e726",
+    "goal": 11,
+    "selected_cost": 31.82138442993164
+  },
+  {
+    "step": 1415,
+    "frame": "dff82948b4792b3b",
+    "action": "431918260bd439dd",
+    "goal": 11,
+    "selected_cost": 36.69243621826172
+  },
+  {
+    "step": 1420,
+    "frame": "d9bbcaecfdac9ba9",
+    "action": "8fef07a8d280054a",
+    "goal": 11,
+    "selected_cost": 50.01535415649414
+  },
+  {
+    "step": 1425,
+    "frame": "20c80375904c5a4b",
+    "action": "13a4312fc127244f",
+    "goal": 11,
+    "selected_cost": 26.25766372680664
+  },
+  {
+    "step": 1430,
+    "frame": "5770d40fac222e22",
+    "action": "549f3b7927b921f9",
+    "goal": 11,
+    "selected_cost": 65.19699096679688
+  },
+  {
+    "step": 1435,
+    "frame": "aa7c47f3096cd8af",
+    "action": "7102f0d8006ef8ef",
+    "goal": 11,
+    "selected_cost": 59.23603820800781
+  },
+  {
+    "step": 1440,
+    "frame": "0f1bc7f622be1ce7",
+    "action": "692f73603f04dbef",
+    "goal": 11,
+    "selected_cost": 54.4184455871582
+  },
+  {
+    "step": 1445,
+    "frame": "5945ce9c76ed736d",
+    "action": "c2e442001e539a68",
+    "goal": 11,
+    "selected_cost": 57.40339660644531
+  },
+  {
+    "step": 1450,
+    "frame": "83fd918df4413055",
+    "action": "b8f4bdcfb1ac5f2c",
+    "goal": 11,
+    "selected_cost": 50.08652114868164
+  },
+  {
+    "step": 1455,
+    "frame": "5b2f1175ac734697",
+    "action": "1708030d5383867d",
+    "goal": 11,
+    "selected_cost": 50.630245208740234
+  },
+  {
+    "step": 1460,
+    "frame": "3e180b91d3febb04",
+    "action": "dc70ea50e56837be",
+    "goal": 11,
+    "selected_cost": 39.906044006347656
+  },
+  {
+    "step": 1465,
+    "frame": "e2ca30b354a287db",
+    "action": "0e6408b79bb27692",
+    "goal": 11,
+    "selected_cost": 40.72002410888672
+  },
+  {
+    "step": 1470,
+    "frame": "0dfdaa9e58664093",
+    "action": "f676b6ca41243b94",
+    "goal": 11,
+    "selected_cost": 29.517242431640625
+  },
+  {
+    "step": 1475,
+    "frame": "b5fd0e77b8415329",
+    "action": "28933200b18b2e39",
+    "goal": 11,
+    "selected_cost": 33.349822998046875
+  },
+  {
+    "step": 1480,
+    "frame": "3fbd5208b931421d",
+    "action": "399fa90d817f3305",
+    "goal": 11,
+    "selected_cost": 33.64015579223633
+  },
+  {
+    "step": 1485,
+    "frame": "810e859dc68bd649",
+    "action": "6e7f2ee170e647d0",
+    "goal": 11,
+    "selected_cost": 20.78619384765625
+  },
+  {
+    "step": 1490,
+    "frame": "99200cbac6dac8a5",
+    "action": "16569c71070cecd0",
+    "goal": 11,
+    "selected_cost": 15.674982070922852
+  },
+  {
+    "step": 1495,
+    "frame": "57a83f6f09ddca3f",
+    "action": "7b1836be88d8fe40",
+    "goal": 11,
+    "selected_cost": 16.644989013671875
+  },
+  {
+    "step": 1500,
+    "frame": "3346017f7495e120",
+    "action": "ad0e1af36da0b22c",
+    "goal": 11,
+    "selected_cost": 21.27716064453125
+  },
+  {
+    "step": 1505,
+    "frame": "33df7c2cacf28a7e",
+    "action": "371608c96be1361a",
+    "goal": 11,
+    "selected_cost": 23.63186264038086
+  },
+  {
+    "step": 1510,
+    "frame": "11ee0a3e3a48b718",
+    "action": "123c618a1c625201",
+    "goal": 11,
+    "selected_cost": 15.878873825073242
+  },
+  {
+    "step": 1515,
+    "frame": "cea1ba2f05a4a3c4",
+    "action": "a53a55f094b833e1",
+    "goal": 11,
+    "selected_cost": 25.216506958007812
+  },
+  {
+    "step": 1520,
+    "frame": "c85f79847264db26",
+    "action": "53ee850caa6bd820",
+    "goal": 11,
+    "selected_cost": 14.367941856384277
+  },
+  {
+    "step": 1525,
+    "frame": "3d6efa6649f7058b",
+    "action": "7031a04d8a2351b3",
+    "goal": 11,
+    "selected_cost": 10.492445945739746
+  },
+  {
+    "step": 1530,
+    "frame": "78dfef0570bfea8a",
+    "action": "9fce733210d07df5",
+    "goal": 11,
+    "selected_cost": 11.955183982849121
+  },
+  {
+    "step": 1535,
+    "frame": "b2b331dd2c41f72a",
+    "action": "6090690e5bfdea2b",
+    "goal": 11,
+    "selected_cost": 9.900179862976074
+  },
+  {
+    "step": 1540,
+    "frame": "c2bb83fce240f5b8",
+    "action": "0dbbd807b06855cb",
+    "goal": 11,
+    "selected_cost": 7.43347692489624
+  },
+  {
+    "step": 1545,
+    "frame": "fbbb4d40ff35d1bb",
+    "action": "c20aa266ab88238a",
+    "goal": 11,
+    "selected_cost": 9.161438941955566
+  },
+  {
+    "step": 1550,
+    "frame": "83c50439ef035d96",
+    "action": "3db81033eae827c1",
+    "goal": 11,
+    "selected_cost": 8.366048812866211
+  },
+  {
+    "step": 1555,
+    "frame": "fe88f6237e4bbaac",
+    "action": "79b4b16a9b5be275",
+    "goal": 11,
+    "selected_cost": 4.006674766540527
+  },
+  {
+    "step": 1560,
+    "frame": "fb30db0df41b2598",
+    "action": "103a5c8bcb8beaa0",
+    "goal": 11,
+    "selected_cost": 9.54800033569336
+  },
+  {
+    "step": 1565,
+    "frame": "84ceb397b193c171",
+    "action": "6d74a58a48a0ae6d",
+    "goal": 11,
+    "selected_cost": 9.822516441345215
+  },
+  {
+    "step": 1570,
+    "frame": "9f9de4da4529b60d",
+    "action": "b27cc1170e67b853",
+    "goal": 11,
+    "selected_cost": 5.773725509643555
+  },
+  {
+    "step": 1575,
+    "frame": "21e7ca4910b32211",
+    "action": "6c15d163fd5ad694",
+    "goal": 11,
+    "selected_cost": 6.206239700317383
+  },
+  {
+    "step": 1580,
+    "frame": "f0fc5b56d6fc648c",
+    "action": "14cbcac3f8ab6abd",
+    "goal": 11,
+    "selected_cost": 5.03809928894043
+  },
+  {
+    "step": 1585,
+    "frame": "9f4b2bf56112845f",
+    "action": "67390fbe99497a4c",
+    "goal": 11,
+    "selected_cost": 4.079742431640625
+  },
+  {
+    "step": 1590,
+    "frame": "b4448a7710ec4d20",
+    "action": "880c559ded7e2d63",
+    "goal": 11,
+    "selected_cost": 3.0837979316711426
+  },
+  {
+    "step": 1595,
+    "frame": "a2df6e11f3b9c20d",
+    "action": "74e3677e2cf38935",
+    "goal": 11,
+    "selected_cost": 3.1685400009155273
+  },
+  {
+    "step": 1600,
+    "frame": "65626f8baf8ae9bb",
+    "action": "42912e85d1376d44",
+    "goal": 11,
+    "selected_cost": 3.840977191925049
+  },
+  {
+    "step": 1605,
+    "frame": "6023499f4f2d5540",
+    "action": "e1e7f554988a2236",
+    "goal": 11,
+    "selected_cost": 2.9694347381591797
+  },
+  {
+    "step": 1610,
+    "frame": "03a5883b8ac2a0c2",
+    "action": "2df761ca5f86cf23",
+    "goal": 11,
+    "selected_cost": 3.731257438659668
+  },
+  {
+    "step": 1615,
+    "frame": "0c95e28a4281efa8",
+    "action": "e9767e43215b16ef",
+    "goal": 11,
+    "selected_cost": 2.8809993267059326
+  },
+  {
+    "step": 1620,
+    "frame": "69068078c398d22b",
+    "action": "f787d08e15965cc4",
+    "goal": 11,
+    "selected_cost": 1.8197779655456543
+  },
+  {
+    "step": 1625,
+    "frame": "a21e155996794c1d",
+    "action": "e22b4fba9fa3d25c",
+    "goal": 11,
+    "selected_cost": 3.035186767578125
+  },
+  {
+    "step": 1630,
+    "frame": "fcbc5583d0a6a7bc",
+    "action": "a3c56565762bf82d",
+    "goal": 11,
+    "selected_cost": 3.5051846504211426
+  },
+  {
+    "step": 1635,
+    "frame": "2f312440bcfdc148",
+    "action": "c8fa0075fc690c9b",
+    "goal": 11,
+    "selected_cost": 5.737493991851807
+  },
+  {
+    "step": 1640,
+    "frame": "3c01d4f5ddcaf27a",
+    "action": "1655910d102ea3e8",
+    "goal": 11,
+    "selected_cost": 8.82632064819336
+  },
+  {
+    "step": 1645,
+    "frame": "fa04b8d4fc940806",
+    "action": "70e639d94079e350",
+    "goal": 11,
+    "selected_cost": 5.072918891906738
+  },
+  {
+    "step": 1650,
+    "frame": "a739430b5e923e89",
+    "action": "073e8861618f1c1e",
+    "goal": 11,
+    "selected_cost": 7.332957744598389
+  },
+  {
+    "step": 1655,
+    "frame": "b29901566cd9bc07",
+    "action": "0fb81e8297c881b9",
+    "goal": 11,
+    "selected_cost": 8.067195892333984
+  },
+  {
+    "step": 1660,
+    "frame": "db4c049d6aaa737f",
+    "action": "6159caee8dd11eb9",
+    "goal": 11,
+    "selected_cost": 6.732137680053711
+  },
+  {
+    "step": 1665,
+    "frame": "84ad03565f6fe2ff",
+    "action": "7f1c0abc91f2f5f2",
+    "goal": 11,
+    "selected_cost": 5.296699523925781
+  },
+  {
+    "step": 1670,
+    "frame": "0b467016519b2d5b",
+    "action": "a8756068e5250b84",
+    "goal": 12,
+    "selected_cost": 25.905933380126953
+  },
+  {
+    "step": 1675,
+    "frame": "1b4cd5357cc59315",
+    "action": "b535a4cb17b383f9",
+    "goal": 12,
+    "selected_cost": 24.69440460205078
+  },
+  {
+    "step": 1680,
+    "frame": "59d199b0cb41c905",
+    "action": "921fe58dec8320da",
+    "goal": 12,
+    "selected_cost": 25.26767349243164
+  },
+  {
+    "step": 1685,
+    "frame": "e5234297baacdb99",
+    "action": "4336df67c29ff662",
+    "goal": 12,
+    "selected_cost": 25.59394073486328
+  },
+  {
+    "step": 1690,
+    "frame": "cec797633a0ad72d",
+    "action": "2cb077013522094b",
+    "goal": 12,
+    "selected_cost": 33.495338439941406
+  },
+  {
+    "step": 1695,
+    "frame": "694952c7ccc10865",
+    "action": "90b919a68a3c69c3",
+    "goal": 12,
+    "selected_cost": 30.469755172729492
+  },
+  {
+    "step": 1700,
+    "frame": "d0e8c42ff488cccf",
+    "action": "dafead46ca0315af",
+    "goal": 12,
+    "selected_cost": 42.025665283203125
+  },
+  {
+    "step": 1705,
+    "frame": "0636ff0d22d12edd",
+    "action": "1e8e912f1fb11261",
+    "goal": 12,
+    "selected_cost": 35.7916259765625
+  },
+  {
+    "step": 1710,
+    "frame": "4e8145a4e099e4b5",
+    "action": "40629443f16f3bf2",
+    "goal": 12,
+    "selected_cost": 68.48269653320312
+  },
+  {
+    "step": 1715,
+    "frame": "2ea8988ded855c38",
+    "action": "593a0082868106a3",
+    "goal": 12,
+    "selected_cost": 40.21187973022461
+  },
+  {
+    "step": 1720,
+    "frame": "1ee31c55bb1acfc8",
+    "action": "c55ee1059ae2de86",
+    "goal": 12,
+    "selected_cost": 34.683380126953125
+  },
+  {
+    "step": 1725,
+    "frame": "45dda3afd91c95ab",
+    "action": "16d1a516b0c4e7c0",
+    "goal": 12,
+    "selected_cost": 37.16752243041992
+  },
+  {
+    "step": 1730,
+    "frame": "f2af56b3719ddb08",
+    "action": "9c8380946477f71e",
+    "goal": 12,
+    "selected_cost": 51.52389907836914
+  },
+  {
+    "step": 1735,
+    "frame": "01ba65432567cd8e",
+    "action": "e6fb9dc6d847c7e8",
+    "goal": 12,
+    "selected_cost": 34.38945388793945
+  },
+  {
+    "step": 1740,
+    "frame": "9f3c8287861f9ae1",
+    "action": "9e8a3ad0c83513c3",
+    "goal": 12,
+    "selected_cost": 69.75056457519531
+  },
+  {
+    "step": 1745,
+    "frame": "858297871a12a1f8",
+    "action": "e1932dc2f23bd39f",
+    "goal": 12,
+    "selected_cost": 56.02153015136719
+  },
+  {
+    "step": 1750,
+    "frame": "a0aa6dbfc895ca98",
+    "action": "5f8f060e1a37be2e",
+    "goal": 12,
+    "selected_cost": 49.01593780517578
+  },
+  {
+    "step": 1755,
+    "frame": "46675909e7bada85",
+    "action": "bd30ae9ad8764789",
+    "goal": 12,
+    "selected_cost": 54.554954528808594
+  },
+  {
+    "step": 1760,
+    "frame": "15ffe2fe145d19a6",
+    "action": "00ae8f4e6137aec3",
+    "goal": 12,
+    "selected_cost": 50.52700424194336
+  },
+  {
+    "step": 1765,
+    "frame": "50d8e669d1875ae4",
+    "action": "64ad1acf9486d00e",
+    "goal": 12,
+    "selected_cost": 61.024497985839844
+  },
+  {
+    "step": 1770,
+    "frame": "0d0479f5d465cb04",
+    "action": "9334506bb6ace167",
+    "goal": 12,
+    "selected_cost": 42.45072937011719
+  },
+  {
+    "step": 1775,
+    "frame": "3e2b5e6c9f4de90d",
+    "action": "bb53475468454506",
+    "goal": 12,
+    "selected_cost": 50.932899475097656
+  },
+  {
+    "step": 1780,
+    "frame": "aaf7bc4ee5314316",
+    "action": "e1af9e2b5ce28d78",
+    "goal": 12,
+    "selected_cost": 49.68704605102539
+  },
+  {
+    "step": 1785,
+    "frame": "e8db38ab65fd5580",
+    "action": "3b34b0396371b95d",
+    "goal": 12,
+    "selected_cost": 53.0016975402832
+  },
+  {
+    "step": 1790,
+    "frame": "79c33d1fb18cabdf",
+    "action": "eef7d423cd389544",
+    "goal": 12,
+    "selected_cost": 47.23706817626953
+  }
+]

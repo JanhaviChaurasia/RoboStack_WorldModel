@@ -1,0 +1,51 @@
+[
+  {
+    "scene": 100035,
+    "peak": 4,
+    "final": 2,
+    "success": false,
+    "goal_index": 12,
+    "steps": 1795,
+    "stage_steps": [
+      245,
+      609,
+      1043,
+      1480
+    ],
+    "recorded_steps": [
+      250,
+      550,
+      1000
+    ]
+  },
+  {
+    "scene": 100060,
+    "peak": 1,
+    "final": 1,
+    "success": false,
+    "goal_index": 3,
+    "steps": 1795,
+    "stage_steps": [
+      608
+    ],
+    "recorded_steps": [
+      300,
+      750,
+      1100
+    ]
+  },
+  {
+    "scene": 100085,
+    "peak": 0,
+    "final": 0,
+    "success": false,
+    "goal_index": 2,
+    "steps": 1795,
+    "stage_steps": [],
+    "recorded_steps": [
+      100,
+      300,
+      700
+    ]
+  }
+]

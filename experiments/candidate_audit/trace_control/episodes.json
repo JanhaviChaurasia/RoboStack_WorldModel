@@ -1,0 +1,12 @@
+[
+  {
+    "scene": 100035,
+    "audit_step": 2000,
+    "audited": false,
+    "episode_peak": 4,
+    "episode_final": 2,
+    "episode_success": false,
+    "episode_goal_index": 12,
+    "episode_steps": 1795
+  }
+]

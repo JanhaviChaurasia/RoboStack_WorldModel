@@ -1,0 +1,377 @@
+{
+  "scene": 100035,
+  "recovery": true,
+  "geometry": [
+    {
+      "object": 0,
+      "width": 0.06,
+      "depth": 0.06,
+      "height": 0.055,
+      "area": 0.0036
+    },
+    {
+      "object": 1,
+      "width": 0.055,
+      "depth": 0.055,
+      "height": 0.085,
+      "area": 0.003025
+    },
+    {
+      "object": 2,
+      "width": 0.05,
+      "depth": 0.05,
+      "height": 0.055,
+      "area": 0.0025000000000000005
+    },
+    {
+      "object": 3,
+      "width": 0.05,
+      "depth": 0.05,
+      "height": 0.085,
+      "area": 0.0025000000000000005
+    }
+  ],
+  "initial_order": [
+    0,
+    2,
+    1,
+    3
+  ],
+  "control_steps": 1494,
+  "events": [
+    {
+      "step": 0,
+      "object_index": 0,
+      "phase": "clear"
+    },
+    {
+      "step": 4,
+      "object_index": 0,
+      "phase": "approach"
+    },
+    {
+      "step": 6,
+      "object_index": 0,
+      "phase": "descend"
+    },
+    {
+      "step": 44,
+      "object_index": 0,
+      "phase": "close"
+    },
+    {
+      "step": 69,
+      "object_index": 0,
+      "phase": "lift"
+    },
+    {
+      "step": 97,
+      "object_index": 0,
+      "phase": "transport"
+    },
+    {
+      "step": 163,
+      "object_index": 0,
+      "phase": "lower"
+    },
+    {
+      "step": 235,
+      "object_index": 0,
+      "phase": "release"
+    },
+    {
+      "step": 265,
+      "object_index": 0,
+      "phase": "retreat"
+    },
+    {
+      "step": 288,
+      "object_index": 0,
+      "phase": "settle"
+    },
+    {
+      "step": 319,
+      "object_index": 0,
+      "phase": "placement_result",
+      "height_m": 0.05499147829727327,
+      "object_indices": [
+        0
+      ],
+      "object_count": 1
+    },
+    {
+      "step": 319,
+      "object_index": 0,
+      "phase": "select"
+    },
+    {
+      "step": 320,
+      "object_index": 2,
+      "phase": "clear"
+    },
+    {
+      "step": 322,
+      "object_index": 2,
+      "phase": "approach"
+    },
+    {
+      "step": 373,
+      "object_index": 2,
+      "phase": "descend"
+    },
+    {
+      "step": 411,
+      "object_index": 2,
+      "phase": "close"
+    },
+    {
+      "step": 436,
+      "object_index": 2,
+      "phase": "lift"
+    },
+    {
+      "step": 464,
+      "object_index": 2,
+      "phase": "transport"
+    },
+    {
+      "step": 566,
+      "object_index": 2,
+      "phase": "lower"
+    },
+    {
+      "step": 609,
+      "object_index": 2,
+      "phase": "release"
+    },
+    {
+      "step": 639,
+      "object_index": 2,
+      "phase": "retreat"
+    },
+    {
+      "step": 654,
+      "object_index": 2,
+      "phase": "settle"
+    },
+    {
+      "step": 685,
+      "object_index": 2,
+      "phase": "placement_result",
+      "height_m": 0.10998448529757762,
+      "object_indices": [
+        0,
+        2
+      ],
+      "object_count": 2
+    },
+    {
+      "step": 685,
+      "object_index": 2,
+      "phase": "select"
+    },
+    {
+      "step": 686,
+      "object_index": 1,
+      "phase": "clear"
+    },
+    {
+      "step": 696,
+      "object_index": 1,
+      "phase": "approach"
+    },
+    {
+      "step": 731,
+      "object_index": 1,
+      "phase": "descend"
+    },
+    {
+      "step": 785,
+      "object_index": 1,
+      "phase": "close"
+    },
+    {
+      "step": 810,
+      "object_index": 1,
+      "phase": "lift"
+    },
+    {
+      "step": 850,
+      "object_index": 1,
+      "phase": "transport"
+    },
+    {
+      "step": 918,
+      "object_index": 1,
+      "phase": "lower"
+    },
+    {
+      "step": 968,
+      "object_index": 1,
+      "phase": "release"
+    },
+    {
+      "step": 998,
+      "object_index": 1,
+      "phase": "retreat"
+    },
+    {
+      "step": 1013,
+      "object_index": 1,
+      "phase": "settle"
+    },
+    {
+      "step": 1044,
+      "object_index": 1,
+      "phase": "placement_result",
+      "height_m": 0.19494216409435544,
+      "object_indices": [
+        0,
+        1,
+        2
+      ],
+      "object_count": 3
+    },
+    {
+      "step": 1044,
+      "object_index": 1,
+      "phase": "select"
+    },
+    {
+      "step": 1045,
+      "object_index": 3,
+      "phase": "clear"
+    },
+    {
+      "step": 1056,
+      "object_index": 3,
+      "phase": "approach"
+    },
+    {
+      "step": 1108,
+      "object_index": 3,
+      "phase": "descend"
+    },
+    {
+      "step": 1183,
+      "object_index": 3,
+      "phase": "close"
+    },
+    {
+      "step": 1208,
+      "object_index": 3,
+      "phase": "lift"
+    },
+    {
+      "step": 1262,
+      "object_index": 3,
+      "phase": "transport"
+    },
+    {
+      "step": 1365,
+      "object_index": 3,
+      "phase": "lower"
+    },
+    {
+      "step": 1416,
+      "object_index": 3,
+      "phase": "release"
+    },
+    {
+      "step": 1446,
+      "object_index": 3,
+      "phase": "retreat"
+    },
+    {
+      "step": 1462,
+      "object_index": 3,
+      "phase": "settle"
+    },
+    {
+      "step": 1493,
+      "object_index": 3,
+      "phase": "placement_result",
+      "height_m": 0.2799201933646344,
+      "object_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "object_count": 4
+    },
+    {
+      "step": 1493,
+      "object_index": 3,
+      "phase": "select"
+    }
+  ],
+  "placement_events": [
+    {
+      "step": 281,
+      "previous": 0,
+      "new": 1,
+      "height_m": 0.05499147829730172
+    },
+    {
+      "step": 653,
+      "previous": 1,
+      "new": 2,
+      "height_m": 0.10998072056252049
+    },
+    {
+      "step": 969,
+      "previous": 2,
+      "new": 1,
+      "height_m": 0.05498958106657325
+    },
+    {
+      "step": 1006,
+      "previous": 1,
+      "new": 2,
+      "height_m": 0.10995952357339189
+    },
+    {
+      "step": 1013,
+      "previous": 2,
+      "new": 3,
+      "height_m": 0.19494215681777124
+    },
+    {
+      "step": 1425,
+      "previous": 3,
+      "new": 2,
+      "height_m": 0.10995955249747816
+    },
+    {
+      "step": 1456,
+      "previous": 2,
+      "new": 3,
+      "height_m": 0.19492903239345935
+    },
+    {
+      "step": 1460,
+      "previous": 3,
+      "new": 4,
+      "height_m": 0.2799190286489515
+    }
+  ],
+  "outcome": {
+    "final_stable_height_m": 0.27992022754393575,
+    "scored_objects": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "scored_object_count": 4,
+    "elapsed_seconds": 149.4,
+    "time_limit_seconds": 180.0,
+    "stop_reason": "agent_stop",
+    "verification_seconds": 3.0,
+    "finalization_seconds": 10.1,
+    "task_version": 2,
+    "scoring_profile": "upward-support-v2",
+    "park_reached": true
+  }
+}

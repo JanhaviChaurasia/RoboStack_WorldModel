@@ -23,3 +23,24 @@ latents-smwm-c3/
 smwm-c3*/
 df-smwm-c1-sigma04/
 onpolicy-*/
+
+# RoboStack experiment artifacts
+**/__pycache__/
+*.pyc
+*.log
+*.pt
+*.pth
+*.ckpt
+*.npz
+*.npy
+*.mp4
+*.avi
+
+# Local experiment caches
+experiments/**/snapshots/
+experiments/**/videos/
+experiments/**/renders/
+experiments/**/onpolicy/
+
+# Local Python environment
+.venv/

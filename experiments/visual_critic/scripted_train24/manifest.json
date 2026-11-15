@@ -1,0 +1,4193 @@
+{
+  "schema": "stacking-trajectories-v0.3",
+  "source": "scripted",
+  "settings": {
+    "source": "scripted",
+    "scenes": 24,
+    "start_seed": 3100,
+    "split": null,
+    "conditions": [
+      "nominal",
+      "iid:0.05"
+    ],
+    "curriculum_starts": 0,
+    "start_data": [],
+    "repeats": 1,
+    "resolution": 128,
+    "rgb_every": 5,
+    "time_limit": 180.0,
+    "rendered": true,
+    "checkpoints": [],
+    "bc": null
+  },
+  "source_sha256": {
+    "cube_pick/recording.py": "b1fb27e6d7912aa3bb79b3274c545f5420d60b713cf50c8cd36c278461d15333",
+    "cube_pick/support_score.py": "0196b21bfa797f02d61c7b96e64e3dddb34a6172cb5fc600ce17bd06e00a5f6d",
+    "cube_pick/box_stacking.py": "079c59a42bf5ae260af282925afe6287c9faa0654f2e1bff492392c67eabfec0",
+    "cube_pick/mixed_feedback.py": "1a376bf28ac9ec2efc3c73859c0f1200f7faaca46cf20ba6b7deccb2e2c1e871",
+    "cube_pick/mixed_stacking.py": "011e6ec476a8ad3470df6358e6c2e031dac441378393bd66f2e19f00cc3507da",
+    "cube_pick/multicube.py": "4d5c5594c6160c1abce4e25e8c1e66b0c42aa4205fc367ad00df7614b38fefed",
+    "cube_pick/whole_hand.py": "e6c702ec3f7d926b4092fc293dbb46d0aff473f8f8dbf2172ae4458983a17982",
+    "cube_pick/sharpa.py": "704761dee062df1b5f7c394baca0b7331ad3d6cfa0c5623e64b7092ff533698f",
+    "cube_pick/env.py": "7310e0d549d96a340489c7e0e29ca00866eaab08657271221e1e550473c631c4",
+    "assets/sharpa-size-grasps.json": "609f6d5c0cc5cc9a302acb91ec24b2661602327fe15e1aa5b87cf077de0d28f2",
+    "assets/sharpa-mixed-grasps.json": "7a9335e7c2d2918e81bd3eea7cc11c056d4cdd0d1528b00afeb6ea59cb458ba9",
+    "cube_pick/varied_boxes.py": "8b7465fa55f84ed9b296ef0e333af69a93e151b929021b28280fa4497a996d76",
+    "assignment/training/data/signals.py": "cd4927c1443369ae569ecd1d5de85d28d4c1273ff5ec528268922e6f2d900a15",
+    "assignment/training/data/scripted.py": "fbed0260170b2af8fd5497271d340914a71804a6acbb3ecd75cf850dabef9fdc",
+    "assignment/training/data/recording.py": "297c501be527541b537e62b87487cccef290386fa4f1a38518f8f2fc1335c09a",
+    "assignment/training/data/teacher.py": "c211248df9ad4b4aa5c469a6e3b369c7e65a0d5824d449392c89467756ce779b",
+    "assignment/training/data/task.py": "73b7abb68fa0914b08fe71fb4d8348281d7840cccc2b1df1db5465ca423d5153"
+  },
+  "labeler_version": 4,
+  "episodes": [
+    {
+      "episode_id": "scripted-s003100-iid-0p05-r0",
+      "source": "scripted",
+      "condition": "iid:0.05",
+      "mode": "iid:0.05",
+      "scene_seed": 3100,
+      "split": "train",
+      "success": false,
+      "execution_status": "ok",
+      "outcome_class": "no_stable_height",
+      "outcome": {
+        "final_stable_height_m": 0.0,
+        "scored_objects": [],
+        "scored_object_count": 0,
+        "elapsed_seconds": 19.9,
+        "time_limit_seconds": 180.0,
+        "stop_reason": "agent_stop",
+        "verification_seconds": 3.0,
+        "finalization_seconds": 9.7,
+        "task_version": 2,
+        "scoring_profile": "upward-support-v2",
+        "park_reached": true
+      },
+      "transitions": 296,
+      "control_steps": 199,
+      "rendered": true,
+      "task_return": 0.0,
+      "summary": {
+        "final_stable_height_m": 0.0,
+        "scored_object_count": 0,
+        "max_instant_height_m": 0.0,
+        "max_instant_structure_count": 0,
+        "task_return": 0.0,
+        "stage_fraction": {
+          "free_hand": 0.6868686868686869,
+          "touch": 0.07407407407407407,
+          "lifted": 0.23905723905723905,
+          "placing": 0.0
+        },
+        "event_counts": {
+          "grasp_attempt": 1,
+          "lift": 1,
+          "grasp_failure": 0,
+          "placement": 0,
+          "drop": 1,
+          "collapse": 0,
+          "ground_fall": 0,
+          "regrasp": 0
+        },
+        "recovered": false,
+        "failure_types": [
+          "drop"
+        ]
+      },
+      "provenance": {
+        "repeat": 0
+      },
+      "timing": {
+        "simulate_s": 0.7961173057556152,
+        "labels_s": 0.0278472900390625,
+        "render_s": 0.14441633224487305,
+        "write_s": 0.06190848350524902,
+        "total_s": 1.0302929878234863
+      },
+      "bytes": {
+        "observations": 1071240,
+        "privileged": 333143,
+        "metadata": 57238,
+        "video": 71757
+      },
+      "observations": "episodes/scripted-s003100-iid-0p05-r0/observations.npz",
+      "privileged": "episodes/scripted-s003100-iid-0p05-r0/privileged.npz",
+      "metadata": "episodes/scripted-s003100-iid-0p05-r0/metadata.json",
+      "video": "episodes/scripted-s003100-iid-0p05-r0/preview.mp4",
+      "sha256": {
+        "observations": "0f3f6cdee77ccbdff137e74424c254195e74eb5384be8f9b27e3e354baaae15a",
+        "privileged": "c2c6fd1f932b16874db581089ec0298bdd6d9f5f4f2882782e02542bbc5ab0fd",
+        "metadata": "3c257036d295605702ad40d37272ceb638d8ca6663b303970d0121539f08ae6a",
+        "video": "a1050f0f0a9b3b81a768ce861c3d423fe6ec8c8190aeb806e1a69490c0255987"
+      }
+    },
+    {
+      "episode_id": "scripted-s003100-nominal-r0",
+      "source": "scripted",
+      "condition": "nominal",
+      "mode": "nominal",
+      "scene_seed": 3100,
+      "split": "train",
+      "success": true,
+      "execution_status": "ok",
+      "outcome_class": "full_stack",
+      "outcome": {
+        "final_stable_height_m": 0.2798656081811241,
+        "scored_objects": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "scored_object_count": 4,
+        "elapsed_seconds": 150.3,
+        "time_limit_seconds": 180.0,
+        "stop_reason": "agent_stop",
+        "verification_seconds": 3.0,
+        "finalization_seconds": 10.1,
+        "task_version": 2,
+        "scoring_profile": "upward-support-v2",
+        "park_reached": true
+      },
+      "transitions": 1604,
+      "control_steps": 1503,
+      "rendered": true,
+      "task_return": 0.2798656225204468,
+      "summary": {
+        "final_stable_height_m": 0.2798656081811241,
+        "scored_object_count": 4,
+        "max_instant_height_m": 0.2801411247355069,
+        "max_instant_structure_count": 4,
+        "task_return": 0.2798656225204468,
+        "stage_fraction": {
+          "free_hand": 0.4616822429906542,
+          "touch": 0.08909657320872275,
+          "lifted": 0.42990654205607476,
+          "placing": 0.019314641744548288
+        },
+        "event_counts": {
+          "grasp_attempt": 4,
+          "lift": 4,
+          "grasp_failure": 0,
+          "placement": 4,
+          "drop": 0,
+          "collapse": 0,
+          "ground_fall": 0,
+          "regrasp": 0
+        },
+        "recovered": false,
+        "failure_types": []
+      },
+      "provenance": {
+        "repeat": 0
+      },
+      "timing": {
+        "simulate_s": 5.609044551849365,
+        "labels_s": 0.18825650215148926,
+        "render_s": 3.1370110511779785,
+        "write_s": 0.29279398918151855,
+        "total_s": 9.227111339569092
+      },
+      "bytes": {
+        "observations": 5127050,
+        "privileged": 2251124,
+        "metadata": 61523,
+        "video": 314305
+      },
+      "observations": "episodes/scripted-s003100-nominal-r0/observations.npz",
+      "privileged": "episodes/scripted-s003100-nominal-r0/privileged.npz",
+      "metadata": "episodes/scripted-s003100-nominal-r0/metadata.json",
+      "video": "episodes/scripted-s003100-nominal-r0/preview.mp4",
+      "sha256": {
+        "observations": "e4201221439c63292b2797587d18d8736182f1ca04742064b01a9ed5fad9d387",
+        "privileged": "019ad6b960449edd599e3fdd098ab9525e2eeee6fa855a843505f5b1db45e535",
+        "metadata": "483d79564bd9a5e4d982dfbad0286284da0d5021c0de0aeac8ace7ac916a8e00",
+        "video": "73f609e8a9d1f5d473e62ea17de84b8b34841721ff15d97ab9bfd8d97d722caa"
+      }
+    },
+    {
+      "episode_id": "scripted-s003101-iid-0p05-r0",
+      "source": "scripted",
+      "condition": "iid:0.05",
+      "mode": "iid:0.05",
+      "scene_seed": 3101,
+      "split": "train",
+      "success": true,
+      "execution_status": "ok",
+      "outcome_class": "full_stack",
+      "outcome": {
+        "final_stable_height_m": 0.2799019027358768,
+        "scored_objects": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "scored_object_count": 4,
+        "elapsed_seconds": 151.2,
+        "time_limit_seconds": 180.0,
+        "stop_reason": "agent_stop",
+        "verification_seconds": 3.0,
+        "finalization_seconds": 10.1,
+        "task_version": 2,
+        "scoring_profile": "upward-support-v2",
+        "park_reached": true
+      },
+      "transitions": 1613,
+      "control_steps": 1512,
+      "rendered": true,
+      "task_return": 0.2799018621444702,
+      "summary": {
+        "final_stable_height_m": 0.2799019027358768,
+        "scored_object_count": 4,
+        "max_instant_height_m": 0.27993129923227683,
+        "max_instant_structure_count": 4,
+        "task_return": 0.2799018621444702,
+        "stage_fraction": {
+          "free_hand": 0.45786864931846344,
+          "touch": 0.09169764560099132,
+          "lifted": 0.43246592317224286,
+          "placing": 0.017967781908302356
+        },
+        "event_counts": {
+          "grasp_attempt": 4,
+          "lift": 4,
+          "grasp_failure": 0,
+          "placement": 4,
+          "drop": 0,
+          "collapse": 0,
+          "ground_fall": 0,
+          "regrasp": 0
+        },
+        "recovered": false,
+        "failure_types": []
+      },
+      "provenance": {
+        "repeat": 0
+      },
+      "timing": {
+        "simulate_s": 5.852848529815674,
+        "labels_s": 0.18640565872192383,
+        "render_s": 0.4417765140533447,
+        "write_s": 0.3183250427246094,
+        "total_s": 6.799359560012817
+      },
+      "bytes": {
+        "observations": 5428132,
+        "privileged": 2486737,
+        "metadata": 61501,
+        "video": 330388
+      },
+      "observations": "episodes/scripted-s003101-iid-0p05-r0/observations.npz",
+      "privileged": "episodes/scripted-s003101-iid-0p05-r0/privileged.npz",
+      "metadata": "episodes/scripted-s003101-iid-0p05-r0/metadata.json",
+      "video": "episodes/scripted-s003101-iid-0p05-r0/preview.mp4",
+      "sha256": {
+        "observations": "2c4eef3dd9a1eb4977469868b8daa1df67884ea8e1c78ad22b51510a9279851d",
+        "privileged": "2b311bc4a0dbf4093ee6841bfb04e54035b36d705e77ae3b12f2664041628c93",
+        "metadata": "191d2002ef111448bc0389407ee0217915787e5f6f2e40ac432e43657d2d3220",
+        "video": "c647484b8f9a7e9b908ac17725412e973e19208f29ce0c940d6b36b133607737"
+      }
+    },
+    {
+      "episode_id": "scripted-s003101-nominal-r0",
+      "source": "scripted",
+      "condition": "nominal",
+      "mode": "nominal",
+      "scene_seed": 3101,
+      "split": "train",
+      "success": true,
+      "execution_status": "ok",
+      "outcome_class": "full_stack",
+      "outcome": {
+        "final_stable_height_m": 0.2799021492832244,
+        "scored_objects": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "scored_object_count": 4,
+        "elapsed_seconds": 151.3,
+        "time_limit_seconds": 180.0,
+        "stop_reason": "agent_stop",
+        "verification_seconds": 3.0,
+        "finalization_seconds": 10.1,
+        "task_version": 2,
+        "scoring_profile": "upward-support-v2",
+        "park_reached": true
+      },
+      "transitions": 1614,
+      "control_steps": 1513,
+      "rendered": true,
+      "task_return": 0.2799021601676941,
+      "summary": {
+        "final_stable_height_m": 0.2799021492832244,
+        "scored_object_count": 4,
+        "max_instant_height_m": 0.2799228666386324,
+        "max_instant_structure_count": 4,
+        "task_return": 0.2799021601676941,
+        "stage_fraction": {
+          "free_hand": 0.46253869969040246,
+          "touch": 0.08854489164086687,
+          "lifted": 0.4309597523219814,
+          "placing": 0.017956656346749224
+        },
+        "event_counts": {
+          "grasp_attempt": 4,
+          "lift": 4,
+          "grasp_failure": 0,
+          "placement": 4,
+          "drop": 0,
+          "collapse": 0,
+          "ground_fall": 0,
+          "regrasp": 0
+        },
+        "recovered": false,
+        "failure_types": []
+      },
+      "provenance": {
+        "repeat": 0
+      },
+      "timing": {
+        "simulate_s": 5.709170341491699,
+        "labels_s": 0.18813824653625488,
+        "render_s": 0.42382073402404785,
+        "write_s": 0.29044461250305176,
+        "total_s": 6.6115782260894775
+      },
+      "bytes": {
+        "observations": 4751178,
+        "privileged": 2262213,
+        "metadata": 61496,
+        "video": 326879
+      },
+      "observations": "episodes/scripted-s003101-nominal-r0/observations.npz",
+      "privileged": "episodes/scripted-s003101-nominal-r0/privileged.npz",
+      "metadata": "episodes/scripted-s003101-nominal-r0/metadata.json",
+      "video": "episodes/scripted-s003101-nominal-r0/preview.mp4",
+      "sha256": {
+        "observations": "5a984129df2c7daa74c1675d3cffaa45e3af8c9e60ccc6e893fbb4d850252fbd",
+        "privileged": "abc9976fb9d69dd0ff5e090a876920547a18b3b827a8d14fdbc66b877e645268",
+        "metadata": "30def2f54507b5e1c9c458a4ba1dbfe7b7c4e4c6e5a8926589b6d1c53f8ce610",
+        "video": "91e0887be128f4184ac25f764b8b179e078b236f188a977658cd7beac5e8576d"
+      }
+    },
+    {
+      "episode_id": "scripted-s003102-iid-0p05-r0",
+      "source": "scripted",
+      "condition": "iid:0.05",
+      "mode": "iid:0.05",
+      "scene_seed": 3102,
+      "split": "test",
+      "success": true,
+      "execution_status": "ok",
+      "outcome_class": "full_stack",
+      "outcome": {
+        "final_stable_height_m": 0.2799172192028401,
+        "scored_objects": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "scored_object_count": 4,
+        "elapsed_seconds": 149.9,
+        "time_limit_seconds": 180.0,
+        "stop_reason": "agent_stop",
+        "verification_seconds": 3.0,
+        "finalization_seconds": 9.9,
+        "task_version": 2,
+        "scoring_profile": "upward-support-v2",
+        "park_reached": true
+      },
+      "transitions": 1598,
+      "control_steps": 1499,
+      "rendered": true,
+      "task_return": 0.2799172103404999,
+      "summary": {
+        "final_stable_height_m": 0.2799172192028401,
+        "scored_object_count": 4,
+        "max_instant_height_m": 0.2799175102782222,
+        "max_instant_structure_count": 4,
+        "task_return": 0.2799172103404999,
+        "stage_fraction": {
+          "free_hand": 0.4646654158849281,
+          "touch": 0.08818011257035648,
+          "lifted": 0.4271419637273296,
+          "placing": 0.020012507817385866
+        },
+        "event_counts": {
+          "grasp_attempt": 4,
+          "lift": 4,
+          "grasp_failure": 0,
+          "placement": 4,
+          "drop": 0,
+          "collapse": 0,
+          "ground_fall": 0,
+          "regrasp": 0
+        },
+        "recovered": false,
+        "failure_types": []
+      },
+      "provenance": {
+        "repeat": 0
+      },
+      "timing": {
+        "simulate_s": 5.534729242324829,
+        "labels_s": 0.18384957313537598,
+        "render_s": 0.43308115005493164,
+        "write_s": 0.32430291175842285,
+        "total_s": 6.475966453552246
+      },
+      "bytes": {
+        "observations": 5896570,
+        "privileged": 2448472,
+        "metadata": 61502,
+        "video": 334387
+      },
+      "observations": "episodes/scripted-s003102-iid-0p05-r0/observations.npz",
+      "privileged": "episodes/scripted-s003102-iid-0p05-r0/privileged.npz",
+      "metadata": "episodes/scripted-s003102-iid-0p05-r0/metadata.json",
+      "video": "episodes/scripted-s003102-iid-0p05-r0/preview.mp4",
+      "sha256": {
+        "observations": "7e25a83f654f1240fdb4cdcde933b32d1d287d1f04f8614cb86f7c1679b49cc1",
+        "privileged": "f3b4d1a1672284f3f86e05b4352a3a7301a8b850d93ee267bdd91019e5908558",
+        "metadata": "67ee2221bb3fc010ab04481860d8830f407c06c8819569307020a6aefd979e96",
+        "video": "0b8dbcf09f7c16fe7275bbd3dfeb20faf782d57f4544bf00249d33fa442e813d"
+      }
+    },
+    {
+      "episode_id": "scripted-s003102-nominal-r0",
+      "source": "scripted",
+      "condition": "nominal",
+      "mode": "nominal",
+      "scene_seed": 3102,
+      "split": "test",
+      "success": true,
+      "execution_status": "ok",
+      "outcome_class": "full_stack",
+      "outcome": {
+        "final_stable_height_m": 0.2799275668691271,
+        "scored_objects": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "scored_object_count": 4,
+        "elapsed_seconds": 150.8,
+        "time_limit_seconds": 180.0,
+        "stop_reason": "agent_stop",
+        "verification_seconds": 3.0,
+        "finalization_seconds": 10.0,
+        "task_version": 2,
+        "scoring_profile": "upward-support-v2",
+        "park_reached": true
+      },
+      "transitions": 1608,
+      "control_steps": 1508,
+      "rendered": true,
+      "task_return": 0.2799275815486908,
+      "summary": {
+        "final_stable_height_m": 0.2799275668691271,
+        "scored_object_count": 4,
+        "max_instant_height_m": 0.27992796661159736,
+        "max_instant_structure_count": 4,
+        "task_return": 0.2799275815486908,
+        "stage_fraction": {
+          "free_hand": 0.46115599751398384,
+          "touch": 0.08887507768800497,
+          "lifted": 0.4319453076444997,
+          "placing": 0.018023617153511497
+        },
+        "event_counts": {
+          "grasp_attempt": 4,
+          "lift": 4,
+          "grasp_failure": 0,
+          "placement": 4,
+          "drop": 0,
+          "collapse": 0,
+          "ground_fall": 0,
+          "regrasp": 0
+        },
+        "recovered": false,
+        "failure_types": []
+      },
+      "provenance": {
+        "repeat": 0
+      },
+      "timing": {
+        "simulate_s": 5.420390844345093,
+        "labels_s": 0.1860508918762207,
+        "render_s": 0.43761277198791504,
+        "write_s": 0.292435884475708,
+        "total_s": 6.336495399475098
+      },
+      "bytes": {
+        "observations": 5264995,
+        "privileged": 2242846,
+        "metadata": 61501,
+        "video": 336102
+      },
+      "observations": "episodes/scripted-s003102-nominal-r0/observations.npz",
+      "privileged": "episodes/scripted-s003102-nominal-r0/privileged.npz",
+      "metadata": "episodes/scripted-s003102-nominal-r0/metadata.json",
+      "video": "episodes/scripted-s003102-nominal-r0/preview.mp4",
+      "sha256": {
+        "observations": "3fc371b2a67fe145a6f11ae3cbd423696476ee6e32ba6795d097c3671980ccaa",
+        "privileged": "f9706e46f98dc02c460401cb4a1b75b099002342d448ef1bbac61e8b30a59f75",
+        "metadata": "d4f743219b160b566df9831e5091bfee19e6dbd3bfa1eba2a3217aa2cf8ba8d4",
+        "video": "e6e93259e1f6712024a0da0fb2e3794fe52cbc7ff9f4daf59b06c07ce3fc022d"
+      }
+    },
+    {
+      "episode_id": "scripted-s003103-iid-0p05-r0",
+      "source": "scripted",
+      "condition": "iid:0.05",
+      "mode": "iid:0.05",
+      "scene_seed": 3103,
+      "split": "train",
+      "success": true,
+      "execution_status": "ok",
+      "outcome_class": "full_stack",
+      "outcome": {
+        "final_stable_height_m": 0.2799198577554086,
+        "scored_objects": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "scored_object_count": 4,
+        "elapsed_seconds": 152.2,
+        "time_limit_seconds": 180.0,
+        "stop_reason": "agent_stop",
+        "verification_seconds": 3.0,
+        "finalization_seconds": 10.2,
+        "task_version": 2,
+        "scoring_profile": "upward-support-v2",
+        "park_reached": true
+      },
+      "transitions": 1624,
+      "control_steps": 1522,
+      "rendered": true,
+      "task_return": 0.2799198627471924,
+      "summary": {
+        "final_stable_height_m": 0.2799198577554086,
+        "scored_object_count": 4,
+        "max_instant_height_m": 0.2799205636718368,
+        "max_instant_structure_count": 4,
+        "task_return": 0.2799198627471924,
+        "stage_fraction": {
+          "free_hand": 0.4590769230769231,
+          "touch": 0.08307692307692308,
+          "lifted": 0.4356923076923077,
+          "placing": 0.022153846153846152
+        },
+        "event_counts": {
+          "grasp_attempt": 4,
+          "lift": 4,
+          "grasp_failure": 0,
+          "placement": 4,
+          "drop": 0,
+          "collapse": 0,
+          "ground_fall": 0,
+          "regrasp": 0
+        },
+        "recovered": false,
+        "failure_types": []
+      },
+      "provenance": {
+        "repeat": 0
+      },
+      "timing": {
+        "simulate_s": 5.515316724777222,
+        "labels_s": 0.18863654136657715,
+        "render_s": 0.44253063201904297,
+        "write_s": 0.31003737449645996,
+        "total_s": 6.4565253257751465
+      },
+      "bytes": {
+        "observations": 5109503,
+        "privileged": 2522228,
+        "metadata": 60752,
+        "video": 302572
+      },
+      "observations": "episodes/scripted-s003103-iid-0p05-r0/observations.npz",
+      "privileged": "episodes/scripted-s003103-iid-0p05-r0/privileged.npz",
+      "metadata": "episodes/scripted-s003103-iid-0p05-r0/metadata.json",
+      "video": "episodes/scripted-s003103-iid-0p05-r0/preview.mp4",
+      "sha256": {
+        "observations": "eef182561e438598bc3885d876cfcb05ebf01e6d2db8a291aeb3da13b6782b2a",
+        "privileged": "53d78cf51fb9b20c201c2757f60b5e0cc97dd6e1b8de5ed9ceca61737bf625b6",
+        "metadata": "c8a272a4a860b0b9d40f2f5a901d61fed41c0c719bc4706f80646490730b9d9d",
+        "video": "c98f519fae5a1ba3d9f73704de14ae9c83f24fca9a5f169ae5b5e58cafedee91"
+      }
+    },
+    {
+      "episode_id": "scripted-s003103-nominal-r0",
+      "source": "scripted",
+      "condition": "nominal",
+      "mode": "nominal",
+      "scene_seed": 3103,
+      "split": "train",
+      "success": true,
+      "execution_status": "ok",
+      "outcome_class": "full_stack",
+      "outcome": {
+        "final_stable_height_m": 0.2799040684503447,
+        "scored_objects": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "scored_object_count": 4,
+        "elapsed_seconds": 150.9,
+        "time_limit_seconds": 180.0,
+        "stop_reason": "agent_stop",
+        "verification_seconds": 3.0,
+        "finalization_seconds": 10.1,
+        "task_version": 2,
+        "scoring_profile": "upward-support-v2",
+        "park_reached": true
+      },
+      "transitions": 1610,
+      "control_steps": 1509,
+      "rendered": true,
+      "task_return": 0.2799040675163269,
+      "summary": {
+        "final_stable_height_m": 0.2799040684503447,
+        "scored_object_count": 4,
+        "max_instant_height_m": 0.27990487165974764,
+        "max_instant_structure_count": 4,
+        "task_return": 0.2799040675163269,
+        "stage_fraction": {
+          "free_hand": 0.45623836126629425,
+          "touch": 0.09000620732464308,
+          "lifted": 0.43202979515828677,
+          "placing": 0.021725636250775917
+        },
+        "event_counts": {
+          "grasp_attempt": 4,
+          "lift": 4,
+          "grasp_failure": 0,
+          "placement": 4,
+          "drop": 0,
+          "collapse": 0,
+          "ground_fall": 0,
+          "regrasp": 0
+        },
+        "recovered": false,
+        "failure_types": []
+      },
+      "provenance": {
+        "repeat": 0
+      },
+      "timing": {
+        "simulate_s": 5.3768768310546875,
+        "labels_s": 0.18842482566833496,
+        "render_s": 0.43483495712280273,
+        "write_s": 0.28057146072387695,
+        "total_s": 6.28071403503418
+      },
+      "bytes": {
+        "observations": 4390446,
+        "privileged": 2278082,
+        "metadata": 60750,
+        "video": 297110
+      },
+      "observations": "episodes/scripted-s003103-nominal-r0/observations.npz",
+      "privileged": "episodes/scripted-s003103-nominal-r0/privileged.npz",
+      "metadata": "episodes/scripted-s003103-nominal-r0/metadata.json",
+      "video": "episodes/scripted-s003103-nominal-r0/preview.mp4",
+      "sha256": {
+        "observations": "2f478dd08b45916b7928863295fba91d36caacf7706c027c9e907979babb87c4",
+        "privileged": "c0ce71a5c74a89f0257df3d70208f97bd52c66b40c95fc50c3c9fef23d31e565",
+        "metadata": "b70dc740a5ad4d1131ad56a9be0e253591b4b2b81716fe04c0226a891d751de6",
+        "video": "d2b557401713d1243d34f5e7b74796dfca156e01058a0c0cc7a0c624e9d3d8a7"
+      }
+    },
+    {
+      "episode_id": "scripted-s003104-iid-0p05-r0",
+      "source": "scripted",
+      "condition": "iid:0.05",
+      "mode": "iid:0.05",
+      "scene_seed": 3104,
+      "split": "train",
+      "success": false,
+      "execution_status": "ok",
+      "outcome_class": "no_stable_height",
+      "outcome": {
+        "final_stable_height_m": 0.0,
+        "scored_objects": [],
+        "scored_object_count": 0,
+        "elapsed_seconds": 21.8,
+        "time_limit_seconds": 180.0,
+        "stop_reason": "agent_stop",
+        "verification_seconds": 3.0,
+        "finalization_seconds": 8.9,
+        "task_version": 2,
+        "scoring_profile": "upward-support-v2",
+        "park_reached": true
+      },
+      "transitions": 307,
+      "control_steps": 218,
+      "rendered": true,
+      "task_return": 0.0,
+      "summary": {
+        "final_stable_height_m": 0.0,
+        "scored_object_count": 0,
+        "max_instant_height_m": 0.0,
+        "max_instant_structure_count": 0,
+        "task_return": 0.0,
+        "stage_fraction": {
+          "free_hand": 0.9155844155844156,
+          "touch": 0.07792207792207792,
+          "lifted": 0.006493506493506494,
+          "placing": 0.0
+        },
+        "event_counts": {
+          "grasp_attempt": 1,
+          "lift": 1,
+          "grasp_failure": 0,
+          "placement": 0,
+          "drop": 1,
+          "collapse": 0,
+          "ground_fall": 0,
+          "regrasp": 0
+        },
+        "recovered": false,
+        "failure_types": [
+          "drop"
+        ]
+      },
+      "provenance": {
+        "repeat": 0
+      },
+      "timing": {
+        "simulate_s": 0.6273424625396729,
+        "labels_s": 0.02592182159423828,
+        "render_s": 0.158890962600708,
+        "write_s": 0.06408500671386719,
+        "total_s": 0.8762428760528564
+      },
+      "bytes": {
+        "observations": 1072054,
+        "privileged": 341625,
+        "metadata": 56352,
+        "video": 84399
+      },
+      "observations": "episodes/scripted-s003104-iid-0p05-r0/observations.npz",
+      "privileged": "episodes/scripted-s003104-iid-0p05-r0/privileged.npz",
+      "metadata": "episodes/scripted-s003104-iid-0p05-r0/metadata.json",
+      "video": "episodes/scripted-s003104-iid-0p05-r0/preview.mp4",
+      "sha256": {
+        "observations": "fbe346d91f538054707a705e23638270ab65d33141eb208eb397f3cde29effe3",
+        "privileged": "c5bd03c00ad53a9f3440e2d8068fdb797da86c6fb800d947d831f0a81e4cf339",
+        "metadata": "3d218e7e1aa94479b6c36aa6c6d20f0dd994721889831f4e878d2508fac016a9",
+        "video": "7b120e6285ae642d2ecbe42542a6c8ebb99eed2085b4b6bef112877ab73e6219"
+      }
+    },
+    {
+      "episode_id": "scripted-s003104-nominal-r0",
+      "source": "scripted",
+      "condition": "nominal",
+      "mode": "nominal",
+      "scene_seed": 3104,
+      "split": "train",
+      "success": true,
+      "execution_status": "ok",
+      "outcome_class": "full_stack",
+      "outcome": {
+        "final_stable_height_m": 0.2799039328205062,
+        "scored_objects": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "scored_object_count": 4,
+        "elapsed_seconds": 150.3,
+        "time_limit_seconds": 180.0,
+        "stop_reason": "agent_stop",
+        "verification_seconds": 3.0,
+        "finalization_seconds": 10.1,
+        "task_version": 2,
+        "scoring_profile": "upward-support-v2",
+        "park_reached": true
+      },
+      "transitions": 1604,
+      "control_steps": 1503,
+      "rendered": true,
+      "task_return": 0.27990391850471497,
+      "summary": {
+        "final_stable_height_m": 0.2799039328205062,
+        "scored_object_count": 4,
+        "max_instant_height_m": 0.281529460780612,
+        "max_instant_structure_count": 4,
+        "task_return": 0.27990391850471497,
+        "stage_fraction": {
+          "free_hand": 0.4485981308411215,
+          "touch": 0.09532710280373832,
+          "lifted": 0.4367601246105919,
+          "placing": 0.019314641744548288
+        },
+        "event_counts": {
+          "grasp_attempt": 5,
+          "lift": 4,
+          "grasp_failure": 1,
+          "placement": 3,
+          "drop": 0,
+          "collapse": 0,
+          "ground_fall": 0,
+          "regrasp": 0
+        },
+        "recovered": false,
+        "failure_types": [
+          "grasp_failure"
+        ]
+      },
+      "provenance": {
+        "repeat": 0
+      },
+      "timing": {
+        "simulate_s": 5.1243085861206055,
+        "labels_s": 0.1845698356628418,
+        "render_s": 0.43953704833984375,
+        "write_s": 0.28442835807800293,
+        "total_s": 6.032848834991455
+      },
+      "bytes": {
+        "observations": 4673629,
+        "privileged": 2245647,
+        "metadata": 60864,
+        "video": 321459
+      },
+      "observations": "episodes/scripted-s003104-nominal-r0/observations.npz",
+      "privileged": "episodes/scripted-s003104-nominal-r0/privileged.npz",
+      "metadata": "episodes/scripted-s003104-nominal-r0/metadata.json",
+      "video": "episodes/scripted-s003104-nominal-r0/preview.mp4",
+      "sha256": {
+        "observations": "0d40b6e65242c68b827cdeeaaab1d6741b7820d19abbb17dcdfb9a9552d206cd",
+        "privileged": "8917e0eb2918c10d08238ed3c17ccef1e584346f790e753fb2b6e2e15c690a4e",
+        "metadata": "2665549bb8b9789d915cb5f2de477b6ab6b5757bee7fd748c8b13fe922255019",
+        "video": "420374574a0ebea3c2d4067f69cdc8832102043f182360d2f71de6583ceb490d"
+      }
+    },
+    {
+      "episode_id": "scripted-s003105-iid-0p05-r0",
+      "source": "scripted",
+      "condition": "iid:0.05",
+      "mode": "iid:0.05",
+      "scene_seed": 3105,
+      "split": "test",
+      "success": true,
+      "execution_status": "ok",
+      "outcome_class": "full_stack",
+      "outcome": {
+        "final_stable_height_m": 0.279932747628801,
+        "scored_objects": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "scored_object_count": 4,
+        "elapsed_seconds": 150.1,
+        "time_limit_seconds": 180.0,
+        "stop_reason": "agent_stop",
+        "verification_seconds": 3.0,
+        "finalization_seconds": 10.1,
+        "task_version": 2,
+        "scoring_profile": "upward-support-v2",
+        "park_reached": true
+      },
+      "transitions": 1602,
+      "control_steps": 1501,
+      "rendered": true,
+      "task_return": 0.27993273735046387,
+      "summary": {
+        "final_stable_height_m": 0.279932747628801,
+        "scored_object_count": 4,
+        "max_instant_height_m": 0.2799328073735682,
+        "max_instant_structure_count": 4,
+        "task_return": 0.27993273735046387,
+        "stage_fraction": {
+          "free_hand": 0.462882096069869,
+          "touch": 0.08608858390517779,
+          "lifted": 0.43480973175296317,
+          "placing": 0.016219588271990017
+        },
+        "event_counts": {
+          "grasp_attempt": 4,
+          "lift": 4,
+          "grasp_failure": 0,
+          "placement": 4,
+          "drop": 0,
+          "collapse": 0,
+          "ground_fall": 0,
+          "regrasp": 0
+        },
+        "recovered": false,
+        "failure_types": []
+      },
+      "provenance": {
+        "repeat": 0
+      },
+      "timing": {
+        "simulate_s": 6.001214504241943,
+        "labels_s": 0.185227632522583,
+        "render_s": 0.43672657012939453,
+        "write_s": 0.3132317066192627,
+        "total_s": 6.936404228210449
+      },
+      "bytes": {
+        "observations": 5372502,
+        "privileged": 2442444,
+        "metadata": 61539,
+        "video": 323633
+      },
+      "observations": "episodes/scripted-s003105-iid-0p05-r0/observations.npz",
+      "privileged": "episodes/scripted-s003105-iid-0p05-r0/privileged.npz",
+      "metadata": "episodes/scripted-s003105-iid-0p05-r0/metadata.json",
+      "video": "episodes/scripted-s003105-iid-0p05-r0/preview.mp4",
+      "sha256": {
+        "observations": "782b9c54afabffecceadcd161dfead395c941df47ef74d8d5870ee1ca9dead90",
+        "privileged": "d3ea4c2168e37e37297c5739020561b73325f00c853ffbe59a5c6809827b782c",
+        "metadata": "3ae5e556356e520ef3001a838119027fecdd4b409f5700a1e13c87a2727895ea",
+        "video": "be11f727afc75ca1a9a7543f67af3c120374f9c7a11b1802ef5a770392d48696"
+      }
+    },
+    {
+      "episode_id": "scripted-s003105-nominal-r0",
+      "source": "scripted",
+      "condition": "nominal",
+      "mode": "nominal",
+      "scene_seed": 3105,
+      "split": "test",
+      "success": true,
+      "execution_status": "ok",
+      "outcome_class": "full_stack",
+      "outcome": {
+        "final_stable_height_m": 0.27989759292966676,
+        "scored_objects": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "scored_object_count": 4,
+        "elapsed_seconds": 150.7,
+        "time_limit_seconds": 180.0,
+        "stop_reason": "agent_stop",
+        "verification_seconds": 3.0,
+        "finalization_seconds": 10.1,
+        "task_version": 2,
+        "scoring_profile": "upward-support-v2",
+        "park_reached": true
+      },
+      "transitions": 1608,
+      "control_steps": 1507,
+      "rendered": true,
+      "task_return": 0.2798976004123688,
+      "summary": {
+        "final_stable_height_m": 0.27989759292966676,
+        "scored_object_count": 4,
+        "max_instant_height_m": 0.27989806626223135,
+        "max_instant_structure_count": 4,
+        "task_return": 0.2798976004123688,
+        "stage_fraction": {
+          "free_hand": 0.4605344934742076,
+          "touch": 0.08949658172778123,
+          "lifted": 0.42945929148539463,
+          "placing": 0.020509633312616533
+        },
+        "event_counts": {
+          "grasp_attempt": 4,
+          "lift": 4,
+          "grasp_failure": 0,
+          "placement": 4,
+          "drop": 0,
+          "collapse": 0,
+          "ground_fall": 0,
+          "regrasp": 0
+        },
+        "recovered": false,
+        "failure_types": []
+      },
+      "provenance": {
+        "repeat": 0
+      },
+      "timing": {
+        "simulate_s": 5.435842037200928,
+        "labels_s": 0.18648195266723633,
+        "render_s": 0.43747878074645996,
+        "write_s": 0.29314112663269043,
+        "total_s": 6.352948188781738
+      },
+      "bytes": {
+        "observations": 4725511,
+        "privileged": 2221419,
+        "metadata": 61543,
+        "video": 319291
+      },
+      "observations": "episodes/scripted-s003105-nominal-r0/observations.npz",
+      "privileged": "episodes/scripted-s003105-nominal-r0/privileged.npz",
+      "metadata": "episodes/scripted-s003105-nominal-r0/metadata.json",
+      "video": "episodes/scripted-s003105-nominal-r0/preview.mp4",
+      "sha256": {
+        "observations": "77a48c994b8263286446dfdd58a195cf7f08421b30ab4a8dde17f9e00ed57053",
+        "privileged": "0c49e872141c4a0bb22c39cb139dcf7ba9013a7b3b3cf1ebcd7b74c8d1894a60",
+        "metadata": "4db71fe066422489b231af1c3901c88edc90a54cfa2286e7a70271ff9620091e",
+        "video": "5d15c35f5a50de244cef667d42ed7c2c77d43435b44bb82a3c032cd1e84d2950"
+      }
+    },
+    {
+      "episode_id": "scripted-s003106-iid-0p05-r0",
+      "source": "scripted",
+      "condition": "iid:0.05",
+      "mode": "iid:0.05",
+      "scene_seed": 3106,
+      "split": "val",
+      "success": true,
+      "execution_status": "ok",
+      "outcome_class": "full_stack",
+      "outcome": {
+        "final_stable_height_m": 0.2799044377606906,
+        "scored_objects": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "scored_object_count": 4,
+        "elapsed_seconds": 152.7,
+        "time_limit_seconds": 180.0,
+        "stop_reason": "agent_stop",
+        "verification_seconds": 3.0,
+        "finalization_seconds": 10.2,
+        "task_version": 2,
+        "scoring_profile": "upward-support-v2",
+        "park_reached": true
+      },
+      "transitions": 1629,
+      "control_steps": 1527,
+      "rendered": true,
+      "task_return": 0.27990442514419556,
+      "summary": {
+        "final_stable_height_m": 0.2799044377606906,
+        "scored_object_count": 4,
+        "max_instant_height_m": 0.2799045026531604,
+        "max_instant_structure_count": 4,
+        "task_return": 0.27990442514419556,
+        "stage_fraction": {
+          "free_hand": 0.454601226993865,
+          "touch": 0.08466257668711656,
+          "lifted": 0.43803680981595094,
+          "placing": 0.022699386503067485
+        },
+        "event_counts": {
+          "grasp_attempt": 4,
+          "lift": 4,
+          "grasp_failure": 0,
+          "placement": 4,
+          "drop": 0,
+          "collapse": 0,
+          "ground_fall": 0,
+          "regrasp": 0
+        },
+        "recovered": false,
+        "failure_types": []
+      },
+      "provenance": {
+        "repeat": 0
+      },
+      "timing": {
+        "simulate_s": 5.66033148765564,
+        "labels_s": 0.19428491592407227,
+        "render_s": 0.44761133193969727,
+        "write_s": 0.30881595611572266,
+        "total_s": 6.6110475063323975
+      },
+      "bytes": {
+        "observations": 5325651,
+        "privileged": 2505448,
+        "metadata": 60749,
+        "video": 304161
+      },
+      "observations": "episodes/scripted-s003106-iid-0p05-r0/observations.npz",
+      "privileged": "episodes/scripted-s003106-iid-0p05-r0/privileged.npz",
+      "metadata": "episodes/scripted-s003106-iid-0p05-r0/metadata.json",
+      "video": "episodes/scripted-s003106-iid-0p05-r0/preview.mp4",
+      "sha256": {
+        "observations": "35b132dc6861bd60048ee7903612ea9305bab5aae83bd3a4e59338197e78d852",
+        "privileged": "153ad7cba21204c66945da4368b266389133dba4d30deb5061f659ffcba59ec3",
+        "metadata": "eb2571edc9f03c526d1086690111c0fe895caa38d95a24cabf8198f8c78d5df4",
+        "video": "f77e14087a7a78984a1b3311a01a700d46b17028183958647ddcef28e957bffc"
+      }
+    },
+    {
+      "episode_id": "scripted-s003106-nominal-r0",
+      "source": "scripted",
+      "condition": "nominal",
+      "mode": "nominal",
+      "scene_seed": 3106,
+      "split": "val",
+      "success": true,
+      "execution_status": "ok",
+      "outcome_class": "full_stack",
+      "outcome": {
+        "final_stable_height_m": 0.2799045082912499,
+        "scored_objects": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "scored_object_count": 4,
+        "elapsed_seconds": 151.3,
+        "time_limit_seconds": 180.0,
+        "stop_reason": "agent_stop",
+        "verification_seconds": 3.0,
+        "finalization_seconds": 10.1,
+        "task_version": 2,
+        "scoring_profile": "upward-support-v2",
+        "park_reached": true
+      },
+      "transitions": 1614,
+      "control_steps": 1513,
+      "rendered": true,
+      "task_return": 0.27990448474884033,
+      "summary": {
+        "final_stable_height_m": 0.2799045082912499,
+        "scored_object_count": 4,
+        "max_instant_height_m": 0.2799048663528596,
+        "max_instant_structure_count": 4,
+        "task_return": 0.27990448474884033,
+        "stage_fraction": {
+          "free_hand": 0.4588235294117647,
+          "touch": 0.08854489164086687,
+          "lifted": 0.43157894736842106,
+          "placing": 0.021052631578947368
+        },
+        "event_counts": {
+          "grasp_attempt": 4,
+          "lift": 4,
+          "grasp_failure": 0,
+          "placement": 4,
+          "drop": 0,
+          "collapse": 0,
+          "ground_fall": 0,
+          "regrasp": 0
+        },
+        "recovered": false,
+        "failure_types": []
+      },
+      "provenance": {
+        "repeat": 0
+      },
+      "timing": {
+        "simulate_s": 5.448847055435181,
+        "labels_s": 0.18869566917419434,
+        "render_s": 0.4409611225128174,
+        "write_s": 0.2792181968688965,
+        "total_s": 6.3577258586883545
+      },
+      "bytes": {
+        "observations": 4599562,
+        "privileged": 2254897,
+        "metadata": 60745,
+        "video": 300144
+      },
+      "observations": "episodes/scripted-s003106-nominal-r0/observations.npz",
+      "privileged": "episodes/scripted-s003106-nominal-r0/privileged.npz",
+      "metadata": "episodes/scripted-s003106-nominal-r0/metadata.json",
+      "video": "episodes/scripted-s003106-nominal-r0/preview.mp4",
+      "sha256": {
+        "observations": "91113e8d15b8f26727f4b670f2f06196422181dd7330da365218fa386bff6308",
+        "privileged": "4dde476571660cd887d3ebb89194882b090e756107c33903e3aebffa072dc340",
+        "metadata": "d6f86cbbf168f8b51e24988459407218ec98da3d0c44a1a2876c4827fc55348f",
+        "video": "3b3a07d532af33c564f9d8195c639ac2df7dac2d87936af02b02571086b426ce"
+      }
+    },
+    {
+      "episode_id": "scripted-s003107-iid-0p05-r0",
+      "source": "scripted",
+      "condition": "iid:0.05",
+      "mode": "iid:0.05",
+      "scene_seed": 3107,
+      "split": "train",
+      "success": true,
+      "execution_status": "ok",
+      "outcome_class": "full_stack",
+      "outcome": {
+        "final_stable_height_m": 0.27989320953728086,
+        "scored_objects": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "scored_object_count": 4,
+        "elapsed_seconds": 151.9,
+        "time_limit_seconds": 180.0,
+        "stop_reason": "agent_stop",
+        "verification_seconds": 3.0,
+        "finalization_seconds": 10.3,
+        "task_version": 2,
+        "scoring_profile": "upward-support-v2",
+        "park_reached": true
+      },
+      "transitions": 1622,
+      "control_steps": 1519,
+      "rendered": true,
+      "task_return": 0.2798932194709778,
+      "summary": {
+        "final_stable_height_m": 0.27989320953728086,
+        "scored_object_count": 4,
+        "max_instant_height_m": 0.2798932189550563,
+        "max_instant_structure_count": 4,
+        "task_return": 0.2798932194709778,
+        "stage_fraction": {
+          "free_hand": 0.4553296364756624,
+          "touch": 0.08564386937769562,
+          "lifted": 0.43869377695625383,
+          "placing": 0.02033271719038817
+        },
+        "event_counts": {
+          "grasp_attempt": 4,
+          "lift": 4,
+          "grasp_failure": 0,
+          "placement": 4,
+          "drop": 0,
+          "collapse": 0,
+          "ground_fall": 0,
+          "regrasp": 0
+        },
+        "recovered": false,
+        "failure_types": []
+      },
+      "provenance": {
+        "repeat": 0
+      },
+      "timing": {
+        "simulate_s": 5.793682813644409,
+        "labels_s": 0.18904685974121094,
+        "render_s": 0.43871259689331055,
+        "write_s": 0.35692501068115234,
+        "total_s": 6.77837061882019
+      },
+      "bytes": {
+        "observations": 5635964,
+        "privileged": 2503751,
+        "metadata": 61492,
+        "video": 302388
+      },
+      "observations": "episodes/scripted-s003107-iid-0p05-r0/observations.npz",
+      "privileged": "episodes/scripted-s003107-iid-0p05-r0/privileged.npz",
+      "metadata": "episodes/scripted-s003107-iid-0p05-r0/metadata.json",
+      "video": "episodes/scripted-s003107-iid-0p05-r0/preview.mp4",
+      "sha256": {
+        "observations": "dd3e8b86567e17e10a0a16a61c242f7e3b03ea02d9d7c9a78b916bbc36ae5861",
+        "privileged": "c6e6e9993807e32d7b1aca8862215c725ce815b63a6e65bbbc40e64d81c543cf",
+        "metadata": "a02bead5e162c5d331e9a5f03f3894513945e19ae03a12ce08cfbdb21a59964d",
+        "video": "6b143fb09f442166169b5e09c93d52db9637591b9a20e839c79be3a668d65661"
+      }
+    },
+    {
+      "episode_id": "scripted-s003107-nominal-r0",
+      "source": "scripted",
+      "condition": "nominal",
+      "mode": "nominal",
+      "scene_seed": 3107,
+      "split": "train",
+      "success": true,
+      "execution_status": "ok",
+      "outcome_class": "full_stack",
+      "outcome": {
+        "final_stable_height_m": 0.2798786244991078,
+        "scored_objects": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "scored_object_count": 4,
+        "elapsed_seconds": 151.0,
+        "time_limit_seconds": 180.0,
+        "stop_reason": "agent_stop",
+        "verification_seconds": 3.0,
+        "finalization_seconds": 10.1,
+        "task_version": 2,
+        "scoring_profile": "upward-support-v2",
+        "park_reached": true
+      },
+      "transitions": 1611,
+      "control_steps": 1510,
+      "rendered": true,
+      "task_return": 0.2798786163330078,
+      "summary": {
+        "final_stable_height_m": 0.2798786244991078,
+        "scored_object_count": 4,
+        "max_instant_height_m": 0.27988757836272304,
+        "max_instant_structure_count": 4,
+        "task_return": 0.2798786163330078,
+        "stage_fraction": {
+          "free_hand": 0.46029776674937967,
+          "touch": 0.08995037220843673,
+          "lifted": 0.4317617866004963,
+          "placing": 0.017990074441687345
+        },
+        "event_counts": {
+          "grasp_attempt": 4,
+          "lift": 4,
+          "grasp_failure": 0,
+          "placement": 4,
+          "drop": 0,
+          "collapse": 0,
+          "ground_fall": 0,
+          "regrasp": 0
+        },
+        "recovered": false,
+        "failure_types": []
+      },
+      "provenance": {
+        "repeat": 0
+      },
+      "timing": {
+        "simulate_s": 5.560494899749756,
+        "labels_s": 0.18894672393798828,
+        "render_s": 0.44191551208496094,
+        "write_s": 0.2881925106048584,
+        "total_s": 6.479554891586304
+      },
+      "bytes": {
+        "observations": 4913211,
+        "privileged": 2260762,
+        "metadata": 61486,
+        "video": 301032
+      },
+      "observations": "episodes/scripted-s003107-nominal-r0/observations.npz",
+      "privileged": "episodes/scripted-s003107-nominal-r0/privileged.npz",
+      "metadata": "episodes/scripted-s003107-nominal-r0/metadata.json",
+      "video": "episodes/scripted-s003107-nominal-r0/preview.mp4",
+      "sha256": {
+        "observations": "c0e721a5374970bdc833097d229f34bc6c612f468231def69f707a456e98cee9",
+        "privileged": "4b0c79b2cdbd543c4435accd5cdedd31a40b68789fd6665b1da2b9761bb3cf9d",
+        "metadata": "f8d0a1e2a1732fd939d7bdb1990303934f044baf74ef33428bffe69307e8f987",
+        "video": "aa28278b2e0112ccbe9384fae45f3afb63fb4ea2038c91f9c32031b701bcb54e"
+      }
+    },
+    {
+      "episode_id": "scripted-s003108-iid-0p05-r0",
+      "source": "scripted",
+      "condition": "iid:0.05",
+      "mode": "iid:0.05",
+      "scene_seed": 3108,
+      "split": "test",
+      "success": false,
+      "execution_status": "ok",
+      "outcome_class": "partial_stack",
+      "outcome": {
+        "final_stable_height_m": 0.05499147829715703,
+        "scored_objects": [
+          0
+        ],
+        "scored_object_count": 1,
+        "elapsed_seconds": 53.3,
+        "time_limit_seconds": 180.0,
+        "stop_reason": "agent_stop",
+        "verification_seconds": 3.0,
+        "finalization_seconds": 9.9,
+        "task_version": 2,
+        "scoring_profile": "upward-support-v2",
+        "park_reached": true
+      },
+      "transitions": 632,
+      "control_steps": 533,
+      "rendered": true,
+      "task_return": 0.054991479963064194,
+      "summary": {
+        "final_stable_height_m": 0.05499147829715703,
+        "scored_object_count": 1,
+        "max_instant_height_m": 0.054999022685915055,
+        "max_instant_structure_count": 1,
+        "task_return": 0.054991479963064194,
+        "stage_fraction": {
+          "free_hand": 0.5608214849921012,
+          "touch": 0.10426540284360189,
+          "lifted": 0.334913112164297,
+          "placing": 0.0
+        },
+        "event_counts": {
+          "grasp_attempt": 2,
+          "lift": 2,
+          "grasp_failure": 0,
+          "placement": 1,
+          "drop": 1,
+          "collapse": 0,
+          "ground_fall": 0,
+          "regrasp": 0
+        },
+        "recovered": false,
+        "failure_types": [
+          "drop"
+        ]
+      },
+      "provenance": {
+        "repeat": 0
+      },
+      "timing": {
+        "simulate_s": 1.8481945991516113,
+        "labels_s": 0.06496000289916992,
+        "render_s": 0.22313499450683594,
+        "write_s": 0.1297297477722168,
+        "total_s": 2.2660233974456787
+      },
+      "bytes": {
+        "observations": 2323205,
+        "privileged": 783815,
+        "metadata": 58665,
+        "video": 137051
+      },
+      "observations": "episodes/scripted-s003108-iid-0p05-r0/observations.npz",
+      "privileged": "episodes/scripted-s003108-iid-0p05-r0/privileged.npz",
+      "metadata": "episodes/scripted-s003108-iid-0p05-r0/metadata.json",
+      "video": "episodes/scripted-s003108-iid-0p05-r0/preview.mp4",
+      "sha256": {
+        "observations": "827f97bcc66f6f3fccf30bef16a3a598a65aa74452413880e8ecb1f4087720aa",
+        "privileged": "56f64b46e1f48251d06d381ff28f4b4b58f0ff65f2cbc22f6997b29993817e32",
+        "metadata": "c8b502313965d6b6caaaa9c48ae62ea10b69d37fb4016878f76d49819f9b8f90",
+        "video": "6b4800d258dd50a0e16aafe429a2e7c3ff00c6c3ed60772b3331cde8a6d34a58"
+      }
+    },
+    {
+      "episode_id": "scripted-s003108-nominal-r0",
+      "source": "scripted",
+      "condition": "nominal",
+      "mode": "nominal",
+      "scene_seed": 3108,
+      "split": "test",
+      "success": false,
+      "execution_status": "ok",
+      "outcome_class": "partial_stack",
+      "outcome": {
+        "final_stable_height_m": 0.05498697704232516,
+        "scored_objects": [
+          0
+        ],
+        "scored_object_count": 1,
+        "elapsed_seconds": 150.6,
+        "time_limit_seconds": 180.0,
+        "stop_reason": "agent_stop",
+        "verification_seconds": 3.0,
+        "finalization_seconds": 10.2,
+        "task_version": 2,
+        "scoring_profile": "upward-support-v2",
+        "park_reached": true
+      },
+      "transitions": 1608,
+      "control_steps": 1506,
+      "rendered": true,
+      "task_return": 0.05498699098825455,
+      "summary": {
+        "final_stable_height_m": 0.05498697704232516,
+        "scored_object_count": 1,
+        "max_instant_height_m": 0.28106216903805936,
+        "max_instant_structure_count": 4,
+        "task_return": 0.05498699098825455,
+        "stage_fraction": {
+          "free_hand": 0.4592914853946551,
+          "touch": 0.08514605344934742,
+          "lifted": 0.4394033561218148,
+          "placing": 0.016159105034182723
+        },
+        "event_counts": {
+          "grasp_attempt": 4,
+          "lift": 4,
+          "grasp_failure": 0,
+          "placement": 4,
+          "drop": 0,
+          "collapse": 3,
+          "ground_fall": 1,
+          "regrasp": 0
+        },
+        "recovered": false,
+        "failure_types": [
+          "collapse",
+          "ground_fall"
+        ]
+      },
+      "provenance": {
+        "repeat": 0
+      },
+      "timing": {
+        "simulate_s": 5.31891393661499,
+        "labels_s": 0.19055485725402832,
+        "render_s": 0.44166111946105957,
+        "write_s": 0.30357933044433594,
+        "total_s": 6.254713773727417
+      },
+      "bytes": {
+        "observations": 5241796,
+        "privileged": 2296226,
+        "metadata": 61904,
+        "video": 323068
+      },
+      "observations": "episodes/scripted-s003108-nominal-r0/observations.npz",
+      "privileged": "episodes/scripted-s003108-nominal-r0/privileged.npz",
+      "metadata": "episodes/scripted-s003108-nominal-r0/metadata.json",
+      "video": "episodes/scripted-s003108-nominal-r0/preview.mp4",
+      "sha256": {
+        "observations": "aa23a94e1baf06cbaa20180c522e2f78439e978ca69f9cf32af98af41a7a0371",
+        "privileged": "1eb32c4a976e37af5bdc4e237696b1cbad5711ecfcb8f4b8013f9450924b3538",
+        "metadata": "29386ff0363250b4f3a3617693cee415045028471f85f4c1bce62742a652108a",
+        "video": "8ad07f486772e55d435ebd4507a9c7bb97bf79ec3540e18905d865e95d7aad15"
+      }
+    },
+    {
+      "episode_id": "scripted-s003109-iid-0p05-r0",
+      "source": "scripted",
+      "condition": "iid:0.05",
+      "mode": "iid:0.05",
+      "scene_seed": 3109,
+      "split": "train",
+      "success": false,
+      "execution_status": "ok",
+      "outcome_class": "no_stable_height",
+      "outcome": {
+        "final_stable_height_m": 0.0,
+        "scored_objects": [],
+        "scored_object_count": 0,
+        "elapsed_seconds": 20.5,
+        "time_limit_seconds": 180.0,
+        "stop_reason": "agent_stop",
+        "verification_seconds": 3.0,
+        "finalization_seconds": 10.3,
+        "task_version": 2,
+        "scoring_profile": "upward-support-v2",
+        "park_reached": true
+      },
+      "transitions": 308,
+      "control_steps": 205,
+      "rendered": true,
+      "task_return": 0.0,
+      "summary": {
+        "final_stable_height_m": 0.0,
+        "scored_object_count": 0,
+        "max_instant_height_m": 0.0,
+        "max_instant_structure_count": 0,
+        "task_return": 0.0,
+        "stage_fraction": {
+          "free_hand": 0.9093851132686084,
+          "touch": 0.07766990291262135,
+          "lifted": 0.012944983818770227,
+          "placing": 0.0
+        },
+        "event_counts": {
+          "grasp_attempt": 1,
+          "lift": 1,
+          "grasp_failure": 0,
+          "placement": 0,
+          "drop": 1,
+          "collapse": 0,
+          "ground_fall": 0,
+          "regrasp": 0
+        },
+        "recovered": false,
+        "failure_types": [
+          "drop"
+        ]
+      },
+      "provenance": {
+        "repeat": 0
+      },
+      "timing": {
+        "simulate_s": 0.6269416809082031,
+        "labels_s": 0.025848865509033203,
+        "render_s": 0.15735292434692383,
+        "write_s": 0.061669349670410156,
+        "total_s": 0.871819019317627
+      },
+      "bytes": {
+        "observations": 1087654,
+        "privileged": 338233,
+        "metadata": 57112,
+        "video": 93970
+      },
+      "observations": "episodes/scripted-s003109-iid-0p05-r0/observations.npz",
+      "privileged": "episodes/scripted-s003109-iid-0p05-r0/privileged.npz",
+      "metadata": "episodes/scripted-s003109-iid-0p05-r0/metadata.json",
+      "video": "episodes/scripted-s003109-iid-0p05-r0/preview.mp4",
+      "sha256": {
+        "observations": "4b5c5cc3f2e27cd3afe0489deacf32d945c9e57263bba4bae2b3ad6ac3935a77",
+        "privileged": "ee180c1409f36b6f4083e05bdfdcd8f2f9f7542517f3703b95d24f5015297a3f",
+        "metadata": "dc6dcc74687ff7ff06d8107baa5baf057a62e56ec06ad5da93a8b5b5f85d3c95",
+        "video": "dcee461e728afb4c23188c94c822eda0f388df76a7538f7b7c452489f959972d"
+      }
+    },
+    {
+      "episode_id": "scripted-s003109-nominal-r0",
+      "source": "scripted",
+      "condition": "nominal",
+      "mode": "nominal",
+      "scene_seed": 3109,
+      "split": "train",
+      "success": true,
+      "execution_status": "ok",
+      "outcome_class": "full_stack",
+      "outcome": {
+        "final_stable_height_m": 0.2799408327288062,
+        "scored_objects": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "scored_object_count": 4,
+        "elapsed_seconds": 151.0,
+        "time_limit_seconds": 180.0,
+        "stop_reason": "agent_stop",
+        "verification_seconds": 3.0,
+        "finalization_seconds": 10.0,
+        "task_version": 2,
+        "scoring_profile": "upward-support-v2",
+        "park_reached": true
+      },
+      "transitions": 1610,
+      "control_steps": 1510,
+      "rendered": true,
+      "task_return": 0.2799408435821533,
+      "summary": {
+        "final_stable_height_m": 0.2799408327288062,
+        "scored_object_count": 4,
+        "max_instant_height_m": 0.27994084050922996,
+        "max_instant_structure_count": 4,
+        "task_return": 0.2799408435821533,
+        "stage_fraction": {
+          "free_hand": 0.4618249534450652,
+          "touch": 0.08441961514587212,
+          "lifted": 0.43265052762259465,
+          "placing": 0.02110490378646803
+        },
+        "event_counts": {
+          "grasp_attempt": 4,
+          "lift": 4,
+          "grasp_failure": 0,
+          "placement": 4,
+          "drop": 0,
+          "collapse": 0,
+          "ground_fall": 0,
+          "regrasp": 0
+        },
+        "recovered": false,
+        "failure_types": []
+      },
+      "provenance": {
+        "repeat": 0
+      },
+      "timing": {
+        "simulate_s": 5.430479526519775,
+        "labels_s": 0.18708062171936035,
+        "render_s": 0.424121618270874,
+        "write_s": 0.2884070873260498,
+        "total_s": 6.3300940990448
+      },
+      "bytes": {
+        "observations": 5141737,
+        "privileged": 2255709,
+        "metadata": 61508,
+        "video": 325731
+      },
+      "observations": "episodes/scripted-s003109-nominal-r0/observations.npz",
+      "privileged": "episodes/scripted-s003109-nominal-r0/privileged.npz",
+      "metadata": "episodes/scripted-s003109-nominal-r0/metadata.json",
+      "video": "episodes/scripted-s003109-nominal-r0/preview.mp4",
+      "sha256": {
+        "observations": "13898ee851ae5110050dea902dbe936f852cdec58a9aa94f4755633555d12aaf",
+        "privileged": "d6e50349ffa1ce985dfa68b0630f45c0c97fe837bf5cbfaa8b52791c59084372",
+        "metadata": "fea9014d3d1a0e79042ba99ed61741f078a7ae197a71f498aa8c7823bb138d45",
+        "video": "8921340e45038beb9a41d3c13dc830736c30f92b4397c493a5b5527c02fd97be"
+      }
+    },
+    {
+      "episode_id": "scripted-s003110-iid-0p05-r0",
+      "source": "scripted",
+      "condition": "iid:0.05",
+      "mode": "iid:0.05",
+      "scene_seed": 3110,
+      "split": "val",
+      "success": true,
+      "execution_status": "ok",
+      "outcome_class": "full_stack",
+      "outcome": {
+        "final_stable_height_m": 0.2798956055869045,
+        "scored_objects": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "scored_object_count": 4,
+        "elapsed_seconds": 150.2,
+        "time_limit_seconds": 180.0,
+        "stop_reason": "agent_stop",
+        "verification_seconds": 3.0,
+        "finalization_seconds": 10.2,
+        "task_version": 2,
+        "scoring_profile": "upward-support-v2",
+        "park_reached": true
+      },
+      "transitions": 1604,
+      "control_steps": 1502,
+      "rendered": true,
+      "task_return": 0.2798956036567688,
+      "summary": {
+        "final_stable_height_m": 0.2798956055869045,
+        "scored_object_count": 4,
+        "max_instant_height_m": 0.2798970714944202,
+        "max_instant_structure_count": 4,
+        "task_return": 0.2798956036567688,
+        "stage_fraction": {
+          "free_hand": 0.4554517133956386,
+          "touch": 0.09096573208722741,
+          "lifted": 0.4336448598130841,
+          "placing": 0.019937694704049845
+        },
+        "event_counts": {
+          "grasp_attempt": 4,
+          "lift": 4,
+          "grasp_failure": 0,
+          "placement": 4,
+          "drop": 0,
+          "collapse": 0,
+          "ground_fall": 0,
+          "regrasp": 0
+        },
+        "recovered": false,
+        "failure_types": []
+      },
+      "provenance": {
+        "repeat": 0
+      },
+      "timing": {
+        "simulate_s": 5.757349491119385,
+        "labels_s": 0.1874711513519287,
+        "render_s": 0.4400641918182373,
+        "write_s": 0.32268619537353516,
+        "total_s": 6.7075746059417725
+      },
+      "bytes": {
+        "observations": 5609738,
+        "privileged": 2506062,
+        "metadata": 61521,
+        "video": 304028
+      },
+      "observations": "episodes/scripted-s003110-iid-0p05-r0/observations.npz",
+      "privileged": "episodes/scripted-s003110-iid-0p05-r0/privileged.npz",
+      "metadata": "episodes/scripted-s003110-iid-0p05-r0/metadata.json",
+      "video": "episodes/scripted-s003110-iid-0p05-r0/preview.mp4",
+      "sha256": {
+        "observations": "ac622d0a51563ae4eb64ce171c1cc16b2df8f14194c4fd0c7b03d7fd60d413ee",
+        "privileged": "00dd48cb5ad53820f6c0e43457586093b59c27caaceada9bfb7904ce513848b7",
+        "metadata": "63c2c775e3babed91ba782d461d3bcc65ca4db6f3418938202bb7eb9fda3b95d",
+        "video": "21f99ecc13007fde713e5e105e6858349e10d7ab7f1352284198a21306e29c69"
+      }
+    },
+    {
+      "episode_id": "scripted-s003110-nominal-r0",
+      "source": "scripted",
+      "condition": "nominal",
+      "mode": "nominal",
+      "scene_seed": 3110,
+      "split": "val",
+      "success": true,
+      "execution_status": "ok",
+      "outcome_class": "full_stack",
+      "outcome": {
+        "final_stable_height_m": 0.2799889858900227,
+        "scored_objects": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "scored_object_count": 4,
+        "elapsed_seconds": 150.4,
+        "time_limit_seconds": 180.0,
+        "stop_reason": "agent_stop",
+        "verification_seconds": 3.0,
+        "finalization_seconds": 10.2,
+        "task_version": 2,
+        "scoring_profile": "upward-support-v2",
+        "park_reached": true
+      },
+      "transitions": 1606,
+      "control_steps": 1504,
+      "rendered": true,
+      "task_return": 0.27998897433280945,
+      "summary": {
+        "final_stable_height_m": 0.2799889858900227,
+        "scored_object_count": 4,
+        "max_instant_height_m": 0.2810302262793292,
+        "max_instant_structure_count": 4,
+        "task_return": 0.27998897433280945,
+        "stage_fraction": {
+          "free_hand": 0.44555071561916615,
+          "touch": 0.0970752955818295,
+          "lifted": 0.4362165525824518,
+          "placing": 0.021157436216552583
+        },
+        "event_counts": {
+          "grasp_attempt": 4,
+          "lift": 4,
+          "grasp_failure": 0,
+          "placement": 4,
+          "drop": 0,
+          "collapse": 0,
+          "ground_fall": 0,
+          "regrasp": 0
+        },
+        "recovered": false,
+        "failure_types": []
+      },
+      "provenance": {
+        "repeat": 0
+      },
+      "timing": {
+        "simulate_s": 5.595104932785034,
+        "labels_s": 0.1888716220855713,
+        "render_s": 0.43867015838623047,
+        "write_s": 0.2931065559387207,
+        "total_s": 6.515758752822876
+      },
+      "bytes": {
+        "observations": 4960845,
+        "privileged": 2310417,
+        "metadata": 61520,
+        "video": 304297
+      },
+      "observations": "episodes/scripted-s003110-nominal-r0/observations.npz",
+      "privileged": "episodes/scripted-s003110-nominal-r0/privileged.npz",
+      "metadata": "episodes/scripted-s003110-nominal-r0/metadata.json",
+      "video": "episodes/scripted-s003110-nominal-r0/preview.mp4",
+      "sha256": {
+        "observations": "5b837c3b4de3d13fb391f86f592f74caf188bfc95fe3f979069692f6e7f37107",
+        "privileged": "1c97ae078a3de51f5470e49bb8690fe7367aa265578fd6808e1a2eebcf05586b",
+        "metadata": "4e2ee719a09f8c3d8961404a315cbaec78fea658e95a81e04b797f2fc87a1faf",
+        "video": "a6e16435d207b69532ec453d6f8a81d9137640e393eebfd647cc24053bdef068"
+      }
+    },
+    {
+      "episode_id": "scripted-s003111-iid-0p05-r0",
+      "source": "scripted",
+      "condition": "iid:0.05",
+      "mode": "iid:0.05",
+      "scene_seed": 3111,
+      "split": "train",
+      "success": false,
+      "execution_status": "ok",
+      "outcome_class": "no_stable_height",
+      "outcome": {
+        "final_stable_height_m": 0.0,
+        "scored_objects": [],
+        "scored_object_count": 0,
+        "elapsed_seconds": 23.1,
+        "time_limit_seconds": 180.0,
+        "stop_reason": "agent_stop",
+        "verification_seconds": 3.0,
+        "finalization_seconds": 10.2,
+        "task_version": 2,
+        "scoring_profile": "upward-support-v2",
+        "park_reached": true
+      },
+      "transitions": 333,
+      "control_steps": 231,
+      "rendered": true,
+      "task_return": 0.0,
+      "summary": {
+        "final_stable_height_m": 0.0,
+        "scored_object_count": 0,
+        "max_instant_height_m": 0.0,
+        "max_instant_structure_count": 0,
+        "task_return": 0.0,
+        "stage_fraction": {
+          "free_hand": 0.9251497005988024,
+          "touch": 0.0748502994011976,
+          "lifted": 0.0,
+          "placing": 0.0
+        },
+        "event_counts": {
+          "grasp_attempt": 1,
+          "lift": 0,
+          "grasp_failure": 1,
+          "placement": 0,
+          "drop": 0,
+          "collapse": 0,
+          "ground_fall": 0,
+          "regrasp": 0
+        },
+        "recovered": false,
+        "failure_types": [
+          "grasp_failure"
+        ]
+      },
+      "provenance": {
+        "repeat": 0
+      },
+      "timing": {
+        "simulate_s": 0.6576192378997803,
+        "labels_s": 0.02803349494934082,
+        "render_s": 0.16148662567138672,
+        "write_s": 0.06256651878356934,
+        "total_s": 0.9097087383270264
+      },
+      "bytes": {
+        "observations": 1077626,
+        "privileged": 363456,
+        "metadata": 57065,
+        "video": 66549
+      },
+      "observations": "episodes/scripted-s003111-iid-0p05-r0/observations.npz",
+      "privileged": "episodes/scripted-s003111-iid-0p05-r0/privileged.npz",
+      "metadata": "episodes/scripted-s003111-iid-0p05-r0/metadata.json",
+      "video": "episodes/scripted-s003111-iid-0p05-r0/preview.mp4",
+      "sha256": {
+        "observations": "9370784765e02c6a69d9c8994b222a31772667b1a1ebd5c4487a621e4a66034e",
+        "privileged": "a3e5029701bc9e5e23cc0e310704e8b43852212b34ec6f772c60b58edf40fe73",
+        "metadata": "63533f5b80419ed58cd1f778663592439e79f832665529e467682a179cdc5789",
+        "video": "628b9a287432bfbf8d76c7829a4ed6d3b3e6700a8de78502396dcfefaf1b4ec6"
+      }
+    },
+    {
+      "episode_id": "scripted-s003111-nominal-r0",
+      "source": "scripted",
+      "condition": "nominal",
+      "mode": "nominal",
+      "scene_seed": 3111,
+      "split": "train",
+      "success": true,
+      "execution_status": "ok",
+      "outcome_class": "full_stack",
+      "outcome": {
+        "final_stable_height_m": 0.27991445125710984,
+        "scored_objects": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "scored_object_count": 4,
+        "elapsed_seconds": 153.1,
+        "time_limit_seconds": 180.0,
+        "stop_reason": "agent_stop",
+        "verification_seconds": 3.0,
+        "finalization_seconds": 10.1,
+        "task_version": 2,
+        "scoring_profile": "upward-support-v2",
+        "park_reached": true
+      },
+      "transitions": 1632,
+      "control_steps": 1531,
+      "rendered": true,
+      "task_return": 0.2799144387245178,
+      "summary": {
+        "final_stable_height_m": 0.27991445125710984,
+        "scored_object_count": 4,
+        "max_instant_height_m": 0.2799144680148591,
+        "max_instant_structure_count": 4,
+        "task_return": 0.2799144387245178,
+        "stage_fraction": {
+          "free_hand": 0.4672382118799755,
+          "touch": 0.08511941212492345,
+          "lifted": 0.4286589099816289,
+          "placing": 0.018983466013472138
+        },
+        "event_counts": {
+          "grasp_attempt": 4,
+          "lift": 4,
+          "grasp_failure": 0,
+          "placement": 4,
+          "drop": 0,
+          "collapse": 0,
+          "ground_fall": 0,
+          "regrasp": 0
+        },
+        "recovered": false,
+        "failure_types": []
+      },
+      "provenance": {
+        "repeat": 0
+      },
+      "timing": {
+        "simulate_s": 5.28178071975708,
+        "labels_s": 0.19130277633666992,
+        "render_s": 0.44946813583374023,
+        "write_s": 0.2847442626953125,
+        "total_s": 6.20729923248291
+      },
+      "bytes": {
+        "observations": 4730107,
+        "privileged": 2299739,
+        "metadata": 61536,
+        "video": 308528
+      },
+      "observations": "episodes/scripted-s003111-nominal-r0/observations.npz",
+      "privileged": "episodes/scripted-s003111-nominal-r0/privileged.npz",
+      "metadata": "episodes/scripted-s003111-nominal-r0/metadata.json",
+      "video": "episodes/scripted-s003111-nominal-r0/preview.mp4",
+      "sha256": {
+        "observations": "7e9145680f0b5e446b00661ed1be48cb3f45d172a2a727b5dca2f829df9530b8",
+        "privileged": "ceeb067d860ee1e3f29463d93cce6ec0ff977bdd66d8b1a7152cf19df07c54da",
+        "metadata": "6acc4af28560a04a0cb6d98d351f1b400796066211713806d4f6295fe90a875b",
+        "video": "4818758c7efd895d393b9557ea6847ae4b4b26986a29659a5456cf4ce8db1b90"
+      }
+    },
+    {
+      "episode_id": "scripted-s003112-iid-0p05-r0",
+      "source": "scripted",
+      "condition": "iid:0.05",
+      "mode": "iid:0.05",
+      "scene_seed": 3112,
+      "split": "train",
+      "success": false,
+      "execution_status": "ok",
+      "outcome_class": "no_stable_height",
+      "outcome": {
+        "final_stable_height_m": 0.0,
+        "scored_objects": [],
+        "scored_object_count": 0,
+        "elapsed_seconds": 15.3,
+        "time_limit_seconds": 180.0,
+        "stop_reason": "agent_stop",
+        "verification_seconds": 3.0,
+        "finalization_seconds": 9.9,
+        "task_version": 2,
+        "scoring_profile": "upward-support-v2",
+        "park_reached": true
+      },
+      "transitions": 252,
+      "control_steps": 153,
+      "rendered": true,
+      "task_return": 0.0,
+      "summary": {
+        "final_stable_height_m": 0.0,
+        "scored_object_count": 0,
+        "max_instant_height_m": 0.0,
+        "max_instant_structure_count": 0,
+        "task_return": 0.0,
+        "stage_fraction": {
+          "free_hand": 0.7470355731225297,
+          "touch": 0.08695652173913043,
+          "lifted": 0.16600790513833993,
+          "placing": 0.0
+        },
+        "event_counts": {
+          "grasp_attempt": 1,
+          "lift": 1,
+          "grasp_failure": 0,
+          "placement": 0,
+          "drop": 1,
+          "collapse": 0,
+          "ground_fall": 0,
+          "regrasp": 0
+        },
+        "recovered": false,
+        "failure_types": [
+          "drop"
+        ]
+      },
+      "provenance": {
+        "repeat": 0
+      },
+      "timing": {
+        "simulate_s": 0.5879614353179932,
+        "labels_s": 0.021929502487182617,
+        "render_s": 0.15099406242370605,
+        "write_s": 0.05315566062927246,
+        "total_s": 0.8140435218811035
+      },
+      "bytes": {
+        "observations": 874899,
+        "privileged": 280398,
+        "metadata": 56457,
+        "video": 57592
+      },
+      "observations": "episodes/scripted-s003112-iid-0p05-r0/observations.npz",
+      "privileged": "episodes/scripted-s003112-iid-0p05-r0/privileged.npz",
+      "metadata": "episodes/scripted-s003112-iid-0p05-r0/metadata.json",
+      "video": "episodes/scripted-s003112-iid-0p05-r0/preview.mp4",
+      "sha256": {
+        "observations": "313a2438bf521cf4d2744ac073a2c0d50b598ea4cd83fc9bc764d194546608fc",
+        "privileged": "470ade88230dd70329146f9dc05cc7e24d9c93fe7505bc74b15df95c73453e84",
+        "metadata": "df66cbc0b5181b3d1455de60a24ceaa0e9a09f2eaabb4ffb5d525fcefc05789e",
+        "video": "2c9d6a6b5f4454dd1dd82f0456f78be025195ed2fb0530862299e9fb30e95f9c"
+      }
+    },
+    {
+      "episode_id": "scripted-s003112-nominal-r0",
+      "source": "scripted",
+      "condition": "nominal",
+      "mode": "nominal",
+      "scene_seed": 3112,
+      "split": "train",
+      "success": true,
+      "execution_status": "ok",
+      "outcome_class": "full_stack",
+      "outcome": {
+        "final_stable_height_m": 0.27989568193059516,
+        "scored_objects": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "scored_object_count": 4,
+        "elapsed_seconds": 149.9,
+        "time_limit_seconds": 180.0,
+        "stop_reason": "agent_stop",
+        "verification_seconds": 3.0,
+        "finalization_seconds": 10.1,
+        "task_version": 2,
+        "scoring_profile": "upward-support-v2",
+        "park_reached": true
+      },
+      "transitions": 1600,
+      "control_steps": 1499,
+      "rendered": true,
+      "task_return": 0.2798956632614136,
+      "summary": {
+        "final_stable_height_m": 0.27989568193059516,
+        "scored_object_count": 4,
+        "max_instant_height_m": 0.27992641524391015,
+        "max_instant_structure_count": 4,
+        "task_return": 0.2798956632614136,
+        "stage_fraction": {
+          "free_hand": 0.4603372891942536,
+          "touch": 0.0905683947532792,
+          "lifted": 0.429106808244847,
+          "placing": 0.019987507807620236
+        },
+        "event_counts": {
+          "grasp_attempt": 4,
+          "lift": 4,
+          "grasp_failure": 0,
+          "placement": 4,
+          "drop": 0,
+          "collapse": 0,
+          "ground_fall": 0,
+          "regrasp": 0
+        },
+        "recovered": false,
+        "failure_types": []
+      },
+      "provenance": {
+        "repeat": 0
+      },
+      "timing": {
+        "simulate_s": 5.387951374053955,
+        "labels_s": 0.18901634216308594,
+        "render_s": 0.4402163028717041,
+        "write_s": 0.2978954315185547,
+        "total_s": 6.315082788467407
+      },
+      "bytes": {
+        "observations": 5048982,
+        "privileged": 2265724,
+        "metadata": 60741,
+        "video": 317842
+      },
+      "observations": "episodes/scripted-s003112-nominal-r0/observations.npz",
+      "privileged": "episodes/scripted-s003112-nominal-r0/privileged.npz",
+      "metadata": "episodes/scripted-s003112-nominal-r0/metadata.json",
+      "video": "episodes/scripted-s003112-nominal-r0/preview.mp4",
+      "sha256": {
+        "observations": "06d43458c7af3a93b6f96183d42262d17f0386eef6f0f6e3fc941a7c6be9cc00",
+        "privileged": "4b5558b271f322c21fa9a8841b3ea97de0434e8ec7f250a69c0ccbcf3bb06425",
+        "metadata": "7be6d5389b8a888eeda63e015cdc8dff81bb4fb4fb5873f13efef9056732b44e",
+        "video": "6debf9da8d924a23f75a868c27332655c607dba35915963532d6be88fac0026a"
+      }
+    },
+    {
+      "episode_id": "scripted-s003113-iid-0p05-r0",
+      "source": "scripted",
+      "condition": "iid:0.05",
+      "mode": "iid:0.05",
+      "scene_seed": 3113,
+      "split": "train",
+      "success": false,
+      "execution_status": "ok",
+      "outcome_class": "partial_stack",
+      "outcome": {
+        "final_stable_height_m": 0.05499147829732035,
+        "scored_objects": [
+          3
+        ],
+        "scored_object_count": 1,
+        "elapsed_seconds": 58.9,
+        "time_limit_seconds": 180.0,
+        "stop_reason": "agent_stop",
+        "verification_seconds": 3.0,
+        "finalization_seconds": 10.1,
+        "task_version": 2,
+        "scoring_profile": "upward-support-v2",
+        "park_reached": true
+      },
+      "transitions": 690,
+      "control_steps": 589,
+      "rendered": true,
+      "task_return": 0.054991479963064194,
+      "summary": {
+        "final_stable_height_m": 0.05499147829732035,
+        "scored_object_count": 1,
+        "max_instant_height_m": 0.054993078813161164,
+        "max_instant_structure_count": 1,
+        "task_return": 0.054991479963064194,
+        "stage_fraction": {
+          "free_hand": 0.5600578871201157,
+          "touch": 0.085383502170767,
+          "lifted": 0.3545586107091172,
+          "placing": 0.0
+        },
+        "event_counts": {
+          "grasp_attempt": 2,
+          "lift": 2,
+          "grasp_failure": 0,
+          "placement": 1,
+          "drop": 1,
+          "collapse": 0,
+          "ground_fall": 0,
+          "regrasp": 0
+        },
+        "recovered": false,
+        "failure_types": [
+          "drop"
+        ]
+      },
+      "provenance": {
+        "repeat": 0
+      },
+      "timing": {
+        "simulate_s": 2.044116735458374,
+        "labels_s": 0.07013416290283203,
+        "render_s": 0.23015308380126953,
+        "write_s": 0.13264226913452148,
+        "total_s": 2.4770493507385254
+      },
+      "bytes": {
+        "observations": 2518529,
+        "privileged": 852441,
+        "metadata": 57900,
+        "video": 137497
+      },
+      "observations": "episodes/scripted-s003113-iid-0p05-r0/observations.npz",
+      "privileged": "episodes/scripted-s003113-iid-0p05-r0/privileged.npz",
+      "metadata": "episodes/scripted-s003113-iid-0p05-r0/metadata.json",
+      "video": "episodes/scripted-s003113-iid-0p05-r0/preview.mp4",
+      "sha256": {
+        "observations": "dd7770021b952d45d3cbbc6302e57dc596b2ea34b4de6d0734f5c814f8a5d9fc",
+        "privileged": "54842bf3e3f8a92e672078fa9b7e4d623826b06b843f84159572bc56e787fa0b",
+        "metadata": "f7b7c2279133e1186600ae2362830207fcadeee8c9d9bc2459a2ca0e9f6dc2d2",
+        "video": "f1655e801cb8ca8bfc96afa4eae157942b13334cea8a13c97f97c22bd785b966"
+      }
+    },
+    {
+      "episode_id": "scripted-s003113-nominal-r0",
+      "source": "scripted",
+      "condition": "nominal",
+      "mode": "nominal",
+      "scene_seed": 3113,
+      "split": "train",
+      "success": true,
+      "execution_status": "ok",
+      "outcome_class": "full_stack",
+      "outcome": {
+        "final_stable_height_m": 0.2798939744034761,
+        "scored_objects": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "scored_object_count": 4,
+        "elapsed_seconds": 151.5,
+        "time_limit_seconds": 180.0,
+        "stop_reason": "agent_stop",
+        "verification_seconds": 3.0,
+        "finalization_seconds": 10.1,
+        "task_version": 2,
+        "scoring_profile": "upward-support-v2",
+        "park_reached": true
+      },
+      "transitions": 1616,
+      "control_steps": 1515,
+      "rendered": true,
+      "task_return": 0.27989399433135986,
+      "summary": {
+        "final_stable_height_m": 0.2798939744034761,
+        "scored_object_count": 4,
+        "max_instant_height_m": 0.2798939884232784,
+        "max_instant_structure_count": 4,
+        "task_return": 0.27989399433135986,
+        "stage_fraction": {
+          "free_hand": 0.45021645021645024,
+          "touch": 0.09647495361781076,
+          "lifted": 0.43413729128014844,
+          "placing": 0.0191713048855906
+        },
+        "event_counts": {
+          "grasp_attempt": 4,
+          "lift": 4,
+          "grasp_failure": 0,
+          "placement": 4,
+          "drop": 0,
+          "collapse": 0,
+          "ground_fall": 0,
+          "regrasp": 0
+        },
+        "recovered": false,
+        "failure_types": []
+      },
+      "provenance": {
+        "repeat": 0
+      },
+      "timing": {
+        "simulate_s": 5.218099355697632,
+        "labels_s": 0.18745207786560059,
+        "render_s": 0.44150781631469727,
+        "write_s": 0.2937448024749756,
+        "total_s": 6.1408069133758545
+      },
+      "bytes": {
+        "observations": 5236950,
+        "privileged": 2242354,
+        "metadata": 60753,
+        "video": 336732
+      },
+      "observations": "episodes/scripted-s003113-nominal-r0/observations.npz",
+      "privileged": "episodes/scripted-s003113-nominal-r0/privileged.npz",
+      "metadata": "episodes/scripted-s003113-nominal-r0/metadata.json",
+      "video": "episodes/scripted-s003113-nominal-r0/preview.mp4",
+      "sha256": {
+        "observations": "7a3701660b4983f627b94a45340c8cd2a4e5e0401f138b04b1eea3f80247d748",
+        "privileged": "01963343056dbdc5dd440e83e44da38a8991ecacc77ff9e1aea48c0ff7cecbad",
+        "metadata": "530321b0cc855fab65007df730ae62ac422b511df362fa6deaaf1dec93e37692",
+        "video": "21e71b720a7873ef8058979f535e5ec217b0fb7a8739f3c29510159bfa2a30c3"
+      }
+    },
+    {
+      "episode_id": "scripted-s003114-iid-0p05-r0",
+      "source": "scripted",
+      "condition": "iid:0.05",
+      "mode": "iid:0.05",
+      "scene_seed": 3114,
+      "split": "train",
+      "success": true,
+      "execution_status": "ok",
+      "outcome_class": "full_stack",
+      "outcome": {
+        "final_stable_height_m": 0.27989807207977935,
+        "scored_objects": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "scored_object_count": 4,
+        "elapsed_seconds": 151.8,
+        "time_limit_seconds": 180.0,
+        "stop_reason": "agent_stop",
+        "verification_seconds": 3.0,
+        "finalization_seconds": 10.1,
+        "task_version": 2,
+        "scoring_profile": "upward-support-v2",
+        "park_reached": true
+      },
+      "transitions": 1619,
+      "control_steps": 1518,
+      "rendered": true,
+      "task_return": 0.27989810705184937,
+      "summary": {
+        "final_stable_height_m": 0.27989807207977935,
+        "scored_object_count": 4,
+        "max_instant_height_m": 0.27991452447986365,
+        "max_instant_structure_count": 4,
+        "task_return": 0.27989810705184937,
+        "stage_fraction": {
+          "free_hand": 0.4623456790123457,
+          "touch": 0.08641975308641975,
+          "lifted": 0.4302469135802469,
+          "placing": 0.020987654320987655
+        },
+        "event_counts": {
+          "grasp_attempt": 5,
+          "lift": 4,
+          "grasp_failure": 1,
+          "placement": 3,
+          "drop": 0,
+          "collapse": 0,
+          "ground_fall": 0,
+          "regrasp": 0
+        },
+        "recovered": false,
+        "failure_types": [
+          "grasp_failure"
+        ]
+      },
+      "provenance": {
+        "repeat": 0
+      },
+      "timing": {
+        "simulate_s": 5.5915491580963135,
+        "labels_s": 0.1874103546142578,
+        "render_s": 0.45590734481811523,
+        "write_s": 0.32497549057006836,
+        "total_s": 6.559845924377441
+      },
+      "bytes": {
+        "observations": 5713359,
+        "privileged": 2504001,
+        "metadata": 60844,
+        "video": 338046
+      },
+      "observations": "episodes/scripted-s003114-iid-0p05-r0/observations.npz",
+      "privileged": "episodes/scripted-s003114-iid-0p05-r0/privileged.npz",
+      "metadata": "episodes/scripted-s003114-iid-0p05-r0/metadata.json",
+      "video": "episodes/scripted-s003114-iid-0p05-r0/preview.mp4",
+      "sha256": {
+        "observations": "40315658eb321e27d769fdca17fa47d21389b80371d580ec096bc757820afa46",
+        "privileged": "3a357473ed67d452d52b660bcc8041139b8318ec49a6f7968d780514d59e3546",
+        "metadata": "e1b7874b621d3c70b3840b0bfca04c2d06e060685ff32e8d7e04ff797aba5ec6",
+        "video": "de95ab35900faa062f7e018d17a7c56ba110515b073deda05647153b708957fe"
+      }
+    },
+    {
+      "episode_id": "scripted-s003114-nominal-r0",
+      "source": "scripted",
+      "condition": "nominal",
+      "mode": "nominal",
+      "scene_seed": 3114,
+      "split": "train",
+      "success": true,
+      "execution_status": "ok",
+      "outcome_class": "full_stack",
+      "outcome": {
+        "final_stable_height_m": 0.279928251313045,
+        "scored_objects": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "scored_object_count": 4,
+        "elapsed_seconds": 151.5,
+        "time_limit_seconds": 180.0,
+        "stop_reason": "agent_stop",
+        "verification_seconds": 3.0,
+        "finalization_seconds": 10.0,
+        "task_version": 2,
+        "scoring_profile": "upward-support-v2",
+        "park_reached": true
+      },
+      "transitions": 1615,
+      "control_steps": 1515,
+      "rendered": true,
+      "task_return": 0.2799282371997833,
+      "summary": {
+        "final_stable_height_m": 0.279928251313045,
+        "scored_object_count": 4,
+        "max_instant_height_m": 0.2799282927519614,
+        "max_instant_structure_count": 4,
+        "task_return": 0.2799282371997833,
+        "stage_fraction": {
+          "free_hand": 0.4622524752475248,
+          "touch": 0.08787128712871287,
+          "lifted": 0.43007425742574257,
+          "placing": 0.019801980198019802
+        },
+        "event_counts": {
+          "grasp_attempt": 4,
+          "lift": 4,
+          "grasp_failure": 0,
+          "placement": 4,
+          "drop": 0,
+          "collapse": 0,
+          "ground_fall": 0,
+          "regrasp": 0
+        },
+        "recovered": false,
+        "failure_types": []
+      },
+      "provenance": {
+        "repeat": 0
+      },
+      "timing": {
+        "simulate_s": 5.449883460998535,
+        "labels_s": 0.1877601146697998,
+        "render_s": 0.4421367645263672,
+        "write_s": 0.28902196884155273,
+        "total_s": 6.368805885314941
+      },
+      "bytes": {
+        "observations": 5024288,
+        "privileged": 2257511,
+        "metadata": 60721,
+        "video": 331133
+      },
+      "observations": "episodes/scripted-s003114-nominal-r0/observations.npz",
+      "privileged": "episodes/scripted-s003114-nominal-r0/privileged.npz",
+      "metadata": "episodes/scripted-s003114-nominal-r0/metadata.json",
+      "video": "episodes/scripted-s003114-nominal-r0/preview.mp4",
+      "sha256": {
+        "observations": "4812d829977e589069b00c3b6189c318b0c57fc18c44c804b292511478762b3a",
+        "privileged": "80aef89cb28b0b5baff1f08f0743852015eaec1fb77632a52cb2e200a060db61",
+        "metadata": "eed32d7fb1a8b07c854da17a1a036ec76e49ff24646ebea84240848c5971a377",
+        "video": "35d686f5effe73a2c2128630b456cbff40804f69c4b620b81ebdb0b1f7ee93a6"
+      }
+    },
+    {
+      "episode_id": "scripted-s003115-iid-0p05-r0",
+      "source": "scripted",
+      "condition": "iid:0.05",
+      "mode": "iid:0.05",
+      "scene_seed": 3115,
+      "split": "train",
+      "success": false,
+      "execution_status": "ok",
+      "outcome_class": "partial_stack",
+      "outcome": {
+        "final_stable_height_m": 0.1948832533088997,
+        "scored_objects": [
+          0,
+          1,
+          3
+        ],
+        "scored_object_count": 3,
+        "elapsed_seconds": 132.5,
+        "time_limit_seconds": 180.0,
+        "stop_reason": "agent_stop",
+        "verification_seconds": 3.0,
+        "finalization_seconds": 8.2,
+        "task_version": 2,
+        "scoring_profile": "upward-support-v2",
+        "park_reached": true
+      },
+      "transitions": 1407,
+      "control_steps": 1325,
+      "rendered": true,
+      "task_return": 0.19488322734832764,
+      "summary": {
+        "final_stable_height_m": 0.1948832533088997,
+        "scored_object_count": 3,
+        "max_instant_height_m": 0.1948839193623297,
+        "max_instant_structure_count": 3,
+        "task_return": 0.19488322734832764,
+        "stage_fraction": {
+          "free_hand": 0.4914772727272727,
+          "touch": 0.10227272727272728,
+          "lifted": 0.3899147727272727,
+          "placing": 0.016335227272727272
+        },
+        "event_counts": {
+          "grasp_attempt": 4,
+          "lift": 4,
+          "grasp_failure": 0,
+          "placement": 3,
+          "drop": 1,
+          "collapse": 0,
+          "ground_fall": 0,
+          "regrasp": 0
+        },
+        "recovered": false,
+        "failure_types": [
+          "drop"
+        ]
+      },
+      "provenance": {
+        "repeat": 0
+      },
+      "timing": {
+        "simulate_s": 4.6774914264678955,
+        "labels_s": 0.1615908145904541,
+        "render_s": 0.4244503974914551,
+        "write_s": 0.2685558795928955,
+        "total_s": 5.5320916175842285
+      },
+      "bytes": {
+        "observations": 4713649,
+        "privileged": 2123336,
+        "metadata": 61382,
+        "video": 262374
+      },
+      "observations": "episodes/scripted-s003115-iid-0p05-r0/observations.npz",
+      "privileged": "episodes/scripted-s003115-iid-0p05-r0/privileged.npz",
+      "metadata": "episodes/scripted-s003115-iid-0p05-r0/metadata.json",
+      "video": "episodes/scripted-s003115-iid-0p05-r0/preview.mp4",
+      "sha256": {
+        "observations": "43be2ee3112238d2e9e012ce0d28b45e3f6411f61d0ba2d89ca8edb314178f11",
+        "privileged": "ccf3bd08532f26dcb2aa4d5ed15e1dafe476c9e36582ec8a09e32c4a832da1fb",
+        "metadata": "5b16a8689b5b3729e3bee797a80f41af8120fe919f96924a1afa90cf3e9a6edc",
+        "video": "ca6aec852fdab87e43845351e9b2246cd0aa012eac9140785910b7424b9037dc"
+      }
+    },
+    {
+      "episode_id": "scripted-s003115-nominal-r0",
+      "source": "scripted",
+      "condition": "nominal",
+      "mode": "nominal",
+      "scene_seed": 3115,
+      "split": "train",
+      "success": true,
+      "execution_status": "ok",
+      "outcome_class": "full_stack",
+      "outcome": {
+        "final_stable_height_m": 0.27988724424536016,
+        "scored_objects": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "scored_object_count": 4,
+        "elapsed_seconds": 149.6,
+        "time_limit_seconds": 180.0,
+        "stop_reason": "agent_stop",
+        "verification_seconds": 3.0,
+        "finalization_seconds": 10.0,
+        "task_version": 2,
+        "scoring_profile": "upward-support-v2",
+        "park_reached": true
+      },
+      "transitions": 1596,
+      "control_steps": 1496,
+      "rendered": true,
+      "task_return": 0.27988725900650024,
+      "summary": {
+        "final_stable_height_m": 0.27988724424536016,
+        "scored_object_count": 4,
+        "max_instant_height_m": 0.2798874557103098,
+        "max_instant_structure_count": 4,
+        "task_return": 0.27988725900650024,
+        "stage_fraction": {
+          "free_hand": 0.4596117720726362,
+          "touch": 0.09079524107701942,
+          "lifted": 0.4339386349405135,
+          "placing": 0.015654351909830933
+        },
+        "event_counts": {
+          "grasp_attempt": 4,
+          "lift": 4,
+          "grasp_failure": 0,
+          "placement": 4,
+          "drop": 0,
+          "collapse": 0,
+          "ground_fall": 0,
+          "regrasp": 0
+        },
+        "recovered": false,
+        "failure_types": []
+      },
+      "provenance": {
+        "repeat": 0
+      },
+      "timing": {
+        "simulate_s": 5.497255802154541,
+        "labels_s": 0.1889486312866211,
+        "render_s": 0.4347248077392578,
+        "write_s": 0.27761197090148926,
+        "total_s": 6.398548603057861
+      },
+      "bytes": {
+        "observations": 4658799,
+        "privileged": 2269371,
+        "metadata": 61476,
+        "video": 303812
+      },
+      "observations": "episodes/scripted-s003115-nominal-r0/observations.npz",
+      "privileged": "episodes/scripted-s003115-nominal-r0/privileged.npz",
+      "metadata": "episodes/scripted-s003115-nominal-r0/metadata.json",
+      "video": "episodes/scripted-s003115-nominal-r0/preview.mp4",
+      "sha256": {
+        "observations": "1cb50ebdf97f1bee3126950a753d0ffe2121366343bf169582e10eb4618c31c5",
+        "privileged": "430fbe67335c39a017283d73ce4f2ee78da5963ac7038740690998ff2266b03f",
+        "metadata": "3f25ae167cfbfd0cfd4dabf40d984e30bd2973b64b24274d73327baec902931f",
+        "video": "0b44708d46754f2e43887db882f89d3defae8cb991a54b0db4ec169beece325d"
+      }
+    },
+    {
+      "episode_id": "scripted-s003116-iid-0p05-r0",
+      "source": "scripted",
+      "condition": "iid:0.05",
+      "mode": "iid:0.05",
+      "scene_seed": 3116,
+      "split": "train",
+      "success": true,
+      "execution_status": "ok",
+      "outcome_class": "full_stack",
+      "outcome": {
+        "final_stable_height_m": 0.2798799986179024,
+        "scored_objects": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "scored_object_count": 4,
+        "elapsed_seconds": 152.6,
+        "time_limit_seconds": 180.0,
+        "stop_reason": "agent_stop",
+        "verification_seconds": 3.0,
+        "finalization_seconds": 10.0,
+        "task_version": 2,
+        "scoring_profile": "upward-support-v2",
+        "park_reached": true
+      },
+      "transitions": 1626,
+      "control_steps": 1526,
+      "rendered": true,
+      "task_return": 0.27987998723983765,
+      "summary": {
+        "final_stable_height_m": 0.2798799986179024,
+        "scored_object_count": 4,
+        "max_instant_height_m": 0.27989113433105045,
+        "max_instant_structure_count": 4,
+        "task_return": 0.27987998723983765,
+        "stage_fraction": {
+          "free_hand": 0.4683466502765827,
+          "touch": 0.0860479409956976,
+          "lifted": 0.42593730792870316,
+          "placing": 0.019668100799016593
+        },
+        "event_counts": {
+          "grasp_attempt": 4,
+          "lift": 4,
+          "grasp_failure": 0,
+          "placement": 4,
+          "drop": 0,
+          "collapse": 0,
+          "ground_fall": 0,
+          "regrasp": 0
+        },
+        "recovered": false,
+        "failure_types": []
+      },
+      "provenance": {
+        "repeat": 0
+      },
+      "timing": {
+        "simulate_s": 5.560188055038452,
+        "labels_s": 0.18998098373413086,
+        "render_s": 0.446361780166626,
+        "write_s": 0.3267040252685547,
+        "total_s": 6.523238182067871
+      },
+      "bytes": {
+        "observations": 5773398,
+        "privileged": 2523048,
+        "metadata": 61508,
+        "video": 329869
+      },
+      "observations": "episodes/scripted-s003116-iid-0p05-r0/observations.npz",
+      "privileged": "episodes/scripted-s003116-iid-0p05-r0/privileged.npz",
+      "metadata": "episodes/scripted-s003116-iid-0p05-r0/metadata.json",
+      "video": "episodes/scripted-s003116-iid-0p05-r0/preview.mp4",
+      "sha256": {
+        "observations": "a15c24440e8005d9d29c32baa282d34642159206935fa57ee9ff2df332ccbaf7",
+        "privileged": "8e2a21f6801cf8b0936187590934f6ea1025cf6c0d447e8f4726deda8e3624e4",
+        "metadata": "ebd800fd5603554a3c8145b3ad03c5bd30c9dedb0e3aadad2263efdd36fa5b81",
+        "video": "9734b0384aa91181e4f394611b834bbb400496207bad7fec67f3bdf9dd920226"
+      }
+    },
+    {
+      "episode_id": "scripted-s003116-nominal-r0",
+      "source": "scripted",
+      "condition": "nominal",
+      "mode": "nominal",
+      "scene_seed": 3116,
+      "split": "train",
+      "success": false,
+      "execution_status": "ok",
+      "outcome_class": "partial_stack",
+      "outcome": {
+        "final_stable_height_m": 0.19493393874853943,
+        "scored_objects": [
+          0,
+          1,
+          2
+        ],
+        "scored_object_count": 3,
+        "elapsed_seconds": 153.2,
+        "time_limit_seconds": 180.0,
+        "stop_reason": "agent_stop",
+        "verification_seconds": 3.0,
+        "finalization_seconds": 10.0,
+        "task_version": 2,
+        "scoring_profile": "upward-support-v2",
+        "park_reached": true
+      },
+      "transitions": 1632,
+      "control_steps": 1532,
+      "rendered": true,
+      "task_return": 0.1949339210987091,
+      "summary": {
+        "final_stable_height_m": 0.19493393874853943,
+        "scored_object_count": 3,
+        "max_instant_height_m": 0.2988085655020824,
+        "max_instant_structure_count": 4,
+        "task_return": 0.1949339210987091,
+        "stage_fraction": {
+          "free_hand": 0.4684629516227802,
+          "touch": 0.08573178199632578,
+          "lifted": 0.4262094304960196,
+          "placing": 0.019595835884874464
+        },
+        "event_counts": {
+          "grasp_attempt": 4,
+          "lift": 4,
+          "grasp_failure": 0,
+          "placement": 3,
+          "drop": 1,
+          "collapse": 1,
+          "ground_fall": 0,
+          "regrasp": 0
+        },
+        "recovered": false,
+        "failure_types": [
+          "collapse",
+          "drop"
+        ]
+      },
+      "provenance": {
+        "repeat": 0
+      },
+      "timing": {
+        "simulate_s": 5.403200387954712,
+        "labels_s": 0.19061493873596191,
+        "render_s": 0.4411003589630127,
+        "write_s": 0.29523515701293945,
+        "total_s": 6.3301544189453125
+      },
+      "bytes": {
+        "observations": 5114458,
+        "privileged": 2292840,
+        "metadata": 61638,
+        "video": 326917
+      },
+      "observations": "episodes/scripted-s003116-nominal-r0/observations.npz",
+      "privileged": "episodes/scripted-s003116-nominal-r0/privileged.npz",
+      "metadata": "episodes/scripted-s003116-nominal-r0/metadata.json",
+      "video": "episodes/scripted-s003116-nominal-r0/preview.mp4",
+      "sha256": {
+        "observations": "03d9424983b79fda1ce9fe73dc91bb710de4d6dd5893a8420de87eea6e084ef6",
+        "privileged": "96264eb6e17aa853ce1be15370b559dbe621cfbd921daed53f6aa141d61e2d79",
+        "metadata": "0e530a4304c56a4c6f04d5f3ecb50093768a9bcf66272e28e961c0e218cbc627",
+        "video": "fb20bae2fc582d1e31fcf1d0034f1599ea692b4c366afb3a42cacd8680c72e34"
+      }
+    },
+    {
+      "episode_id": "scripted-s003117-iid-0p05-r0",
+      "source": "scripted",
+      "condition": "iid:0.05",
+      "mode": "iid:0.05",
+      "scene_seed": 3117,
+      "split": "test",
+      "success": true,
+      "execution_status": "ok",
+      "outcome_class": "full_stack",
+      "outcome": {
+        "final_stable_height_m": 0.2798694699556856,
+        "scored_objects": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "scored_object_count": 4,
+        "elapsed_seconds": 152.0,
+        "time_limit_seconds": 180.0,
+        "stop_reason": "agent_stop",
+        "verification_seconds": 3.0,
+        "finalization_seconds": 10.1,
+        "task_version": 2,
+        "scoring_profile": "upward-support-v2",
+        "park_reached": true
+      },
+      "transitions": 1621,
+      "control_steps": 1520,
+      "rendered": true,
+      "task_return": 0.2798694968223572,
+      "summary": {
+        "final_stable_height_m": 0.2798694699556856,
+        "scored_object_count": 4,
+        "max_instant_height_m": 0.2798705589746147,
+        "max_instant_structure_count": 4,
+        "task_return": 0.2798694968223572,
+        "stage_fraction": {
+          "free_hand": 0.47410604192355116,
+          "touch": 0.08631319358816276,
+          "lifted": 0.4217016029593095,
+          "placing": 0.017879161528976572
+        },
+        "event_counts": {
+          "grasp_attempt": 4,
+          "lift": 4,
+          "grasp_failure": 0,
+          "placement": 4,
+          "drop": 0,
+          "collapse": 0,
+          "ground_fall": 0,
+          "regrasp": 0
+        },
+        "recovered": false,
+        "failure_types": []
+      },
+      "provenance": {
+        "repeat": 0
+      },
+      "timing": {
+        "simulate_s": 5.520143747329712,
+        "labels_s": 0.1916346549987793,
+        "render_s": 0.44414710998535156,
+        "write_s": 0.3154923915863037,
+        "total_s": 6.471421718597412
+      },
+      "bytes": {
+        "observations": 5426769,
+        "privileged": 2482626,
+        "metadata": 61522,
+        "video": 330027
+      },
+      "observations": "episodes/scripted-s003117-iid-0p05-r0/observations.npz",
+      "privileged": "episodes/scripted-s003117-iid-0p05-r0/privileged.npz",
+      "metadata": "episodes/scripted-s003117-iid-0p05-r0/metadata.json",
+      "video": "episodes/scripted-s003117-iid-0p05-r0/preview.mp4",
+      "sha256": {
+        "observations": "4f5ac17b3ee39f319430195a44b601529c0fc319b3e5e23975aa4f7d51696484",
+        "privileged": "215de0e49ad108b516d0a32fa5d183ddb8588cbd02bb39f692e6e32245e15642",
+        "metadata": "12e71da2950b4183821339cd160d27cb464b048477759f4e1feabdd63f74fbf6",
+        "video": "8b338d4f305aba0512889b6bd6a0ee65c584b60d681fb6e44d486ad74d24253b"
+      }
+    },
+    {
+      "episode_id": "scripted-s003117-nominal-r0",
+      "source": "scripted",
+      "condition": "nominal",
+      "mode": "nominal",
+      "scene_seed": 3117,
+      "split": "test",
+      "success": true,
+      "execution_status": "ok",
+      "outcome_class": "full_stack",
+      "outcome": {
+        "final_stable_height_m": 0.27988117891957576,
+        "scored_objects": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "scored_object_count": 4,
+        "elapsed_seconds": 152.9,
+        "time_limit_seconds": 180.0,
+        "stop_reason": "agent_stop",
+        "verification_seconds": 3.0,
+        "finalization_seconds": 10.1,
+        "task_version": 2,
+        "scoring_profile": "upward-support-v2",
+        "park_reached": true
+      },
+      "transitions": 1630,
+      "control_steps": 1529,
+      "rendered": true,
+      "task_return": 0.27988114953041077,
+      "summary": {
+        "final_stable_height_m": 0.27988117891957576,
+        "scored_object_count": 4,
+        "max_instant_height_m": 0.27988155863317876,
+        "max_instant_structure_count": 4,
+        "task_return": 0.27988114953041077,
+        "stage_fraction": {
+          "free_hand": 0.4678111587982833,
+          "touch": 0.09135499693439608,
+          "lifted": 0.4212139791538933,
+          "placing": 0.019619865113427344
+        },
+        "event_counts": {
+          "grasp_attempt": 4,
+          "lift": 4,
+          "grasp_failure": 0,
+          "placement": 4,
+          "drop": 0,
+          "collapse": 0,
+          "ground_fall": 0,
+          "regrasp": 0
+        },
+        "recovered": false,
+        "failure_types": []
+      },
+      "provenance": {
+        "repeat": 0
+      },
+      "timing": {
+        "simulate_s": 5.680535793304443,
+        "labels_s": 0.19222092628479004,
+        "render_s": 0.44861268997192383,
+        "write_s": 0.28832197189331055,
+        "total_s": 6.609694719314575
+      },
+      "bytes": {
+        "observations": 4766654,
+        "privileged": 2274230,
+        "metadata": 61526,
+        "video": 330052
+      },
+      "observations": "episodes/scripted-s003117-nominal-r0/observations.npz",
+      "privileged": "episodes/scripted-s003117-nominal-r0/privileged.npz",
+      "metadata": "episodes/scripted-s003117-nominal-r0/metadata.json",
+      "video": "episodes/scripted-s003117-nominal-r0/preview.mp4",
+      "sha256": {
+        "observations": "2115b1ca7399fa7d5e758bed855881fc36f9bd011aed9a6943c0c8069f7267b2",
+        "privileged": "728db45f81fa34bddf8061743a85ec19c20a0daf2abe55d32ce4132ed5a170ff",
+        "metadata": "2b45a456c11502aa9bd477c143b168ad6bcdf913de2ce37ba732cae6f836b1d5",
+        "video": "ea3ce71b59bd6e2f78a0966836374e19e000626cabc32a8f1cfb9740b66769e1"
+      }
+    },
+    {
+      "episode_id": "scripted-s003118-iid-0p05-r0",
+      "source": "scripted",
+      "condition": "iid:0.05",
+      "mode": "iid:0.05",
+      "scene_seed": 3118,
+      "split": "train",
+      "success": false,
+      "execution_status": "ok",
+      "outcome_class": "partial_stack",
+      "outcome": {
+        "final_stable_height_m": 0.0549914782971989,
+        "scored_objects": [
+          1
+        ],
+        "scored_object_count": 1,
+        "elapsed_seconds": 61.8,
+        "time_limit_seconds": 180.0,
+        "stop_reason": "agent_stop",
+        "verification_seconds": 3.0,
+        "finalization_seconds": 10.6,
+        "task_version": 2,
+        "scoring_profile": "upward-support-v2",
+        "park_reached": true
+      },
+      "transitions": 724,
+      "control_steps": 618,
+      "rendered": true,
+      "task_return": 0.054991479963064194,
+      "summary": {
+        "final_stable_height_m": 0.0549914782971989,
+        "scored_object_count": 1,
+        "max_instant_height_m": 0.05499149816570219,
+        "max_instant_structure_count": 1,
+        "task_return": 0.054991479963064194,
+        "stage_fraction": {
+          "free_hand": 0.5406896551724137,
+          "touch": 0.0896551724137931,
+          "lifted": 0.3696551724137931,
+          "placing": 0.0
+        },
+        "event_counts": {
+          "grasp_attempt": 2,
+          "lift": 2,
+          "grasp_failure": 0,
+          "placement": 1,
+          "drop": 1,
+          "collapse": 0,
+          "ground_fall": 0,
+          "regrasp": 0
+        },
+        "recovered": false,
+        "failure_types": [
+          "drop"
+        ]
+      },
+      "provenance": {
+        "repeat": 0
+      },
+      "timing": {
+        "simulate_s": 2.218010425567627,
+        "labels_s": 0.07453155517578125,
+        "render_s": 0.23861408233642578,
+        "write_s": 0.1396183967590332,
+        "total_s": 2.670778751373291
+      },
+      "bytes": {
+        "observations": 2422645,
+        "privileged": 906647,
+        "metadata": 57889,
+        "video": 127795
+      },
+      "observations": "episodes/scripted-s003118-iid-0p05-r0/observations.npz",
+      "privileged": "episodes/scripted-s003118-iid-0p05-r0/privileged.npz",
+      "metadata": "episodes/scripted-s003118-iid-0p05-r0/metadata.json",
+      "video": "episodes/scripted-s003118-iid-0p05-r0/preview.mp4",
+      "sha256": {
+        "observations": "c099d8e35f476e978a96ba6c76cbf26b5cffdcb88db8eddadc458656cd046ddb",
+        "privileged": "eda543df9769072b15126dd24da011854edab656208f16d6679c436557b723a0",
+        "metadata": "d934705abe931888093560fc4717f5e0d8c97a7b69c99e2adeceddb121d291a8",
+        "video": "0485d800d7ab3567659da00d73ca17c2afa70881bc82f61f364884e60326252a"
+      }
+    },
+    {
+      "episode_id": "scripted-s003118-nominal-r0",
+      "source": "scripted",
+      "condition": "nominal",
+      "mode": "nominal",
+      "scene_seed": 3118,
+      "split": "train",
+      "success": true,
+      "execution_status": "ok",
+      "outcome_class": "full_stack",
+      "outcome": {
+        "final_stable_height_m": 0.27990677381481,
+        "scored_objects": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "scored_object_count": 4,
+        "elapsed_seconds": 153.3,
+        "time_limit_seconds": 180.0,
+        "stop_reason": "agent_stop",
+        "verification_seconds": 3.0,
+        "finalization_seconds": 10.1,
+        "task_version": 2,
+        "scoring_profile": "upward-support-v2",
+        "park_reached": true
+      },
+      "transitions": 1634,
+      "control_steps": 1533,
+      "rendered": true,
+      "task_return": 0.2799067497253418,
+      "summary": {
+        "final_stable_height_m": 0.27990677381481,
+        "scored_object_count": 4,
+        "max_instant_height_m": 0.2806285760699268,
+        "max_instant_structure_count": 4,
+        "task_return": 0.2799067497253418,
+        "stage_fraction": {
+          "free_hand": 0.45504587155963305,
+          "touch": 0.09847094801223241,
+          "lifted": 0.42752293577981654,
+          "placing": 0.018960244648318043
+        },
+        "event_counts": {
+          "grasp_attempt": 5,
+          "lift": 4,
+          "grasp_failure": 1,
+          "placement": 3,
+          "drop": 0,
+          "collapse": 0,
+          "ground_fall": 0,
+          "regrasp": 0
+        },
+        "recovered": false,
+        "failure_types": [
+          "grasp_failure"
+        ]
+      },
+      "provenance": {
+        "repeat": 0
+      },
+      "timing": {
+        "simulate_s": 5.436418533325195,
+        "labels_s": 0.1924724578857422,
+        "render_s": 0.4339330196380615,
+        "write_s": 0.2914741039276123,
+        "total_s": 6.354302644729614
+      },
+      "bytes": {
+        "observations": 4886806,
+        "privileged": 2286714,
+        "metadata": 60854,
+        "video": 333757
+      },
+      "observations": "episodes/scripted-s003118-nominal-r0/observations.npz",
+      "privileged": "episodes/scripted-s003118-nominal-r0/privileged.npz",
+      "metadata": "episodes/scripted-s003118-nominal-r0/metadata.json",
+      "video": "episodes/scripted-s003118-nominal-r0/preview.mp4",
+      "sha256": {
+        "observations": "c7ccf0145151417b3ba834b9682b10284495e11e0d244f60b88f7a09d48dd0aa",
+        "privileged": "33380bebffd13896c41bb5ec611c6bea0e31fc40460ede71ffd77f9caec91170",
+        "metadata": "dc7234510632f25290fbed4d49fb613a3a2589d21a6dda0cfb6cab233f07ac67",
+        "video": "6a23e221ba9c9a22205c57d4ffc68b7dcce8b921acb87cb4593e71103b2ebc0d"
+      }
+    },
+    {
+      "episode_id": "scripted-s003119-iid-0p05-r0",
+      "source": "scripted",
+      "condition": "iid:0.05",
+      "mode": "iid:0.05",
+      "scene_seed": 3119,
+      "split": "val",
+      "success": true,
+      "execution_status": "ok",
+      "outcome_class": "full_stack",
+      "outcome": {
+        "final_stable_height_m": 0.27992206539047254,
+        "scored_objects": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "scored_object_count": 4,
+        "elapsed_seconds": 149.8,
+        "time_limit_seconds": 180.0,
+        "stop_reason": "agent_stop",
+        "verification_seconds": 3.0,
+        "finalization_seconds": 10.1,
+        "task_version": 2,
+        "scoring_profile": "upward-support-v2",
+        "park_reached": true
+      },
+      "transitions": 1599,
+      "control_steps": 1498,
+      "rendered": true,
+      "task_return": 0.2799220085144043,
+      "summary": {
+        "final_stable_height_m": 0.27992206539047254,
+        "scored_object_count": 4,
+        "max_instant_height_m": 0.2799231208184304,
+        "max_instant_structure_count": 4,
+        "task_return": 0.2799220085144043,
+        "stage_fraction": {
+          "free_hand": 0.455625,
+          "touch": 0.0875,
+          "lifted": 0.435625,
+          "placing": 0.02125
+        },
+        "event_counts": {
+          "grasp_attempt": 4,
+          "lift": 4,
+          "grasp_failure": 0,
+          "placement": 4,
+          "drop": 0,
+          "collapse": 0,
+          "ground_fall": 0,
+          "regrasp": 0
+        },
+        "recovered": false,
+        "failure_types": []
+      },
+      "provenance": {
+        "repeat": 0
+      },
+      "timing": {
+        "simulate_s": 5.495157718658447,
+        "labels_s": 0.18797016143798828,
+        "render_s": 0.43559885025024414,
+        "write_s": 0.310924768447876,
+        "total_s": 6.429654598236084
+      },
+      "bytes": {
+        "observations": 5386448,
+        "privileged": 2460081,
+        "metadata": 61440,
+        "video": 312433
+      },
+      "observations": "episodes/scripted-s003119-iid-0p05-r0/observations.npz",
+      "privileged": "episodes/scripted-s003119-iid-0p05-r0/privileged.npz",
+      "metadata": "episodes/scripted-s003119-iid-0p05-r0/metadata.json",
+      "video": "episodes/scripted-s003119-iid-0p05-r0/preview.mp4",
+      "sha256": {
+        "observations": "8e436bc9efb54ecb7c6b10e0bd9de163fe63a340776f545a5af46bd8dcad8d00",
+        "privileged": "fc7f53a9837cbef4b6ac306354b1e3326da8c776f38530ecbee2a4b05905f30f",
+        "metadata": "853d2b33127664c2d8ed244f0f2e585028c018efae0cd0f4ba22d37a91265bbc",
+        "video": "7f65c26431e945f3f0bf2d072cd592a1af1b8da1c759e64ccf7b9917efd119a9"
+      }
+    },
+    {
+      "episode_id": "scripted-s003119-nominal-r0",
+      "source": "scripted",
+      "condition": "nominal",
+      "mode": "nominal",
+      "scene_seed": 3119,
+      "split": "val",
+      "success": true,
+      "execution_status": "ok",
+      "outcome_class": "full_stack",
+      "outcome": {
+        "final_stable_height_m": 0.27991666000184356,
+        "scored_objects": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "scored_object_count": 4,
+        "elapsed_seconds": 150.5,
+        "time_limit_seconds": 180.0,
+        "stop_reason": "agent_stop",
+        "verification_seconds": 3.0,
+        "finalization_seconds": 10.1,
+        "task_version": 2,
+        "scoring_profile": "upward-support-v2",
+        "park_reached": true
+      },
+      "transitions": 1606,
+      "control_steps": 1505,
+      "rendered": true,
+      "task_return": 0.27991658449172974,
+      "summary": {
+        "final_stable_height_m": 0.27991666000184356,
+        "scored_object_count": 4,
+        "max_instant_height_m": 0.27991675598385707,
+        "max_instant_structure_count": 4,
+        "task_return": 0.27991658449172974,
+        "stage_fraction": {
+          "free_hand": 0.44306160547604234,
+          "touch": 0.09956440572495333,
+          "lifted": 0.4355942750466708,
+          "placing": 0.021779713752333542
+        },
+        "event_counts": {
+          "grasp_attempt": 4,
+          "lift": 4,
+          "grasp_failure": 0,
+          "placement": 4,
+          "drop": 0,
+          "collapse": 0,
+          "ground_fall": 0,
+          "regrasp": 0
+        },
+        "recovered": false,
+        "failure_types": []
+      },
+      "provenance": {
+        "repeat": 0
+      },
+      "timing": {
+        "simulate_s": 5.372230529785156,
+        "labels_s": 0.18659138679504395,
+        "render_s": 0.4359292984008789,
+        "write_s": 0.28513216972351074,
+        "total_s": 6.279888391494751
+      },
+      "bytes": {
+        "observations": 4749752,
+        "privileged": 2245681,
+        "metadata": 61484,
+        "video": 314174
+      },
+      "observations": "episodes/scripted-s003119-nominal-r0/observations.npz",
+      "privileged": "episodes/scripted-s003119-nominal-r0/privileged.npz",
+      "metadata": "episodes/scripted-s003119-nominal-r0/metadata.json",
+      "video": "episodes/scripted-s003119-nominal-r0/preview.mp4",
+      "sha256": {
+        "observations": "a5fc278212144ab365dd6cf6d5af6bc3410db3227ba95e662ae1be60afe23520",
+        "privileged": "299f83750b3349f7409a57729eae1c3935ecb69c876deb1a5d0a24ed67b8390a",
+        "metadata": "0bd9bb45e6b6481e430982e7e36e44e9217b48a0e4a0e78030299c537784ebae",
+        "video": "43e181c7133a9ed02eebcabf0452da9fd12cbcdb22f97276725ec4c3125ae359"
+      }
+    },
+    {
+      "episode_id": "scripted-s003120-iid-0p05-r0",
+      "source": "scripted",
+      "condition": "iid:0.05",
+      "mode": "iid:0.05",
+      "scene_seed": 3120,
+      "split": "train",
+      "success": false,
+      "execution_status": "ok",
+      "outcome_class": "no_stable_height",
+      "outcome": {
+        "final_stable_height_m": 0.0,
+        "scored_objects": [],
+        "scored_object_count": 0,
+        "elapsed_seconds": 17.4,
+        "time_limit_seconds": 180.0,
+        "stop_reason": "agent_stop",
+        "verification_seconds": 3.0,
+        "finalization_seconds": 9.9,
+        "task_version": 2,
+        "scoring_profile": "upward-support-v2",
+        "park_reached": true
+      },
+      "transitions": 273,
+      "control_steps": 174,
+      "rendered": true,
+      "task_return": 0.0,
+      "summary": {
+        "final_stable_height_m": 0.0,
+        "scored_object_count": 0,
+        "max_instant_height_m": 0.0,
+        "max_instant_structure_count": 0,
+        "task_return": 0.0,
+        "stage_fraction": {
+          "free_hand": 0.7518248175182481,
+          "touch": 0.08029197080291971,
+          "lifted": 0.1678832116788321,
+          "placing": 0.0
+        },
+        "event_counts": {
+          "grasp_attempt": 1,
+          "lift": 1,
+          "grasp_failure": 0,
+          "placement": 0,
+          "drop": 1,
+          "collapse": 0,
+          "ground_fall": 0,
+          "regrasp": 0
+        },
+        "recovered": false,
+        "failure_types": [
+          "drop"
+        ]
+      },
+      "provenance": {
+        "repeat": 0
+      },
+      "timing": {
+        "simulate_s": 0.6405861377716064,
+        "labels_s": 0.02487015724182129,
+        "render_s": 0.1404566764831543,
+        "write_s": 0.05397915840148926,
+        "total_s": 0.8598954677581787
+      },
+      "bytes": {
+        "observations": 951618,
+        "privileged": 303504,
+        "metadata": 56462,
+        "video": 63251
+      },
+      "observations": "episodes/scripted-s003120-iid-0p05-r0/observations.npz",
+      "privileged": "episodes/scripted-s003120-iid-0p05-r0/privileged.npz",
+      "metadata": "episodes/scripted-s003120-iid-0p05-r0/metadata.json",
+      "video": "episodes/scripted-s003120-iid-0p05-r0/preview.mp4",
+      "sha256": {
+        "observations": "46213e80c1cf865a546388f4f3c94fdaebd46fe30aa652c8aae4134eaccb3486",
+        "privileged": "922f6f7f3d60b310a99858ade82036aa3abd3d68ec07412b6fe9367abab96372",
+        "metadata": "329dc8b75ee38932f057eeed71c10735c4314996248bb06a16e13f939b6917db",
+        "video": "3b00994b162de43eead3f865a1153f5496d3d4097a6888976be61b0644ce4fcf"
+      }
+    },
+    {
+      "episode_id": "scripted-s003120-nominal-r0",
+      "source": "scripted",
+      "condition": "nominal",
+      "mode": "nominal",
+      "scene_seed": 3120,
+      "split": "train",
+      "success": true,
+      "execution_status": "ok",
+      "outcome_class": "full_stack",
+      "outcome": {
+        "final_stable_height_m": 0.27993220200449664,
+        "scored_objects": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "scored_object_count": 4,
+        "elapsed_seconds": 150.9,
+        "time_limit_seconds": 180.0,
+        "stop_reason": "agent_stop",
+        "verification_seconds": 3.0,
+        "finalization_seconds": 10.1,
+        "task_version": 2,
+        "scoring_profile": "upward-support-v2",
+        "park_reached": true
+      },
+      "transitions": 1610,
+      "control_steps": 1509,
+      "rendered": true,
+      "task_return": 0.2799322009086609,
+      "summary": {
+        "final_stable_height_m": 0.27993220200449664,
+        "scored_object_count": 4,
+        "max_instant_height_m": 0.27993256491105284,
+        "max_instant_structure_count": 4,
+        "task_return": 0.2799322009086609,
+        "stage_fraction": {
+          "free_hand": 0.45561762880198636,
+          "touch": 0.09124767225325885,
+          "lifted": 0.43327126008690253,
+          "placing": 0.019863438857852266
+        },
+        "event_counts": {
+          "grasp_attempt": 4,
+          "lift": 4,
+          "grasp_failure": 0,
+          "placement": 4,
+          "drop": 0,
+          "collapse": 0,
+          "ground_fall": 0,
+          "regrasp": 0
+        },
+        "recovered": false,
+        "failure_types": []
+      },
+      "provenance": {
+        "repeat": 0
+      },
+      "timing": {
+        "simulate_s": 5.352108478546143,
+        "labels_s": 0.18986892700195312,
+        "render_s": 0.44308996200561523,
+        "write_s": 0.2912924289703369,
+        "total_s": 6.276363134384155
+      },
+      "bytes": {
+        "observations": 4903017,
+        "privileged": 2255714,
+        "metadata": 60750,
+        "video": 312064
+      },
+      "observations": "episodes/scripted-s003120-nominal-r0/observations.npz",
+      "privileged": "episodes/scripted-s003120-nominal-r0/privileged.npz",
+      "metadata": "episodes/scripted-s003120-nominal-r0/metadata.json",
+      "video": "episodes/scripted-s003120-nominal-r0/preview.mp4",
+      "sha256": {
+        "observations": "3babd47daede1711e91bed020cc19a78547bc3cb027dfd5609c53166e1bc1953",
+        "privileged": "f85f199f8993ace751e57d46e838066b1d19a5cb1a8715053b4be433a8fec835",
+        "metadata": "1fe13b49dbec709255c9699b2f1ee4c5c97181a0fc66e3e305ac8a6ac457d2ed",
+        "video": "a01eee2fc53970991b43263cb4c79d3c06dbdb9e03ea9e06a6088dbbaf3b23e1"
+      }
+    },
+    {
+      "episode_id": "scripted-s003121-iid-0p05-r0",
+      "source": "scripted",
+      "condition": "iid:0.05",
+      "mode": "iid:0.05",
+      "scene_seed": 3121,
+      "split": "test",
+      "success": true,
+      "execution_status": "ok",
+      "outcome_class": "full_stack",
+      "outcome": {
+        "final_stable_height_m": 0.279940180774975,
+        "scored_objects": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "scored_object_count": 4,
+        "elapsed_seconds": 152.9,
+        "time_limit_seconds": 180.0,
+        "stop_reason": "agent_stop",
+        "verification_seconds": 3.0,
+        "finalization_seconds": 10.1,
+        "task_version": 2,
+        "scoring_profile": "upward-support-v2",
+        "park_reached": true
+      },
+      "transitions": 1630,
+      "control_steps": 1529,
+      "rendered": true,
+      "task_return": 0.2799401879310608,
+      "summary": {
+        "final_stable_height_m": 0.279940180774975,
+        "scored_object_count": 4,
+        "max_instant_height_m": 0.2799402194469053,
+        "max_instant_structure_count": 4,
+        "task_return": 0.2799401879310608,
+        "stage_fraction": {
+          "free_hand": 0.46474555487431024,
+          "touch": 0.08583690987124463,
+          "lifted": 0.431023911710607,
+          "placing": 0.018393623543838136
+        },
+        "event_counts": {
+          "grasp_attempt": 4,
+          "lift": 4,
+          "grasp_failure": 0,
+          "placement": 4,
+          "drop": 0,
+          "collapse": 0,
+          "ground_fall": 0,
+          "regrasp": 0
+        },
+        "recovered": false,
+        "failure_types": []
+      },
+      "provenance": {
+        "repeat": 0
+      },
+      "timing": {
+        "simulate_s": 5.434921503067017,
+        "labels_s": 0.19042348861694336,
+        "render_s": 0.44214463233947754,
+        "write_s": 0.3232700824737549,
+        "total_s": 6.3907630443573
+      },
+      "bytes": {
+        "observations": 5611055,
+        "privileged": 2467045,
+        "metadata": 61526,
+        "video": 324418
+      },
+      "observations": "episodes/scripted-s003121-iid-0p05-r0/observations.npz",
+      "privileged": "episodes/scripted-s003121-iid-0p05-r0/privileged.npz",
+      "metadata": "episodes/scripted-s003121-iid-0p05-r0/metadata.json",
+      "video": "episodes/scripted-s003121-iid-0p05-r0/preview.mp4",
+      "sha256": {
+        "observations": "80ef39bbbc6436ac9cdefc0e348dc1d24d6bd48f10506fa9078ae73bf995a9d0",
+        "privileged": "255b5240f317a78691ed21a4ecca461e948d9ebbf8481f0f8669218379a85f41",
+        "metadata": "1ce0ab74fe3be5c4bf80a1bb4b5874799010cdb6d0aee02687cff431e7db9740",
+        "video": "b17ea9323c69c2df75324bf39fae8f9e12f68bebeb62f8d6cd7d25b958a3cbce"
+      }
+    },
+    {
+      "episode_id": "scripted-s003121-nominal-r0",
+      "source": "scripted",
+      "condition": "nominal",
+      "mode": "nominal",
+      "scene_seed": 3121,
+      "split": "test",
+      "success": true,
+      "execution_status": "ok",
+      "outcome_class": "full_stack",
+      "outcome": {
+        "final_stable_height_m": 0.2799414586841817,
+        "scored_objects": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "scored_object_count": 4,
+        "elapsed_seconds": 152.0,
+        "time_limit_seconds": 180.0,
+        "stop_reason": "agent_stop",
+        "verification_seconds": 3.0,
+        "finalization_seconds": 10.1,
+        "task_version": 2,
+        "scoring_profile": "upward-support-v2",
+        "park_reached": true
+      },
+      "transitions": 1621,
+      "control_steps": 1520,
+      "rendered": true,
+      "task_return": 0.27994146943092346,
+      "summary": {
+        "final_stable_height_m": 0.2799414586841817,
+        "scored_object_count": 4,
+        "max_instant_height_m": 0.27994200783387013,
+        "max_instant_structure_count": 4,
+        "task_return": 0.27994146943092346,
+        "stage_fraction": {
+          "free_hand": 0.4630086313193588,
+          "touch": 0.08692971639950678,
+          "lifted": 0.43033292231812575,
+          "placing": 0.01972872996300863
+        },
+        "event_counts": {
+          "grasp_attempt": 4,
+          "lift": 4,
+          "grasp_failure": 0,
+          "placement": 4,
+          "drop": 0,
+          "collapse": 0,
+          "ground_fall": 0,
+          "regrasp": 0
+        },
+        "recovered": false,
+        "failure_types": []
+      },
+      "provenance": {
+        "repeat": 0
+      },
+      "timing": {
+        "simulate_s": 5.3652777671813965,
+        "labels_s": 0.18883132934570312,
+        "render_s": 0.43662405014038086,
+        "write_s": 0.2905740737915039,
+        "total_s": 6.28131103515625
+      },
+      "bytes": {
+        "observations": 4902290,
+        "privileged": 2223258,
+        "metadata": 61528,
+        "video": 323419
+      },
+      "observations": "episodes/scripted-s003121-nominal-r0/observations.npz",
+      "privileged": "episodes/scripted-s003121-nominal-r0/privileged.npz",
+      "metadata": "episodes/scripted-s003121-nominal-r0/metadata.json",
+      "video": "episodes/scripted-s003121-nominal-r0/preview.mp4",
+      "sha256": {
+        "observations": "23a4d7babb5c68628c74e81f65da27e53d70b5d8f11675e991aedd92aa8e9aed",
+        "privileged": "2a3cd3485dc0fbbe44a939ee7e37d984c66bcfb9c61c185426c15fac0ba3ed67",
+        "metadata": "35116fc26b8ed0f5ae37695e35e5e14e887291dcbfac3ef79d815694ee6e9d64",
+        "video": "c08ac53629ad443fad3bd09fd99faeff20cd305301d81d828485b81644d4509b"
+      }
+    },
+    {
+      "episode_id": "scripted-s003122-iid-0p05-r0",
+      "source": "scripted",
+      "condition": "iid:0.05",
+      "mode": "iid:0.05",
+      "scene_seed": 3122,
+      "split": "test",
+      "success": false,
+      "execution_status": "ok",
+      "outcome_class": "partial_stack",
+      "outcome": {
+        "final_stable_height_m": 0.054991478297183,
+        "scored_objects": [
+          3
+        ],
+        "scored_object_count": 1,
+        "elapsed_seconds": 56.9,
+        "time_limit_seconds": 180.0,
+        "stop_reason": "agent_stop",
+        "verification_seconds": 3.0,
+        "finalization_seconds": 9.8,
+        "task_version": 2,
+        "scoring_profile": "upward-support-v2",
+        "park_reached": true
+      },
+      "transitions": 667,
+      "control_steps": 569,
+      "rendered": true,
+      "task_return": 0.054991479963064194,
+      "summary": {
+        "final_stable_height_m": 0.054991478297183,
+        "scored_object_count": 1,
+        "max_instant_height_m": 0.054991638972842566,
+        "max_instant_structure_count": 1,
+        "task_return": 0.054991479963064194,
+        "stage_fraction": {
+          "free_hand": 0.5494011976047904,
+          "touch": 0.09431137724550898,
+          "lifted": 0.3562874251497006,
+          "placing": 0.0
+        },
+        "event_counts": {
+          "grasp_attempt": 2,
+          "lift": 2,
+          "grasp_failure": 0,
+          "placement": 1,
+          "drop": 1,
+          "collapse": 0,
+          "ground_fall": 0,
+          "regrasp": 0
+        },
+        "recovered": false,
+        "failure_types": [
+          "drop"
+        ]
+      },
+      "provenance": {
+        "repeat": 0
+      },
+      "timing": {
+        "simulate_s": 2.051741361618042,
+        "labels_s": 0.06749153137207031,
+        "render_s": 0.24042296409606934,
+        "write_s": 0.13515686988830566,
+        "total_s": 2.494817018508911
+      },
+      "bytes": {
+        "observations": 2385520,
+        "privileged": 825589,
+        "metadata": 57867,
+        "video": 132609
+      },
+      "observations": "episodes/scripted-s003122-iid-0p05-r0/observations.npz",
+      "privileged": "episodes/scripted-s003122-iid-0p05-r0/privileged.npz",
+      "metadata": "episodes/scripted-s003122-iid-0p05-r0/metadata.json",
+      "video": "episodes/scripted-s003122-iid-0p05-r0/preview.mp4",
+      "sha256": {
+        "observations": "96792612ea01fef895a28e3dba0c4e9d12ad51c05c1fba3e67fdcadba931f0c9",
+        "privileged": "51ecf8d14e80ccac7f12de5bcb368f0ee47ba7ccfedcb9d219e3fe40ea426f51",
+        "metadata": "21c2cab3eb454784107ba5998818e31603cf37adf91d936ecbbb0b086483f786",
+        "video": "df43317c7fb4045b726a3f2285c994e60f6a373824d1b731ce2eb93b38e40ab6"
+      }
+    },
+    {
+      "episode_id": "scripted-s003122-nominal-r0",
+      "source": "scripted",
+      "condition": "nominal",
+      "mode": "nominal",
+      "scene_seed": 3122,
+      "split": "test",
+      "success": true,
+      "execution_status": "ok",
+      "outcome_class": "full_stack",
+      "outcome": {
+        "final_stable_height_m": 0.27993087852316034,
+        "scored_objects": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "scored_object_count": 4,
+        "elapsed_seconds": 151.2,
+        "time_limit_seconds": 180.0,
+        "stop_reason": "agent_stop",
+        "verification_seconds": 3.0,
+        "finalization_seconds": 10.1,
+        "task_version": 2,
+        "scoring_profile": "upward-support-v2",
+        "park_reached": true
+      },
+      "transitions": 1613,
+      "control_steps": 1512,
+      "rendered": true,
+      "task_return": 0.27993085980415344,
+      "summary": {
+        "final_stable_height_m": 0.27993087852316034,
+        "scored_object_count": 4,
+        "max_instant_height_m": 0.2799309313252655,
+        "max_instant_structure_count": 4,
+        "task_return": 0.27993085980415344,
+        "stage_fraction": {
+          "free_hand": 0.4646840148698885,
+          "touch": 0.08364312267657993,
+          "lifted": 0.43246592317224286,
+          "placing": 0.019206939281288724
+        },
+        "event_counts": {
+          "grasp_attempt": 4,
+          "lift": 4,
+          "grasp_failure": 0,
+          "placement": 4,
+          "drop": 0,
+          "collapse": 0,
+          "ground_fall": 0,
+          "regrasp": 0
+        },
+        "recovered": false,
+        "failure_types": []
+      },
+      "provenance": {
+        "repeat": 0
+      },
+      "timing": {
+        "simulate_s": 5.041619539260864,
+        "labels_s": 0.18641972541809082,
+        "render_s": 0.4426751136779785,
+        "write_s": 0.29949355125427246,
+        "total_s": 5.970211982727051
+      },
+      "bytes": {
+        "observations": 5156803,
+        "privileged": 2252571,
+        "metadata": 60723,
+        "video": 334116
+      },
+      "observations": "episodes/scripted-s003122-nominal-r0/observations.npz",
+      "privileged": "episodes/scripted-s003122-nominal-r0/privileged.npz",
+      "metadata": "episodes/scripted-s003122-nominal-r0/metadata.json",
+      "video": "episodes/scripted-s003122-nominal-r0/preview.mp4",
+      "sha256": {
+        "observations": "9882356b034d5284aff8a7883ceda94a04a89955c4e11dd5d10bc17dc7fcfbf4",
+        "privileged": "d161063b0e258af0a32ca90b3c6e77facf0f807ed12762cdf22228a9a9d9c2e9",
+        "metadata": "07b181b32bb3b4892e9b6e03091819d4a4dcf99435bd557f31471bcc1713b7ad",
+        "video": "d2a4178f7b7b876d1228a869e77f58d73ed29ca936bddad82b8dfce7f6838cf5"
+      }
+    },
+    {
+      "episode_id": "scripted-s003123-iid-0p05-r0",
+      "source": "scripted",
+      "condition": "iid:0.05",
+      "mode": "iid:0.05",
+      "scene_seed": 3123,
+      "split": "train",
+      "success": false,
+      "execution_status": "ok",
+      "outcome_class": "no_stable_height",
+      "outcome": {
+        "final_stable_height_m": 0.0,
+        "scored_objects": [],
+        "scored_object_count": 0,
+        "elapsed_seconds": 21.7,
+        "time_limit_seconds": 180.0,
+        "stop_reason": "agent_stop",
+        "verification_seconds": 3.0,
+        "finalization_seconds": 9.0,
+        "task_version": 2,
+        "scoring_profile": "upward-support-v2",
+        "park_reached": true
+      },
+      "transitions": 307,
+      "control_steps": 217,
+      "rendered": true,
+      "task_return": 0.0,
+      "summary": {
+        "final_stable_height_m": 0.0,
+        "scored_object_count": 0,
+        "max_instant_height_m": 0.0,
+        "max_instant_structure_count": 0,
+        "task_return": 0.0,
+        "stage_fraction": {
+          "free_hand": 0.9123376623376623,
+          "touch": 0.08766233766233766,
+          "lifted": 0.0,
+          "placing": 0.0
+        },
+        "event_counts": {
+          "grasp_attempt": 1,
+          "lift": 0,
+          "grasp_failure": 1,
+          "placement": 0,
+          "drop": 0,
+          "collapse": 0,
+          "ground_fall": 0,
+          "regrasp": 0
+        },
+        "recovered": false,
+        "failure_types": [
+          "grasp_failure"
+        ]
+      },
+      "provenance": {
+        "repeat": 0
+      },
+      "timing": {
+        "simulate_s": 0.6253805160522461,
+        "labels_s": 0.025931835174560547,
+        "render_s": 0.15436124801635742,
+        "write_s": 0.06613588333129883,
+        "total_s": 0.8718123435974121
+      },
+      "bytes": {
+        "observations": 1028294,
+        "privileged": 341592,
+        "metadata": 57076,
+        "video": 83912
+      },
+      "observations": "episodes/scripted-s003123-iid-0p05-r0/observations.npz",
+      "privileged": "episodes/scripted-s003123-iid-0p05-r0/privileged.npz",
+      "metadata": "episodes/scripted-s003123-iid-0p05-r0/metadata.json",
+      "video": "episodes/scripted-s003123-iid-0p05-r0/preview.mp4",
+      "sha256": {
+        "observations": "361c3d156c2976fc06041285a1950cd16763e81ed22e77e13a6f3b9a72478740",
+        "privileged": "917a4bf4a0412b78b0877bdc2795fa84b3765a935c67268875ac93d267c425b2",
+        "metadata": "ec8844634ceec581a0ed91bcbc2e96c8e7d854556fffa8d8428e03cf28706a26",
+        "video": "b6ca9c8ddb07426337e0827e669790e88880f2ea769bca196eeae6cac2159c26"
+      }
+    },
+    {
+      "episode_id": "scripted-s003123-nominal-r0",
+      "source": "scripted",
+      "condition": "nominal",
+      "mode": "nominal",
+      "scene_seed": 3123,
+      "split": "train",
+      "success": true,
+      "execution_status": "ok",
+      "outcome_class": "full_stack",
+      "outcome": {
+        "final_stable_height_m": 0.2799228956639614,
+        "scored_objects": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "scored_object_count": 4,
+        "elapsed_seconds": 151.2,
+        "time_limit_seconds": 180.0,
+        "stop_reason": "agent_stop",
+        "verification_seconds": 3.0,
+        "finalization_seconds": 10.1,
+        "task_version": 2,
+        "scoring_profile": "upward-support-v2",
+        "park_reached": true
+      },
+      "transitions": 1613,
+      "control_steps": 1512,
+      "rendered": true,
+      "task_return": 0.2799229025840759,
+      "summary": {
+        "final_stable_height_m": 0.2799228956639614,
+        "scored_object_count": 4,
+        "max_instant_height_m": 0.2799229031421008,
+        "max_instant_structure_count": 4,
+        "task_return": 0.2799229025840759,
+        "stage_fraction": {
+          "free_hand": 0.45724907063197023,
+          "touch": 0.08983890954151177,
+          "lifted": 0.4306071871127633,
+          "placing": 0.022304832713754646
+        },
+        "event_counts": {
+          "grasp_attempt": 4,
+          "lift": 4,
+          "grasp_failure": 0,
+          "placement": 4,
+          "drop": 0,
+          "collapse": 0,
+          "ground_fall": 0,
+          "regrasp": 0
+        },
+        "recovered": false,
+        "failure_types": []
+      },
+      "provenance": {
+        "repeat": 0
+      },
+      "timing": {
+        "simulate_s": 5.456462860107422,
+        "labels_s": 0.18863749504089355,
+        "render_s": 0.44267702102661133,
+        "write_s": 0.2862861156463623,
+        "total_s": 6.374067306518555
+      },
+      "bytes": {
+        "observations": 4529266,
+        "privileged": 2247835,
+        "metadata": 61545,
+        "video": 297678
+      },
+      "observations": "episodes/scripted-s003123-nominal-r0/observations.npz",
+      "privileged": "episodes/scripted-s003123-nominal-r0/privileged.npz",
+      "metadata": "episodes/scripted-s003123-nominal-r0/metadata.json",
+      "video": "episodes/scripted-s003123-nominal-r0/preview.mp4",
+      "sha256": {
+        "observations": "cdc0458f2bd0447e73d7ff76168d187f23a5c79e98058e93b24ab4c524f19802",
+        "privileged": "4bae8a3691ad524f2703f6fca12abefdc11c05a39ace036ae049566452b26026",
+        "metadata": "c1552837a9fb4b819aa37e534f85e9297bb519376d7dc5c5d31344c820cebbb7",
+        "video": "e10ea62d1585cd3b777497188398f195355e3e8c62043ddc22d093202d68b88d"
+      }
+    }
+  ],
+  "errors": [],
+  "splits": {
+    "train": [
+      "scripted-s003100-iid-0p05-r0",
+      "scripted-s003100-nominal-r0",
+      "scripted-s003101-iid-0p05-r0",
+      "scripted-s003101-nominal-r0",
+      "scripted-s003103-iid-0p05-r0",
+      "scripted-s003103-nominal-r0",
+      "scripted-s003104-iid-0p05-r0",
+      "scripted-s003104-nominal-r0",
+      "scripted-s003107-iid-0p05-r0",
+      "scripted-s003107-nominal-r0",
+      "scripted-s003109-iid-0p05-r0",
+      "scripted-s003109-nominal-r0",
+      "scripted-s003111-iid-0p05-r0",
+      "scripted-s003111-nominal-r0",
+      "scripted-s003112-iid-0p05-r0",
+      "scripted-s003112-nominal-r0",
+      "scripted-s003113-iid-0p05-r0",
+      "scripted-s003113-nominal-r0",
+      "scripted-s003114-iid-0p05-r0",
+      "scripted-s003114-nominal-r0",
+      "scripted-s003115-iid-0p05-r0",
+      "scripted-s003115-nominal-r0",
+      "scripted-s003116-iid-0p05-r0",
+      "scripted-s003116-nominal-r0",
+      "scripted-s003118-iid-0p05-r0",
+      "scripted-s003118-nominal-r0",
+      "scripted-s003120-iid-0p05-r0",
+      "scripted-s003120-nominal-r0",
+      "scripted-s003123-iid-0p05-r0",
+      "scripted-s003123-nominal-r0"
+    ],
+    "test": [
+      "scripted-s003102-iid-0p05-r0",
+      "scripted-s003102-nominal-r0",
+      "scripted-s003105-iid-0p05-r0",
+      "scripted-s003105-nominal-r0",
+      "scripted-s003108-iid-0p05-r0",
+      "scripted-s003108-nominal-r0",
+      "scripted-s003117-iid-0p05-r0",
+      "scripted-s003117-nominal-r0",
+      "scripted-s003121-iid-0p05-r0",
+      "scripted-s003121-nominal-r0",
+      "scripted-s003122-iid-0p05-r0",
+      "scripted-s003122-nominal-r0"
+    ],
+    "val": [
+      "scripted-s003106-iid-0p05-r0",
+      "scripted-s003106-nominal-r0",
+      "scripted-s003110-iid-0p05-r0",
+      "scripted-s003110-nominal-r0",
+      "scripted-s003119-iid-0p05-r0",
+      "scripted-s003119-nominal-r0"
+    ]
+  },
+  "summary": {
+    "iid:0.05": {
+      "episodes": 24,
+      "errors": 0,
+      "outcome_class": {
+        "no_stable_height": 7,
+        "full_stack": 12,
+        "partial_stack": 5
+      },
+      "success_rate": 0.5,
+      "mean_final_height_m": 0.15723849723018235,
+      "final_count": {
+        "0": 7,
+        "4": 12,
+        "1": 4,
+        "3": 1
+      },
+      "episodes_with_event": {
+        "grasp_attempt": 24,
+        "lift": 22,
+        "drop": 10,
+        "placement": 17,
+        "grasp_failure": 3
+      },
+      "recovered": 0,
+      "mean_transitions": 1065.9583333333333
+    },
+    "nominal": {
+      "episodes": 24,
+      "errors": 0,
+      "outcome_class": {
+        "full_stack": 22,
+        "partial_stack": 2
+      },
+      "success_rate": 0.9166666666666666,
+      "mean_final_height_m": 0.26699943485398586,
+      "final_count": {
+        "4": 22,
+        "1": 1,
+        "3": 1
+      },
+      "episodes_with_event": {
+        "grasp_attempt": 24,
+        "lift": 24,
+        "placement": 24,
+        "grasp_failure": 2,
+        "collapse": 2,
+        "ground_fall": 1,
+        "drop": 1
+      },
+      "recovered": 0,
+      "mean_transitions": 1613.125
+    }
+  },
+  "validation": {
+    "episodes": 0,
+    "all_passed": true,
+    "failures": []
+  },
+  "resources": {
+    "workers": 1,
+    "gpus": [
+      0
+    ],
+    "wall_collect_s": 257.2508306503296,
+    "wall_validate_s": 4.172325134277344e-05,
+    "cpu_seconds": {
+      "simulate_s": 215.0912344455719,
+      "labels_s": 7.407641887664795,
+      "render_s": 20.959717273712158,
+      "write_s": 12.042041301727295
+    },
+    "transitions": 64298,
+    "bytes": 312944984
+  }
+}

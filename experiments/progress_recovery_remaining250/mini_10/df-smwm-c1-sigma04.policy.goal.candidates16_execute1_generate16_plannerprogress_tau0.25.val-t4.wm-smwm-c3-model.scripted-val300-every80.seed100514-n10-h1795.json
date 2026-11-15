@@ -1,0 +1,1140 @@
+{
+ "code": "9540172640099ac764e3eeca52d09265dbb018fb-dirty",
+ "kind": "goal",
+ "policy": "checkpoints/policy/df-smwm-c1-sigma04/policy.pt",
+ "world_model": "checkpoints/jepa/smwm-c3/model.pt",
+ "config": {
+  "planner": "progress",
+  "candidates": 16,
+  "generate": 16,
+  "execute": 1,
+  "tau": 0.25
+ },
+ "split": "val",
+ "goals": "dataset/goals/scripted-val300-every80/goals.npz",
+ "sample_seed": 0,
+ "seeds": [
+  100514,
+  100609
+ ],
+ "task": {
+  "target_count": 4,
+  "horizon": 1795,
+  "terminate_on_ground": false
+ },
+ "summary": {
+  "episodes": 10,
+  "success": 0.0,
+  "reached": {
+   "placed>=1": 0.9,
+   "placed>=2": 0.6,
+   "placed>=3": 0.3,
+   "placed>=4": 0.0
+  },
+  "max_placed_hist": {
+   "0": 1,
+   "1": 3,
+   "2": 3,
+   "3": 3
+  },
+  "grasped": 1.0,
+  "lifted": 1.0,
+  "mean_steps_success": null,
+  "ground_fall_episodes": 0.0,
+  "mean_max_placed": 1.8
+ },
+ "wall_s": 344.9,
+ "episodes": [
+  {
+   "scene_seed": 100514,
+   "success": false,
+   "steps": 1795,
+   "max_placed": 2,
+   "goal_index": 7,
+   "goals": 19,
+   "recoveries": 2,
+   "recovery_events": [
+    {
+     "decision": 12,
+     "event": "goal_advanced",
+     "previous": 0,
+     "current": 1
+    },
+    {
+     "decision": 26,
+     "event": "goal_advanced",
+     "previous": 1,
+     "current": 2
+    },
+    {
+     "decision": 45,
+     "event": "goal_advanced",
+     "previous": 2,
+     "current": 3
+    },
+    {
+     "decision": 57,
+     "event": "goal_advanced",
+     "previous": 3,
+     "current": 4
+    },
+    {
+     "decision": 69,
+     "event": "goal_advanced",
+     "previous": 4,
+     "current": 5
+    },
+    {
+     "decision": 93,
+     "event": "goal_advanced",
+     "previous": 5,
+     "current": 6
+    },
+    {
+     "decision": 109,
+     "event": "goal_advanced",
+     "previous": 6,
+     "current": 7
+    },
+    {
+     "decision": 149,
+     "event": "recovery_started",
+     "original_goal": 7,
+     "alternate_goal": 8,
+     "distance": 34.014747619628906,
+     "threshold": 11.717098236083984,
+     "window_progress": -0.39356811847086237,
+     "attempt": 1
+    },
+    {
+     "decision": 158,
+     "event": "recovery_completed",
+     "original_goal": 7,
+     "alternate_goal": 8
+    },
+    {
+     "decision": 205,
+     "event": "recovery_started",
+     "original_goal": 7,
+     "alternate_goal": 8,
+     "distance": 32.02215576171875,
+     "threshold": 11.717098236083984,
+     "window_progress": -0.058608963922803806,
+     "attempt": 2
+    },
+    {
+     "decision": 214,
+     "event": "recovery_completed",
+     "original_goal": 7,
+     "alternate_goal": 8
+    }
+   ],
+   "final_count": 2,
+   "first_placement_step": 255,
+   "ground_falls": 0,
+   "grasp_steps": 416,
+   "lifted_steps": 334,
+   "stage_steps": [
+    255,
+    589
+   ],
+   "agent_s": 28.4,
+   "seconds": 34.2
+  },
+  {
+   "scene_seed": 100518,
+   "success": false,
+   "steps": 1795,
+   "max_placed": 3,
+   "goal_index": 8,
+   "goals": 19,
+   "recoveries": 2,
+   "recovery_events": [
+    {
+     "decision": 15,
+     "event": "goal_advanced",
+     "previous": 0,
+     "current": 1
+    },
+    {
+     "decision": 27,
+     "event": "goal_advanced",
+     "previous": 1,
+     "current": 2
+    },
+    {
+     "decision": 41,
+     "event": "goal_advanced",
+     "previous": 2,
+     "current": 3
+    },
+    {
+     "decision": 64,
+     "event": "goal_advanced",
+     "previous": 3,
+     "current": 4
+    },
+    {
+     "decision": 86,
+     "event": "goal_advanced",
+     "previous": 4,
+     "current": 5
+    },
+    {
+     "decision": 103,
+     "event": "goal_advanced",
+     "previous": 5,
+     "current": 6
+    },
+    {
+     "decision": 119,
+     "event": "goal_advanced",
+     "previous": 6,
+     "current": 7
+    },
+    {
+     "decision": 132,
+     "event": "goal_advanced",
+     "previous": 7,
+     "current": 8
+    },
+    {
+     "decision": 188,
+     "event": "recovery_started",
+     "original_goal": 8,
+     "alternate_goal": 9,
+     "distance": 77.59896087646484,
+     "threshold": 11.707220077514648,
+     "window_progress": 0.013137878943608733,
+     "attempt": 1
+    },
+    {
+     "decision": 197,
+     "event": "recovery_completed",
+     "original_goal": 8,
+     "alternate_goal": 9
+    },
+    {
+     "decision": 275,
+     "event": "recovery_started",
+     "original_goal": 8,
+     "alternate_goal": 9,
+     "distance": 33.077850341796875,
+     "threshold": 11.707220077514648,
+     "window_progress": -0.24052587362071956,
+     "attempt": 2
+    },
+    {
+     "decision": 284,
+     "event": "recovery_completed",
+     "original_goal": 8,
+     "alternate_goal": 9
+    }
+   ],
+   "final_count": 3,
+   "first_placement_step": 311,
+   "ground_falls": 0,
+   "grasp_steps": 782,
+   "lifted_steps": 590,
+   "stage_steps": [
+    311,
+    757,
+    1171
+   ],
+   "agent_s": 28.2,
+   "seconds": 34.2
+  },
+  {
+   "scene_seed": 100549,
+   "success": false,
+   "steps": 1795,
+   "max_placed": 1,
+   "goal_index": 11,
+   "goals": 18,
+   "recoveries": 2,
+   "recovery_events": [
+    {
+     "decision": 13,
+     "event": "goal_advanced",
+     "previous": 0,
+     "current": 1
+    },
+    {
+     "decision": 26,
+     "event": "goal_advanced",
+     "previous": 1,
+     "current": 2
+    },
+    {
+     "decision": 46,
+     "event": "goal_advanced",
+     "previous": 2,
+     "current": 3
+    },
+    {
+     "decision": 55,
+     "event": "goal_advanced",
+     "previous": 3,
+     "current": 4
+    },
+    {
+     "decision": 77,
+     "event": "goal_advanced",
+     "previous": 4,
+     "current": 5
+    },
+    {
+     "decision": 98,
+     "event": "goal_advanced",
+     "previous": 5,
+     "current": 6
+    },
+    {
+     "decision": 112,
+     "event": "goal_advanced",
+     "previous": 6,
+     "current": 7
+    },
+    {
+     "decision": 146,
+     "event": "goal_advanced",
+     "previous": 7,
+     "current": 8
+    },
+    {
+     "decision": 216,
+     "event": "recovery_started",
+     "original_goal": 8,
+     "alternate_goal": 9,
+     "distance": 29.563419342041016,
+     "threshold": 15.55300235748291,
+     "window_progress": -0.051464945117805895,
+     "attempt": 1
+    },
+    {
+     "decision": 225,
+     "event": "recovery_completed",
+     "original_goal": 8,
+     "alternate_goal": 9
+    },
+    {
+     "decision": 268,
+     "event": "goal_advanced",
+     "previous": 8,
+     "current": 9
+    },
+    {
+     "decision": 283,
+     "event": "goal_advanced",
+     "previous": 9,
+     "current": 10
+    },
+    {
+     "decision": 322,
+     "event": "recovery_started",
+     "original_goal": 10,
+     "alternate_goal": 11,
+     "distance": 25.767555236816406,
+     "threshold": 10.95388412475586,
+     "window_progress": -0.01571217027232282,
+     "attempt": 1
+    },
+    {
+     "decision": 331,
+     "event": "recovery_completed",
+     "original_goal": 10,
+     "alternate_goal": 11
+    },
+    {
+     "decision": 350,
+     "event": "goal_advanced",
+     "previous": 10,
+     "current": 11
+    }
+   ],
+   "final_count": 1,
+   "first_placement_step": 247,
+   "ground_falls": 0,
+   "grasp_steps": 333,
+   "lifted_steps": 265,
+   "stage_steps": [
+    247
+   ],
+   "agent_s": 28.5,
+   "seconds": 33.4
+  },
+  {
+   "scene_seed": 100558,
+   "success": false,
+   "steps": 1795,
+   "max_placed": 3,
+   "goal_index": 11,
+   "goals": 19,
+   "recoveries": 3,
+   "recovery_events": [
+    {
+     "decision": 11,
+     "event": "goal_advanced",
+     "previous": 0,
+     "current": 1
+    },
+    {
+     "decision": 28,
+     "event": "goal_advanced",
+     "previous": 1,
+     "current": 2
+    },
+    {
+     "decision": 43,
+     "event": "goal_advanced",
+     "previous": 2,
+     "current": 3
+    },
+    {
+     "decision": 65,
+     "event": "goal_advanced",
+     "previous": 3,
+     "current": 4
+    },
+    {
+     "decision": 84,
+     "event": "goal_advanced",
+     "previous": 4,
+     "current": 5
+    },
+    {
+     "decision": 101,
+     "event": "goal_advanced",
+     "previous": 5,
+     "current": 6
+    },
+    {
+     "decision": 114,
+     "event": "goal_advanced",
+     "previous": 6,
+     "current": 7
+    },
+    {
+     "decision": 133,
+     "event": "goal_advanced",
+     "previous": 7,
+     "current": 8
+    },
+    {
+     "decision": 144,
+     "event": "goal_advanced",
+     "previous": 8,
+     "current": 9
+    },
+    {
+     "decision": 153,
+     "event": "goal_advanced",
+     "previous": 9,
+     "current": 10
+    },
+    {
+     "decision": 204,
+     "event": "recovery_started",
+     "original_goal": 10,
+     "alternate_goal": 11,
+     "distance": 30.13087272644043,
+     "threshold": 7.802433967590332,
+     "window_progress": 0.021486961737964456,
+     "attempt": 1
+    },
+    {
+     "decision": 213,
+     "event": "recovery_completed",
+     "original_goal": 10,
+     "alternate_goal": 11
+    },
+    {
+     "decision": 253,
+     "event": "recovery_started",
+     "original_goal": 10,
+     "alternate_goal": 11,
+     "distance": 79.14755249023438,
+     "threshold": 7.802433967590332,
+     "window_progress": -0.554419753034624,
+     "attempt": 2
+    },
+    {
+     "decision": 262,
+     "event": "recovery_completed",
+     "original_goal": 10,
+     "alternate_goal": 11
+    },
+    {
+     "decision": 289,
+     "event": "goal_advanced",
+     "previous": 10,
+     "current": 11
+    },
+    {
+     "decision": 328,
+     "event": "recovery_started",
+     "original_goal": 11,
+     "alternate_goal": 12,
+     "distance": 40.67444610595703,
+     "threshold": 11.384163856506348,
+     "window_progress": -0.4680746009881924,
+     "attempt": 1
+    },
+    {
+     "decision": 337,
+     "event": "recovery_completed",
+     "original_goal": 11,
+     "alternate_goal": 12
+    }
+   ],
+   "final_count": 3,
+   "first_placement_step": 288,
+   "ground_falls": 0,
+   "grasp_steps": 688,
+   "lifted_steps": 545,
+   "stage_steps": [
+    288,
+    694,
+    1115
+   ],
+   "agent_s": 28.7,
+   "seconds": 34.6
+  },
+  {
+   "scene_seed": 100567,
+   "success": false,
+   "steps": 1795,
+   "max_placed": 2,
+   "goal_index": 7,
+   "goals": 19,
+   "recoveries": 2,
+   "recovery_events": [
+    {
+     "decision": 11,
+     "event": "goal_advanced",
+     "previous": 0,
+     "current": 1
+    },
+    {
+     "decision": 30,
+     "event": "goal_advanced",
+     "previous": 1,
+     "current": 2
+    },
+    {
+     "decision": 43,
+     "event": "goal_advanced",
+     "previous": 2,
+     "current": 3
+    },
+    {
+     "decision": 67,
+     "event": "goal_advanced",
+     "previous": 3,
+     "current": 4
+    },
+    {
+     "decision": 79,
+     "event": "goal_advanced",
+     "previous": 4,
+     "current": 5
+    },
+    {
+     "decision": 93,
+     "event": "goal_advanced",
+     "previous": 5,
+     "current": 6
+    },
+    {
+     "decision": 106,
+     "event": "goal_advanced",
+     "previous": 6,
+     "current": 7
+    },
+    {
+     "decision": 148,
+     "event": "recovery_started",
+     "original_goal": 7,
+     "alternate_goal": 8,
+     "distance": 40.3162841796875,
+     "threshold": 4.863511085510254,
+     "window_progress": -0.0013138963083176491,
+     "attempt": 1
+    },
+    {
+     "decision": 157,
+     "event": "recovery_completed",
+     "original_goal": 7,
+     "alternate_goal": 8
+    },
+    {
+     "decision": 204,
+     "event": "recovery_started",
+     "original_goal": 7,
+     "alternate_goal": 8,
+     "distance": 43.83462905883789,
+     "threshold": 4.863511085510254,
+     "window_progress": -0.05563002496045611,
+     "attempt": 2
+    },
+    {
+     "decision": 213,
+     "event": "recovery_completed",
+     "original_goal": 7,
+     "alternate_goal": 8
+    }
+   ],
+   "final_count": 2,
+   "first_placement_step": 341,
+   "ground_falls": 0,
+   "grasp_steps": 435,
+   "lifted_steps": 342,
+   "stage_steps": [
+    341,
+    639
+   ],
+   "agent_s": 28.4,
+   "seconds": 33.6
+  },
+  {
+   "scene_seed": 100582,
+   "success": false,
+   "steps": 1795,
+   "max_placed": 0,
+   "goal_index": 6,
+   "goals": 19,
+   "recoveries": 3,
+   "recovery_events": [
+    {
+     "decision": 11,
+     "event": "goal_advanced",
+     "previous": 0,
+     "current": 1
+    },
+    {
+     "decision": 50,
+     "event": "recovery_started",
+     "original_goal": 1,
+     "alternate_goal": 2,
+     "distance": 34.643035888671875,
+     "threshold": 9.358010292053223,
+     "window_progress": -0.5763621405021445,
+     "attempt": 1
+    },
+    {
+     "decision": 59,
+     "event": "recovery_completed",
+     "original_goal": 1,
+     "alternate_goal": 2
+    },
+    {
+     "decision": 71,
+     "event": "goal_advanced",
+     "previous": 1,
+     "current": 2
+    },
+    {
+     "decision": 80,
+     "event": "goal_advanced",
+     "previous": 2,
+     "current": 3
+    },
+    {
+     "decision": 112,
+     "event": "goal_advanced",
+     "previous": 3,
+     "current": 4
+    },
+    {
+     "decision": 130,
+     "event": "goal_advanced",
+     "previous": 4,
+     "current": 5
+    },
+    {
+     "decision": 151,
+     "event": "goal_advanced",
+     "previous": 5,
+     "current": 6
+    },
+    {
+     "decision": 190,
+     "event": "recovery_started",
+     "original_goal": 6,
+     "alternate_goal": 7,
+     "distance": 36.36073303222656,
+     "threshold": 12.466480255126953,
+     "window_progress": -0.50236407748203,
+     "attempt": 1
+    },
+    {
+     "decision": 199,
+     "event": "recovery_completed",
+     "original_goal": 6,
+     "alternate_goal": 7
+    },
+    {
+     "decision": 239,
+     "event": "recovery_started",
+     "original_goal": 6,
+     "alternate_goal": 7,
+     "distance": 51.460426330566406,
+     "threshold": 12.466480255126953,
+     "window_progress": -2.7272818988458694,
+     "attempt": 2
+    },
+    {
+     "decision": 248,
+     "event": "recovery_completed",
+     "original_goal": 6,
+     "alternate_goal": 7
+    }
+   ],
+   "final_count": 0,
+   "first_placement_step": null,
+   "ground_falls": 0,
+   "grasp_steps": 326,
+   "lifted_steps": 200,
+   "stage_steps": [],
+   "agent_s": 28.3,
+   "seconds": 32.5
+  },
+  {
+   "scene_seed": 100586,
+   "success": false,
+   "steps": 1795,
+   "max_placed": 1,
+   "goal_index": 9,
+   "goals": 19,
+   "recoveries": 3,
+   "recovery_events": [
+    {
+     "decision": 20,
+     "event": "goal_advanced",
+     "previous": 0,
+     "current": 1
+    },
+    {
+     "decision": 41,
+     "event": "goal_advanced",
+     "previous": 1,
+     "current": 2
+    },
+    {
+     "decision": 58,
+     "event": "goal_advanced",
+     "previous": 2,
+     "current": 3
+    },
+    {
+     "decision": 65,
+     "event": "goal_advanced",
+     "previous": 3,
+     "current": 4
+    },
+    {
+     "decision": 88,
+     "event": "goal_advanced",
+     "previous": 4,
+     "current": 5
+    },
+    {
+     "decision": 109,
+     "event": "goal_advanced",
+     "previous": 5,
+     "current": 6
+    },
+    {
+     "decision": 127,
+     "event": "goal_advanced",
+     "previous": 6,
+     "current": 7
+    },
+    {
+     "decision": 191,
+     "event": "recovery_started",
+     "original_goal": 7,
+     "alternate_goal": 8,
+     "distance": 46.034908294677734,
+     "threshold": 6.939809322357178,
+     "window_progress": -0.2958074768063355,
+     "attempt": 1
+    },
+    {
+     "decision": 200,
+     "event": "recovery_completed",
+     "original_goal": 7,
+     "alternate_goal": 8
+    },
+    {
+     "decision": 241,
+     "event": "recovery_started",
+     "original_goal": 7,
+     "alternate_goal": 8,
+     "distance": 52.89591979980469,
+     "threshold": 6.939809322357178,
+     "window_progress": -0.29660803258570084,
+     "attempt": 2
+    },
+    {
+     "decision": 250,
+     "event": "recovery_completed",
+     "original_goal": 7,
+     "alternate_goal": 8
+    },
+    {
+     "decision": 279,
+     "event": "goal_advanced",
+     "previous": 7,
+     "current": 8
+    },
+    {
+     "decision": 298,
+     "event": "goal_advanced",
+     "previous": 8,
+     "current": 9
+    },
+    {
+     "decision": 342,
+     "event": "recovery_started",
+     "original_goal": 9,
+     "alternate_goal": 10,
+     "distance": 74.30306243896484,
+     "threshold": 20.34612274169922,
+     "window_progress": 0.02019088448925955,
+     "attempt": 1
+    },
+    {
+     "decision": 351,
+     "event": "recovery_completed",
+     "original_goal": 9,
+     "alternate_goal": 10
+    }
+   ],
+   "final_count": 1,
+   "first_placement_step": 291,
+   "ground_falls": 0,
+   "grasp_steps": 325,
+   "lifted_steps": 214,
+   "stage_steps": [
+    291
+   ],
+   "agent_s": 28.6,
+   "seconds": 33.4
+  },
+  {
+   "scene_seed": 100593,
+   "success": false,
+   "steps": 1795,
+   "max_placed": 1,
+   "goal_index": 1,
+   "goals": 19,
+   "recoveries": 3,
+   "recovery_events": [
+    {
+     "decision": 40,
+     "event": "recovery_started",
+     "original_goal": 0,
+     "alternate_goal": 1,
+     "distance": 60.43440246582031,
+     "threshold": 16.71872901916504,
+     "window_progress": -0.041738566645944476,
+     "attempt": 1
+    },
+    {
+     "decision": 49,
+     "event": "recovery_completed",
+     "original_goal": 0,
+     "alternate_goal": 1
+    },
+    {
+     "decision": 107,
+     "event": "goal_advanced",
+     "previous": 0,
+     "current": 1
+    },
+    {
+     "decision": 146,
+     "event": "recovery_started",
+     "original_goal": 1,
+     "alternate_goal": 2,
+     "distance": 51.188541412353516,
+     "threshold": 8.917657852172852,
+     "window_progress": -1.2648528704751951,
+     "attempt": 1
+    },
+    {
+     "decision": 155,
+     "event": "recovery_completed",
+     "original_goal": 1,
+     "alternate_goal": 2
+    },
+    {
+     "decision": 195,
+     "event": "recovery_started",
+     "original_goal": 1,
+     "alternate_goal": 2,
+     "distance": 92.51194763183594,
+     "threshold": 8.917657852172852,
+     "window_progress": -1.154886266578685,
+     "attempt": 2
+    },
+    {
+     "decision": 204,
+     "event": "recovery_completed",
+     "original_goal": 1,
+     "alternate_goal": 2
+    }
+   ],
+   "final_count": 1,
+   "first_placement_step": 317,
+   "ground_falls": 0,
+   "grasp_steps": 280,
+   "lifted_steps": 174,
+   "stage_steps": [
+    317
+   ],
+   "agent_s": 28.5,
+   "seconds": 33.5
+  },
+  {
+   "scene_seed": 100606,
+   "success": false,
+   "steps": 1795,
+   "max_placed": 2,
+   "goal_index": 8,
+   "goals": 19,
+   "recoveries": 2,
+   "recovery_events": [
+    {
+     "decision": 40,
+     "event": "recovery_started",
+     "original_goal": 0,
+     "alternate_goal": 1,
+     "distance": 47.75567626953125,
+     "threshold": 20.08922576904297,
+     "window_progress": 0.02263419006118647,
+     "attempt": 1
+    },
+    {
+     "decision": 45,
+     "event": "goal_advanced",
+     "previous": 0,
+     "current": 1
+    },
+    {
+     "decision": 80,
+     "event": "goal_advanced",
+     "previous": 1,
+     "current": 2
+    },
+    {
+     "decision": 93,
+     "event": "goal_advanced",
+     "previous": 2,
+     "current": 3
+    },
+    {
+     "decision": 121,
+     "event": "goal_advanced",
+     "previous": 3,
+     "current": 4
+    },
+    {
+     "decision": 157,
+     "event": "goal_advanced",
+     "previous": 4,
+     "current": 5
+    },
+    {
+     "decision": 174,
+     "event": "goal_advanced",
+     "previous": 5,
+     "current": 6
+    },
+    {
+     "decision": 189,
+     "event": "goal_advanced",
+     "previous": 6,
+     "current": 7
+    },
+    {
+     "decision": 237,
+     "event": "goal_advanced",
+     "previous": 7,
+     "current": 8
+    },
+    {
+     "decision": 295,
+     "event": "recovery_started",
+     "original_goal": 8,
+     "alternate_goal": 9,
+     "distance": 37.07174301147461,
+     "threshold": 15.116971015930176,
+     "window_progress": -0.0034052732076888938,
+     "attempt": 1
+    },
+    {
+     "decision": 304,
+     "event": "recovery_completed",
+     "original_goal": 8,
+     "alternate_goal": 9
+    }
+   ],
+   "final_count": 1,
+   "first_placement_step": 593,
+   "ground_falls": 0,
+   "grasp_steps": 943,
+   "lifted_steps": 284,
+   "stage_steps": [
+    593,
+    1259
+   ],
+   "agent_s": 28.5,
+   "seconds": 34.7
+  },
+  {
+   "scene_seed": 100609,
+   "success": false,
+   "steps": 1795,
+   "max_placed": 3,
+   "goal_index": 12,
+   "goals": 18,
+   "recoveries": 3,
+   "recovery_events": [
+    {
+     "decision": 14,
+     "event": "goal_advanced",
+     "previous": 0,
+     "current": 1
+    },
+    {
+     "decision": 27,
+     "event": "goal_advanced",
+     "previous": 1,
+     "current": 2
+    },
+    {
+     "decision": 41,
+     "event": "goal_advanced",
+     "previous": 2,
+     "current": 3
+    },
+    {
+     "decision": 65,
+     "event": "goal_advanced",
+     "previous": 3,
+     "current": 4
+    },
+    {
+     "decision": 96,
+     "event": "goal_advanced",
+     "previous": 4,
+     "current": 5
+    },
+    {
+     "decision": 112,
+     "event": "goal_advanced",
+     "previous": 5,
+     "current": 6
+    },
+    {
+     "decision": 126,
+     "event": "goal_advanced",
+     "previous": 6,
+     "current": 7
+    },
+    {
+     "decision": 141,
+     "event": "goal_advanced",
+     "previous": 7,
+     "current": 8
+    },
+    {
+     "decision": 165,
+     "event": "goal_advanced",
+     "previous": 8,
+     "current": 9
+    },
+    {
+     "decision": 173,
+     "event": "goal_advanced",
+     "previous": 9,
+     "current": 10
+    },
+    {
+     "decision": 197,
+     "event": "goal_advanced",
+     "previous": 10,
+     "current": 11
+    },
+    {
+     "decision": 236,
+     "event": "recovery_started",
+     "original_goal": 11,
+     "alternate_goal": 12,
+     "distance": 51.00278854370117,
+     "threshold": 11.936868667602539,
+     "window_progress": -0.06347696952920927,
+     "attempt": 1
+    },
+    {
+     "decision": 245,
+     "event": "recovery_completed",
+     "original_goal": 11,
+     "alternate_goal": 12
+    },
+    {
+     "decision": 248,
+     "event": "goal_advanced",
+     "previous": 11,
+     "current": 12
+    },
+    {
+     "decision": 287,
+     "event": "recovery_started",
+     "original_goal": 12,
+     "alternate_goal": 13,
+     "distance": 21.071205139160156,
+     "threshold": 6.6077799797058105,
+     "window_progress": 0.005667910212841899,
+     "attempt": 1
+    },
+    {
+     "decision": 296,
+     "event": "recovery_completed",
+     "original_goal": 12,
+     "alternate_goal": 13
+    },
+    {
+     "decision": 336,
+     "event": "recovery_started",
+     "original_goal": 12,
+     "alternate_goal": 13,
+     "distance": 26.466693878173828,
+     "threshold": 6.6077799797058105,
+     "window_progress": -0.5598537319676524,
+     "attempt": 2
+    },
+    {
+     "decision": 345,
+     "event": "recovery_completed",
+     "original_goal": 12,
+     "alternate_goal": 13
+    }
+   ],
+   "final_count": 2,
+   "first_placement_step": 310,
+   "ground_falls": 0,
+   "grasp_steps": 824,
+   "lifted_steps": 634,
+   "stage_steps": [
+    310,
+    785,
+    1485
+   ],
+   "agent_s": 28.0,
+   "seconds": 34.2
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+  "scene": 100164,
+  "control_steps": 1795,
+  "saved_rgb_frames": 359,
+  "replayed_rgb_frames": 359,
+  "image_mismatches": 0,
+  "goal_mismatches": 0,
+  "first_rgb_mismatch": null,
+  "last_rgb_mismatch": null,
+  "worst_mean_pixel_error": 0.0,
+  "max_lift_displacement_m": [
+    9.155870506205588e-14,
+    0.12684111463036185,
+    9.278688928304746e-14,
+    9.317546734166626e-14
+  ],
+  "hand_contact_steps": [
+    0,
+    99,
+    0,
+    0
+  ],
+  "lifted_steps": [
+    0,
+    46,
+    0,
+    0
+  ],
+  "peak_stable_count": 0
+}

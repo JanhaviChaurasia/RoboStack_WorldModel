@@ -1,0 +1,399 @@
+{
+  "scene": 100169,
+  "step": 400,
+  "selected_original": 3,
+  "reconstruction_max_error": 0.0,
+  "noise_level": 0.35,
+  "pools": {
+    "original": [
+      {
+        "final_count": 1,
+        "final_height_m": 0.054991478297228794,
+        "peak_count": 1,
+        "peak_height_m": 0.05499147829724256,
+        "initial_count": 1,
+        "initial_height_m": 0.05499147829723008
+      },
+      {
+        "final_count": 1,
+        "final_height_m": 0.05499147829723007,
+        "peak_count": 1,
+        "peak_height_m": 0.05499147829724256,
+        "initial_count": 1,
+        "initial_height_m": 0.05499147829723008
+      },
+      {
+        "final_count": 1,
+        "final_height_m": 0.05499147829721246,
+        "peak_count": 1,
+        "peak_height_m": 0.05499147829724256,
+        "initial_count": 1,
+        "initial_height_m": 0.05499147829723008
+      },
+      {
+        "final_count": 1,
+        "final_height_m": 0.05499147829721959,
+        "peak_count": 1,
+        "peak_height_m": 0.05499147829724256,
+        "initial_count": 1,
+        "initial_height_m": 0.05499147829723008
+      },
+      {
+        "final_count": 1,
+        "final_height_m": 0.054991478297202245,
+        "peak_count": 1,
+        "peak_height_m": 0.05499147829724256,
+        "initial_count": 1,
+        "initial_height_m": 0.05499147829723008
+      },
+      {
+        "final_count": 1,
+        "final_height_m": 0.05499147829724388,
+        "peak_count": 1,
+        "peak_height_m": 0.05499147829724388,
+        "initial_count": 1,
+        "initial_height_m": 0.05499147829723008
+      },
+      {
+        "final_count": 1,
+        "final_height_m": 0.054991478297189166,
+        "peak_count": 1,
+        "peak_height_m": 0.05499147829724256,
+        "initial_count": 1,
+        "initial_height_m": 0.05499147829723008
+      },
+      {
+        "final_count": 1,
+        "final_height_m": 0.05499147829719422,
+        "peak_count": 1,
+        "peak_height_m": 0.05499147829724256,
+        "initial_count": 1,
+        "initial_height_m": 0.05499147829723008
+      },
+      {
+        "final_count": 1,
+        "final_height_m": 0.054991478297202204,
+        "peak_count": 1,
+        "peak_height_m": 0.05499147829724256,
+        "initial_count": 1,
+        "initial_height_m": 0.05499147829723008
+      },
+      {
+        "final_count": 1,
+        "final_height_m": 0.054991478297194155,
+        "peak_count": 1,
+        "peak_height_m": 0.05499147829724256,
+        "initial_count": 1,
+        "initial_height_m": 0.05499147829723008
+      },
+      {
+        "final_count": 1,
+        "final_height_m": 0.054991478297230764,
+        "peak_count": 1,
+        "peak_height_m": 0.05499147829724256,
+        "initial_count": 1,
+        "initial_height_m": 0.05499147829723008
+      },
+      {
+        "final_count": 1,
+        "final_height_m": 0.05499147829719256,
+        "peak_count": 1,
+        "peak_height_m": 0.05499147829724256,
+        "initial_count": 1,
+        "initial_height_m": 0.05499147829723008
+      },
+      {
+        "final_count": 1,
+        "final_height_m": 0.05499147829719302,
+        "peak_count": 1,
+        "peak_height_m": 0.05499147829724256,
+        "initial_count": 1,
+        "initial_height_m": 0.05499147829723008
+      },
+      {
+        "final_count": 1,
+        "final_height_m": 0.054991478297202204,
+        "peak_count": 1,
+        "peak_height_m": 0.05499147829724256,
+        "initial_count": 1,
+        "initial_height_m": 0.05499147829723008
+      },
+      {
+        "final_count": 1,
+        "final_height_m": 0.05499147829719301,
+        "peak_count": 1,
+        "peak_height_m": 0.05499147829725796,
+        "initial_count": 1,
+        "initial_height_m": 0.05499147829723008
+      },
+      {
+        "final_count": 1,
+        "final_height_m": 0.05499147829721178,
+        "peak_count": 1,
+        "peak_height_m": 0.05499147829724256,
+        "initial_count": 1,
+        "initial_height_m": 0.05499147829723008
+      }
+    ],
+    "independent": [
+      {
+        "final_count": 1,
+        "final_height_m": 0.0549914782971895,
+        "peak_count": 1,
+        "peak_height_m": 0.05499147829724256,
+        "initial_count": 1,
+        "initial_height_m": 0.05499147829723008
+      },
+      {
+        "final_count": 1,
+        "final_height_m": 0.054991478297192656,
+        "peak_count": 1,
+        "peak_height_m": 0.05499147829724256,
+        "initial_count": 1,
+        "initial_height_m": 0.05499147829723008
+      },
+      {
+        "final_count": 1,
+        "final_height_m": 0.05499147829718927,
+        "peak_count": 1,
+        "peak_height_m": 0.05499147829724256,
+        "initial_count": 1,
+        "initial_height_m": 0.05499147829723008
+      },
+      {
+        "final_count": 1,
+        "final_height_m": 0.05499147829721459,
+        "peak_count": 1,
+        "peak_height_m": 0.05499147829724256,
+        "initial_count": 1,
+        "initial_height_m": 0.05499147829723008
+      },
+      {
+        "final_count": 1,
+        "final_height_m": 0.05499147829720198,
+        "peak_count": 1,
+        "peak_height_m": 0.05499147829724256,
+        "initial_count": 1,
+        "initial_height_m": 0.05499147829723008
+      },
+      {
+        "final_count": 1,
+        "final_height_m": 0.05499147829721302,
+        "peak_count": 1,
+        "peak_height_m": 0.05499147829724256,
+        "initial_count": 1,
+        "initial_height_m": 0.05499147829723008
+      },
+      {
+        "final_count": 1,
+        "final_height_m": 0.05499147829723187,
+        "peak_count": 1,
+        "peak_height_m": 0.05499147829724256,
+        "initial_count": 1,
+        "initial_height_m": 0.05499147829723008
+      },
+      {
+        "final_count": 1,
+        "final_height_m": 0.0549914782971936,
+        "peak_count": 1,
+        "peak_height_m": 0.05499147829724256,
+        "initial_count": 1,
+        "initial_height_m": 0.05499147829723008
+      },
+      {
+        "final_count": 1,
+        "final_height_m": 0.05499147829719405,
+        "peak_count": 1,
+        "peak_height_m": 0.05499147829724256,
+        "initial_count": 1,
+        "initial_height_m": 0.05499147829723008
+      },
+      {
+        "final_count": 1,
+        "final_height_m": 0.054991478297194245,
+        "peak_count": 1,
+        "peak_height_m": 0.05499147829724256,
+        "initial_count": 1,
+        "initial_height_m": 0.05499147829723008
+      },
+      {
+        "final_count": 1,
+        "final_height_m": 0.054991478297228766,
+        "peak_count": 1,
+        "peak_height_m": 0.05499147829724256,
+        "initial_count": 1,
+        "initial_height_m": 0.05499147829723008
+      },
+      {
+        "final_count": 1,
+        "final_height_m": 0.054991478297201093,
+        "peak_count": 1,
+        "peak_height_m": 0.05499147829724256,
+        "initial_count": 1,
+        "initial_height_m": 0.05499147829723008
+      },
+      {
+        "final_count": 1,
+        "final_height_m": 0.05499147829718933,
+        "peak_count": 1,
+        "peak_height_m": 0.05499147829724256,
+        "initial_count": 1,
+        "initial_height_m": 0.05499147829723008
+      },
+      {
+        "final_count": 1,
+        "final_height_m": 0.05499147829718938,
+        "peak_count": 1,
+        "peak_height_m": 0.05499147829724256,
+        "initial_count": 1,
+        "initial_height_m": 0.05499147829723008
+      },
+      {
+        "final_count": 1,
+        "final_height_m": 0.054991478297194224,
+        "peak_count": 1,
+        "peak_height_m": 0.05499147829724256,
+        "initial_count": 1,
+        "initial_height_m": 0.05499147829723008
+      },
+      {
+        "final_count": 1,
+        "final_height_m": 0.054991478297194245,
+        "peak_count": 1,
+        "peak_height_m": 0.05499147829724256,
+        "initial_count": 1,
+        "initial_height_m": 0.05499147829723008
+      }
+    ],
+    "refined": [
+      {
+        "final_count": 1,
+        "final_height_m": 0.05499147829719399,
+        "peak_count": 1,
+        "peak_height_m": 0.05499147829724256,
+        "initial_count": 1,
+        "initial_height_m": 0.05499147829723008
+      },
+      {
+        "final_count": 1,
+        "final_height_m": 0.05499147829719067,
+        "peak_count": 1,
+        "peak_height_m": 0.05499147829724256,
+        "initial_count": 1,
+        "initial_height_m": 0.05499147829723008
+      },
+      {
+        "final_count": 1,
+        "final_height_m": 0.05499147829721297,
+        "peak_count": 1,
+        "peak_height_m": 0.05499147829724256,
+        "initial_count": 1,
+        "initial_height_m": 0.05499147829723008
+      },
+      {
+        "final_count": 1,
+        "final_height_m": 0.05499147829721959,
+        "peak_count": 1,
+        "peak_height_m": 0.05499147829724256,
+        "initial_count": 1,
+        "initial_height_m": 0.05499147829723008
+      },
+      {
+        "final_count": 1,
+        "final_height_m": 0.05499147829719402,
+        "peak_count": 1,
+        "peak_height_m": 0.05499147829724256,
+        "initial_count": 1,
+        "initial_height_m": 0.05499147829723008
+      },
+      {
+        "final_count": 1,
+        "final_height_m": 0.05499147829724388,
+        "peak_count": 1,
+        "peak_height_m": 0.05499147829724388,
+        "initial_count": 1,
+        "initial_height_m": 0.05499147829723008
+      },
+      {
+        "final_count": 1,
+        "final_height_m": 0.054991478297189166,
+        "peak_count": 1,
+        "peak_height_m": 0.05499147829724256,
+        "initial_count": 1,
+        "initial_height_m": 0.05499147829723008
+      },
+      {
+        "final_count": 1,
+        "final_height_m": 0.05499147829719422,
+        "peak_count": 1,
+        "peak_height_m": 0.05499147829724256,
+        "initial_count": 1,
+        "initial_height_m": 0.05499147829723008
+      },
+      {
+        "final_count": 1,
+        "final_height_m": 0.05499147829720202,
+        "peak_count": 1,
+        "peak_height_m": 0.05499147829724256,
+        "initial_count": 1,
+        "initial_height_m": 0.05499147829723008
+      },
+      {
+        "final_count": 1,
+        "final_height_m": 0.054991478297194134,
+        "peak_count": 1,
+        "peak_height_m": 0.05499147829724256,
+        "initial_count": 1,
+        "initial_height_m": 0.05499147829723008
+      },
+      {
+        "final_count": 1,
+        "final_height_m": 0.05499147829719163,
+        "peak_count": 1,
+        "peak_height_m": 0.05499147829724256,
+        "initial_count": 1,
+        "initial_height_m": 0.05499147829723008
+      },
+      {
+        "final_count": 1,
+        "final_height_m": 0.054991478297192545,
+        "peak_count": 1,
+        "peak_height_m": 0.05499147829724256,
+        "initial_count": 1,
+        "initial_height_m": 0.05499147829723008
+      },
+      {
+        "final_count": 1,
+        "final_height_m": 0.05499147829719357,
+        "peak_count": 1,
+        "peak_height_m": 0.05499147829724256,
+        "initial_count": 1,
+        "initial_height_m": 0.05499147829723008
+      },
+      {
+        "final_count": 1,
+        "final_height_m": 0.054991478297202016,
+        "peak_count": 1,
+        "peak_height_m": 0.05499147829724256,
+        "initial_count": 1,
+        "initial_height_m": 0.05499147829723008
+      },
+      {
+        "final_count": 1,
+        "final_height_m": 0.054991478297194155,
+        "peak_count": 1,
+        "peak_height_m": 0.05499147829724256,
+        "initial_count": 1,
+        "initial_height_m": 0.05499147829723008
+      },
+      {
+        "final_count": 1,
+        "final_height_m": 0.05499147829721178,
+        "peak_count": 1,
+        "peak_height_m": 0.05499147829724256,
+        "initial_count": 1,
+        "initial_height_m": 0.05499147829723008
+      }
+    ]
+  }
+}

@@ -1,0 +1,786 @@
+"""Continuous frozen-JEPA -> RGB recovery -> official score test.
+
+One task environment and one physical simulation throughout the episode.
+No intermediate simulator snapshots are loaded.
+
+Current scope:
+    - RGB failure detection
+    - Recovery of the detected blue box
+    - RGB-guided transport
+    - Conservative visual placement
+    - Official hands-off finalization
+
+This is a scene-specific integration test, not yet the complete
+multi-object recovery supervisor.
+"""
+
+import argparse
+import json
+from pathlib import Path
+
+import numpy as np
+import torch
+
+from cube_pick.varied_boxes import VariedBoxEnv
+from cube_pick.box_stacking import BoxStackController
+from cube_pick.sharpa import CAMERAS
+
+from assignment.training.data.cache import STRIDE
+from assignment.training.data.task import StackTaskEnv, TaskConfig
+from assignment.training.planning.evaluate import scene_goal_frames
+
+from experiments.candidate_audit.two_phase import (
+    create_agent, image, GOALS
+)
+from experiments.object_recovery.online_failure_monitor import (
+    OnlineDropObserver
+)
+from experiments.object_recovery.track_rgb import (
+    color_masks, components
+)
+from experiments.object_recovery.test_triangulation import (
+    camera_ray, triangulate
+)
+
+ROOT = Path("experiments/object_recovery")
+ROOT.mkdir(parents=True, exist_ok=True)
+
+
+def calibration(config, target=1):
+    """Extract fixed hand calibration in a separate environment.
+
+    Provisional: uses the supplied controller's fixed hand
+    parameters. No calibrated object's pose or source is
+    transferred into the live simulation.
+    """
+    env = VariedBoxEnv(config=config, resolution=128)
+    try:
+        ctrl = BoxStackController(env)
+        ctrl.order = [target]
+        ctrl.profiles.order = [target]
+        ctrl.cursor = 0
+        ctrl.select(env)
+
+        if ctrl.index != target:
+            raise RuntimeError("Calibration target mismatch")
+
+        center = ctrl.center.copy()
+        opened = ctrl.open.copy()
+        closed = ctrl.closed.copy()
+
+        spec = env.config.objects[target]
+
+        if spec.size[0] >= 0.060:
+            previous_bias = (
+                0.2 if spec.material == "purple" else 0.1
+            )
+            for j, name in enumerate(env.joint_names[3:]):
+                if name.endswith(
+                    ("PIP", "DIP", "IP", "MCP_FE")
+                ):
+                    closed[j] += 0.3 - previous_bias
+
+            closed = np.clip(
+                closed, env.low[3:], env.high[3:]
+            )
+
+        return env.rotation @ center, opened, closed
+    finally:
+        env.close()
+
+
+class RecoveryController:
+    def __init__(self, sim, target=1):
+        self.sim = sim
+        self.target = target
+        self.offset, self.opened, self.closed = calibration(
+            sim.config, target
+        )
+
+        self.goal = np.array([
+            sim.config.goal_x,
+            sim.config.goal_y
+        ], dtype=float)
+
+        self.steps = 0
+
+    def command(self, wrist, fingers, wrist_limit):
+        if self.sim.status != "running":
+            return False
+
+        desired = np.r_[wrist, fingers]
+        limits = np.r_[
+            np.asarray(wrist_limit, dtype=float),
+            np.full(len(fingers), np.inf)
+        ]
+
+        delta = np.clip(
+            desired - self.sim.targets,
+            -limits,
+            limits
+        )
+
+        action = np.clip(
+            delta / self.sim.action_scale,
+            -1, 1
+        ).astype(np.float32)
+
+        self.sim.step(action)
+        self.steps += 1
+        return self.sim.status == "running"
+
+    def move(self, phase, desired, fingers,
+             limits, max_steps=120, tolerance=.005):
+        print(f"[RECOVERY] {phase}", flush=True)
+
+        for k in range(max_steps):
+            if not self.command(desired, fingers, limits):
+                return False
+
+            wrist = self.sim.proprio()[:3].astype(float)
+            error = np.linalg.norm(wrist - desired)
+
+            if error < tolerance and k >= 4:
+                print(
+                    f"  reached at step {self.sim.elapsed_steps}, "
+                    f"error_cm={100*error:.2f}",
+                    flush=True
+                )
+                return True
+
+        print(f"  FAILED: {phase}", flush=True)
+        return False
+
+    def triangulate_pixels(self, pixels):
+        rays = [
+            camera_ray(
+                self.sim, CAMERAS[c],
+                np.asarray(pixels[c], dtype=float)
+            )[:2]
+            for c in range(2)
+        ]
+        xyz, residuals = triangulate(rays)
+        return np.asarray(xyz), max(residuals)
+
+    def locate(self, prior=None, mode="held"):
+        """RGB-only stereo association, with geometric priors."""
+        frames = self.sim.render()
+
+        detections = [
+            [
+                d for d in components(
+                    color_masks(frames[c])["blue"]
+                )
+                if 15 <= d["area"] <= 300
+            ]
+            for c in range(2)
+        ]
+
+        wrist = self.sim.proprio()[:3].astype(float)
+        hand_prior = wrist + self.offset
+
+        candidates = []
+
+        for a in detections[0]:
+            for b in detections[1]:
+                pixels = [
+                    [a["cx"], a["cy"]],
+                    [b["cx"], b["cy"]]
+                ]
+
+                try:
+                    xyz, residual = self.triangulate_pixels(
+                        pixels
+                    )
+                except (
+                    RuntimeError, ValueError,
+                    np.linalg.LinAlgError
+                ):
+                    continue
+
+                if residual > .012:
+                    continue
+
+                if mode == "held":
+                    if not .09 <= xyz[2] <= .35:
+                        continue
+                    hand_distance = np.linalg.norm(
+                        xyz - hand_prior
+                    )
+                    if hand_distance > .10:
+                        continue
+                else:
+                    if not .015 <= xyz[2] <= .10:
+                        continue
+                    hand_distance = 0.0
+
+                motion_distance = (
+                    np.linalg.norm(xyz - prior)
+                    if prior is not None else 0.0
+                )
+
+                if prior is not None:
+                    gate = .055 if mode == "held" else .12
+                    # Ground localization only constrains XY.
+                    if mode == "ground":
+                        motion_distance = np.linalg.norm(
+                            xyz[:2] - prior[:2]
+                        )
+
+                    if motion_distance > gate:
+                        continue
+
+                score = (
+                    motion_distance
+                    + 2.0 * residual
+                    + 0.1 * hand_distance
+                )
+
+                candidates.append(
+                    (score, xyz, residual)
+                )
+
+        candidates.sort(key=lambda item: item[0])
+
+        if not candidates:
+            return None, None
+
+        return candidates[0][1], candidates[0][2]
+
+    def pickup(self, box_xyz):
+        """Previously validated bounded RGB-guided grasp."""
+        print("\n========== RGB PICKUP ==========", flush=True)
+        print("Target:", np.round(box_xyz, 5), flush=True)
+
+        wrist_start = self.sim.proprio()[:3].astype(float)
+
+        above = np.r_[
+            box_xyz[:2], .18
+        ] - self.offset
+
+        grasp = box_xyz - self.offset
+
+        clear = wrist_start.copy()
+        clear[2] = above[2]
+
+        stages = [
+            ("CLEAR", clear, [.003, .003, .006], 100, .005),
+            ("APPROACH", above, [.005, .005, .006], 120, .005),
+            ("DESCEND", grasp, [.003, .003, .004], 120, .006),
+        ]
+
+        for name, desired, limits, budget, tolerance in stages:
+            if not self.move(
+                name, desired, self.opened,
+                limits, budget, tolerance
+            ):
+                return False
+
+        print("[RECOVERY] CLOSE", flush=True)
+
+        for k in range(25):
+            fraction = min(1.0, (k + 1) / 15)
+            fingers = self.opened + fraction * (
+                self.closed - self.opened
+            )
+
+            if not self.command(
+                grasp, fingers, [.003, .003, .004]
+            ):
+                return False
+
+        lift = grasp.copy()
+        lift[2] = above[2]
+
+        if not self.move(
+            "LIFT", lift, self.closed,
+            [.003, .003, .006], 120, .006
+        ):
+            return False
+
+        for _ in range(15):
+            if not self.command(
+                lift, self.closed, [.003, .003, .003]
+            ):
+                return False
+
+        observed, residual = self.locate(mode="held")
+
+        if observed is None:
+            print("[RECOVERY] No visually held box", flush=True)
+            return False
+
+        print(
+            "[RECOVERY] Held RGB XYZ:",
+            np.round(observed, 5),
+            "ray_mm:",
+            round(1000*residual, 2),
+            flush=True
+        )
+        return True
+
+    def transport(self):
+        """Short retention prefix, then visual closed-loop transport."""
+        print("\\n========== VISUAL TRANSPORT ==========", flush=True)
+
+        # The immediate post-pickup RGB measurement was unreliable:
+        # ray residual ~11.6 mm in the first continuous run.
+        # First execute the previously validated 5 cm retention
+        # prefix and 10-step hold, then initialize tracking.
+        wrist_before = self.sim.proprio()[:3].astype(float)
+        rough_center = wrist_before + self.offset
+
+        direction = self.goal - rough_center[:2]
+        norm = float(np.linalg.norm(direction))
+
+        if norm < 1e-8:
+            return False, "invalid_transport_direction", None
+
+        direction /= norm
+
+        prefix_target = wrist_before.copy()
+        prefix_target[:2] += .05 * direction
+
+        print(
+            "[TRANSPORT] 5 cm retention prefix",
+            flush=True
+        )
+
+        if not self.move(
+            "TRANSPORT_PREFIX",
+            prefix_target,
+            self.closed,
+            [.003, .003, .003],
+            max_steps=80,
+            tolerance=.004,
+        ):
+            return False, "prefix_motion_failed", None
+
+        for _ in range(10):
+            if not self.command(
+                prefix_target,
+                self.closed,
+                [.003, .003, .003],
+            ):
+                return False, "prefix_hold_interrupted", None
+
+        # Start the slip reference only after the prefix.
+        current, residual = self.locate(mode="held")
+
+        if current is None:
+            return False, "prefix_tracking_lost", None
+
+        print(
+            "[TRANSPORT] Post-prefix RGB XYZ:",
+            np.round(current, 5),
+            "ray_mm:",
+            round(1000 * residual, 2),
+            flush=True
+        )
+
+        # Require a better measurement than the rejected
+        # post-pickup initialization.
+        if residual > .008:
+            return False, "poor_reference_quality", current
+
+        wrist = self.sim.proprio()[:3].astype(float)
+        reference_relative_z = current[2] - wrist[2]
+
+        print(
+            "[TRANSPORT] Relative-Z reference (cm):",
+            round(100 * reference_relative_z, 3),
+            flush=True
+        )
+
+        for iteration in range(50):
+            error = self.goal - current[:2]
+            distance = float(np.linalg.norm(error))
+
+            print(
+                f"[TRANSPORT {iteration:02d}] "
+                f"step={self.sim.elapsed_steps} "
+                f"error_cm={100*distance:.2f}",
+                flush=True
+            )
+
+            if distance < .010:
+                return True, "visual_goal_reached", current
+
+            before = self.sim.proprio()[:3].astype(float)
+
+            move_xy = error / distance * min(.01, distance)
+
+            desired = before.copy()
+            desired[:2] += move_xy
+
+            for _ in range(5):
+                if not self.command(
+                    desired, self.closed,
+                    [.002, .002, .002]
+                ):
+                    return False, "episode_ended", current
+
+            after = self.sim.proprio()[:3].astype(float)
+            prior = current + (after - before)
+
+            updated, residual = self.locate(
+                prior=prior, mode="held"
+            )
+
+            if updated is None:
+                print(
+                    "[TRACKING LOST] step=",
+                    self.sim.elapsed_steps,
+                    "predicted_xyz=",
+                    np.round(prior, 5),
+                    flush=True
+                )
+
+                # Offline diagnostics ONLY.
+                from assignment.training.data.signals import (
+                    row_hand_parts, row_lifted
+                )
+
+                physical_xyz = np.asarray(
+                    self.sim.privileged()["object_pose"]
+                )[self.target, :3].copy()
+
+                history_row = self.sim.history[-1]
+                contact = bool(
+                    (np.asarray(
+                        row_hand_parts(history_row)[0]
+                    )[self.target] >= 2).any()
+                )
+                lifted = bool(
+                    np.asarray(row_lifted(history_row))[
+                        self.target
+                    ]
+                )
+
+                print(
+                    "[OFFLINE FAILURE] object_xyz=",
+                    physical_xyz.round(5),
+                    "contact=", contact,
+                    "lifted=", lifted,
+                    flush=True
+                )
+
+                # RGB-only diagnostic. This does not
+                # modify the subsequent controller decision.
+                ground_prior = np.array([
+                    prior[0], prior[1], .03
+                ])
+                ground_xyz, ground_residual = self.locate(
+                    prior=ground_prior,
+                    mode="ground"
+                )
+
+                print(
+                    "[RGB GROUND CANDIDATE]",
+                    None if ground_xyz is None
+                    else ground_xyz.round(5),
+                    "ray_mm=",
+                    None if ground_residual is None
+                    else round(1000 * ground_residual, 2),
+                    flush=True
+                )
+
+                return False, "tracking_lost", current
+
+            relative_z = updated[2] - after[2]
+            relative_drop = (
+                reference_relative_z - relative_z
+            )
+
+            print(
+                f"    xyz={np.round(updated, 4)} "
+                f"ray_mm={1000*residual:.2f} "
+                f"relative_drop_cm={100*relative_drop:.2f}",
+                flush=True
+            )
+
+            current = updated
+
+            if relative_drop > .015:
+                return False, "possible_slip", current
+
+        return False, "iteration_limit", current
+
+    def placement(self, estimate, rest_z):
+        """Conservative visual lowering near the support."""
+        print("\n========== PLACEMENT ==========", flush=True)
+
+        release_z = rest_z + .007
+        reason = "lowering_limit"
+        released = False
+
+        for i in range(50):
+            if estimate[2] <= release_z:
+                reason = "release_height_reached"
+                break
+
+            before = self.sim.proprio()[:3].astype(float)
+            desired = before.copy()
+
+            desired[2] -= min(
+                .006,
+                max(.001, estimate[2] - release_z)
+            )
+
+            for _ in range(5):
+                if not self.command(
+                    desired, self.closed,
+                    [.0015, .0015, .002]
+                ):
+                    return False, "episode_ended"
+
+            after = self.sim.proprio()[:3].astype(float)
+            prior = estimate + (after - before)
+
+            updated, _ = self.locate(
+                prior=prior, mode="held"
+            )
+
+            if updated is None:
+                reason = "visual_tracking_lost"
+                break
+
+            estimate = updated
+
+            error = np.linalg.norm(
+                estimate[:2] - self.goal
+            )
+
+            print(
+                f"[LOWER {i:02d}] "
+                f"z={estimate[2]:.4f} "
+                f"xy_error_cm={100*error:.2f}",
+                flush=True
+            )
+
+            if error > .035:
+                reason = "alignment_lost"
+                break
+
+        if (
+            reason == "release_height_reached"
+            and self.sim.status == "running"
+        ):
+            wrist = self.sim.proprio()[:3].astype(float)
+
+            for k in range(30):
+                fraction = min(1.0, (k + 1) / 25.0)
+                fingers = self.closed + fraction * (
+                    self.opened - self.closed
+                )
+                if not self.command(
+                    wrist, fingers, [.0015, .0015, .002]
+                ):
+                    break
+
+            for _ in range(31):
+                if not self.command(
+                    wrist, self.opened,
+                    [.0015, .0015, .002]
+                ):
+                    break
+
+            released = True
+
+        print(
+            "[PLACEMENT] Reason:", reason,
+            "Explicit release:", released,
+            flush=True
+        )
+
+        return released, reason
+
+
+def main(scene):
+    torch.set_num_threads(1)
+
+    agent = create_agent()
+
+    goals, init_frame = scene_goal_frames(
+        GOALS, scene
+    )
+
+    agent.reset(
+        goal_frames=goals,
+        init_frame=init_frame,
+        seed=scene
+    )
+
+    env = StackTaskEnv(
+        TaskConfig(
+            target_count=4,
+            horizon=1800,
+            terminate_on_ground=False,
+        ),
+        scene
+    )
+
+    env.reset(("init", scene))
+    env.env.resolution = 128
+
+    sim = env.env
+
+    # The existing observer currently hardcodes scene 100164.
+    if scene != 100164:
+        raise ValueError(
+            "Current RGB observer is validated for scene 100164 only"
+        )
+
+    observer = OnlineDropObserver()
+
+    detected = None
+    outcome = None
+    details = {
+        "scene": scene,
+        "drop_detected": False,
+        "pickup_succeeded": False,
+        "transport_succeeded": False,
+        "release_attempted": False,
+    }
+
+    try:
+        print("========== FROZEN JEPA MPC ==========", flush=True)
+
+        for step in range(1800):
+            if step % STRIDE == 0:
+                frame = image(sim)
+
+                detected = observer.update(step, frame)
+
+                if detected is not None:
+                    print(
+                        "\n[HANDOFF] Automatic RGB drop at",
+                        step, flush=True
+                    )
+                    print(
+                        "[HANDOFF] Fall interval:",
+                        detected["fall_start"],
+                        detected["fall_end"],
+                        flush=True
+                    )
+                    print(
+                        "[HANDOFF] JEPA goal:",
+                        agent.index, flush=True
+                    )
+                    break
+
+                block = agent.step(frame)
+
+                if step % 25 == 0:
+                    print(
+                        f"[JEPA] step={step} goal={agent.index}",
+                        flush=True
+                    )
+
+            _, _, terminated, truncated, _ = env.step(
+                block[step % STRIDE]
+            )
+
+            if terminated or truncated:
+                print("[JEPA] Episode ended", flush=True)
+                break
+
+        if detected is not None and sim.status == "running":
+            details["drop_detected"] = True
+            details["drop_step"] = int(sim.elapsed_steps)
+
+            controller = RecoveryController(
+                sim, target=1
+            )
+
+            box_xyz, residual = controller.triangulate_pixels(
+                detected["pixels"]
+            )
+
+            if residual > .012:
+                print("[STOP] Stereo handoff invalid", flush=True)
+            else:
+                print(
+                    "[HANDOFF] RGB dropped-box XYZ:",
+                    np.round(box_xyz, 5),
+                    flush=True
+                )
+
+                pickup_ok = controller.pickup(box_xyz)
+                details["pickup_succeeded"] = bool(pickup_ok)
+
+                if pickup_ok:
+                    transport_ok, reason, position = (
+                        controller.transport()
+                    )
+
+                    details["transport_succeeded"] = bool(
+                        transport_ok
+                    )
+                    details["transport_reason"] = reason
+
+                    if transport_ok:
+                        released, placement_reason = (
+                            controller.placement(
+                                position,
+                                rest_z=float(box_xyz[2])
+                            )
+                        )
+
+                        details["release_attempted"] = bool(released)
+                        details["placement_reason"] = placement_reason
+
+                details["recovery_control_steps"] = (
+                    controller.steps
+                )
+
+        print(
+            "\n========== OFFICIAL FINALIZATION ==========",
+            flush=True
+        )
+
+        if sim.status == "running":
+            sim.stop("agent_stop")
+
+        while sim.status == "finalizing":
+            sim.finalize_step()
+
+        outcome = sim.outcome()
+
+        details["outcome"] = outcome
+        details["final_stable_height_m"] = (
+            outcome.get("final_stable_height_m")
+        )
+
+        print(
+            "Final stable height (m):",
+            details["final_stable_height_m"],
+            flush=True
+        )
+        print(
+            "Scored objects:",
+            outcome.get("scored_objects"),
+            flush=True
+        )
+        print(
+            "Park reached:",
+            outcome.get("park_reached"),
+            flush=True
+        )
+        print("Outcome:", outcome, flush=True)
+
+        output = ROOT / f"integrated_scene{scene}.json"
+        output.write_text(
+            json.dumps(details, indent=2, default=str)
+        )
+        print("[SAVED]", output, flush=True)
+
+    finally:
+        env.close()
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--scene", type=int, default=100164)
+    args = parser.parse_args()
+    main(args.scene)

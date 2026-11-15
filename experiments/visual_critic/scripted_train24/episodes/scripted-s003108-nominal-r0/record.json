@@ -1,0 +1,84 @@
+{
+  "episode_id": "scripted-s003108-nominal-r0",
+  "source": "scripted",
+  "condition": "nominal",
+  "mode": "nominal",
+  "scene_seed": 3108,
+  "split": "test",
+  "success": false,
+  "execution_status": "ok",
+  "outcome_class": "partial_stack",
+  "outcome": {
+    "final_stable_height_m": 0.05498697704232516,
+    "scored_objects": [
+      0
+    ],
+    "scored_object_count": 1,
+    "elapsed_seconds": 150.6,
+    "time_limit_seconds": 180.0,
+    "stop_reason": "agent_stop",
+    "verification_seconds": 3.0,
+    "finalization_seconds": 10.2,
+    "task_version": 2,
+    "scoring_profile": "upward-support-v2",
+    "park_reached": true
+  },
+  "transitions": 1608,
+  "control_steps": 1506,
+  "rendered": true,
+  "task_return": 0.05498699098825455,
+  "summary": {
+    "final_stable_height_m": 0.05498697704232516,
+    "scored_object_count": 1,
+    "max_instant_height_m": 0.28106216903805936,
+    "max_instant_structure_count": 4,
+    "task_return": 0.05498699098825455,
+    "stage_fraction": {
+      "free_hand": 0.4592914853946551,
+      "touch": 0.08514605344934742,
+      "lifted": 0.4394033561218148,
+      "placing": 0.016159105034182723
+    },
+    "event_counts": {
+      "grasp_attempt": 4,
+      "lift": 4,
+      "grasp_failure": 0,
+      "placement": 4,
+      "drop": 0,
+      "collapse": 3,
+      "ground_fall": 1,
+      "regrasp": 0
+    },
+    "recovered": false,
+    "failure_types": [
+      "collapse",
+      "ground_fall"
+    ]
+  },
+  "provenance": {
+    "repeat": 0
+  },
+  "timing": {
+    "simulate_s": 5.31891393661499,
+    "labels_s": 0.19055485725402832,
+    "render_s": 0.44166111946105957,
+    "write_s": 0.30357933044433594,
+    "total_s": 6.254713773727417
+  },
+  "bytes": {
+    "observations": 5241796,
+    "privileged": 2296226,
+    "metadata": 61904,
+    "video": 323068
+  },
+  "observations": "episodes/scripted-s003108-nominal-r0/observations.npz",
+  "privileged": "episodes/scripted-s003108-nominal-r0/privileged.npz",
+  "metadata": "episodes/scripted-s003108-nominal-r0/metadata.json",
+  "video": "episodes/scripted-s003108-nominal-r0/preview.mp4",
+  "sha256": {
+    "observations": "aa23a94e1baf06cbaa20180c522e2f78439e978ca69f9cf32af98af41a7a0371",
+    "privileged": "1eb32c4a976e37af5bdc4e237696b1cbad5711ecfcb8f4b8013f9450924b3538",
+    "metadata": "29386ff0363250b4f3a3617693cee415045028471f85f4c1bce62742a652108a",
+    "video": "8ad07f486772e55d435ebd4507a9c7bb97bf79ec3540e18905d865e95d7aad15"
+  }
+}

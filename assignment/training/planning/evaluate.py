@@ -65,12 +65,39 @@ def make_agent(kind, checkpoint, world_model, config):
         _worker.clear()
         from assignment.training.planning.agent import GoalPlanningAgent, LatentPolicyAgent
         kwargs = dict(config)
+        planner = kwargs.pop('planner', 'baseline')
         if world_model:
             kwargs.setdefault('world_model', world_model)
         if kind == 'df':
+            if planner != 'baseline':
+                raise ValueError('Custom planner requires --kind goal')
             _worker[key] = LatentPolicyAgent(checkpoint, 'cuda', **kwargs)
         elif kind == 'goal':
-            _worker[key] = GoalPlanningAgent(checkpoint, 'cuda', **kwargs)
+            if planner == 'baseline':
+                cls = GoalPlanningAgent
+            elif planner == 'progress':
+                from assignment.training.planning.progress_agent import (
+                    ProgressAwareGoalPlanningAgent,
+                )
+                cls = ProgressAwareGoalPlanningAgent
+            elif planner == 'recovery':
+                from assignment.training.planning.recovery_agent import (
+                    RecoveryGoalPlanningAgent,
+                )
+                cls = RecoveryGoalPlanningAgent
+            elif planner == 'flow_refined':
+                from assignment.training.planning.flow_agent import (
+                    FlowRefinedGoalPlanningAgent,
+                )
+                cls = FlowRefinedGoalPlanningAgent
+            elif planner == 'adaptive_budget':
+                from assignment.training.planning.adaptive_budget_agent import (
+                    AdaptiveBudgetGoalPlanningAgent,
+                )
+                cls = AdaptiveBudgetGoalPlanningAgent
+            else:
+                raise ValueError(f'Unknown planner: {planner}')
+            _worker[key] = cls(checkpoint, 'cuda', **kwargs)
         else:
             raise ValueError(kind)
     return _worker[key]
@@ -138,6 +165,12 @@ def run_episode(job):
         Path(video).parent.mkdir(parents=True, exist_ok=True)
         write_video(Path(video), [f[None] for f in frames], STRIDE)
     goal_info = dict(goal_index=agent.index, goals=len(goal_frames)) if kind == 'goal' else {}
+    if hasattr(agent, 'recovery_events'):
+        events = agent.recovery_events
+        goal_info['recoveries'] = sum(
+            e['event'] == 'recovery_started' for e in events
+        )
+        goal_info['recovery_events'] = events
     return dict(scene_seed=seed, success=success, steps=step+1, max_placed=int(max_placed), **goal_info,
                 final_count=int(info.get('count', 0)), first_placement_step=first_placement, ground_falls=int(ground),
                 grasp_steps=int(touched), lifted_steps=int(lifted), stage_steps=stage_steps, agent_s=round(agent_s, 1),

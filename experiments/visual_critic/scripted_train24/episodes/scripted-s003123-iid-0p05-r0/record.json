@@ -1,0 +1,81 @@
+{
+  "episode_id": "scripted-s003123-iid-0p05-r0",
+  "source": "scripted",
+  "condition": "iid:0.05",
+  "mode": "iid:0.05",
+  "scene_seed": 3123,
+  "split": "train",
+  "success": false,
+  "execution_status": "ok",
+  "outcome_class": "no_stable_height",
+  "outcome": {
+    "final_stable_height_m": 0.0,
+    "scored_objects": [],
+    "scored_object_count": 0,
+    "elapsed_seconds": 21.7,
+    "time_limit_seconds": 180.0,
+    "stop_reason": "agent_stop",
+    "verification_seconds": 3.0,
+    "finalization_seconds": 9.0,
+    "task_version": 2,
+    "scoring_profile": "upward-support-v2",
+    "park_reached": true
+  },
+  "transitions": 307,
+  "control_steps": 217,
+  "rendered": true,
+  "task_return": 0.0,
+  "summary": {
+    "final_stable_height_m": 0.0,
+    "scored_object_count": 0,
+    "max_instant_height_m": 0.0,
+    "max_instant_structure_count": 0,
+    "task_return": 0.0,
+    "stage_fraction": {
+      "free_hand": 0.9123376623376623,
+      "touch": 0.08766233766233766,
+      "lifted": 0.0,
+      "placing": 0.0
+    },
+    "event_counts": {
+      "grasp_attempt": 1,
+      "lift": 0,
+      "grasp_failure": 1,
+      "placement": 0,
+      "drop": 0,
+      "collapse": 0,
+      "ground_fall": 0,
+      "regrasp": 0
+    },
+    "recovered": false,
+    "failure_types": [
+      "grasp_failure"
+    ]
+  },
+  "provenance": {
+    "repeat": 0
+  },
+  "timing": {
+    "simulate_s": 0.6253805160522461,
+    "labels_s": 0.025931835174560547,
+    "render_s": 0.15436124801635742,
+    "write_s": 0.06613588333129883,
+    "total_s": 0.8718123435974121
+  },
+  "bytes": {
+    "observations": 1028294,
+    "privileged": 341592,
+    "metadata": 57076,
+    "video": 83912
+  },
+  "observations": "episodes/scripted-s003123-iid-0p05-r0/observations.npz",
+  "privileged": "episodes/scripted-s003123-iid-0p05-r0/privileged.npz",
+  "metadata": "episodes/scripted-s003123-iid-0p05-r0/metadata.json",
+  "video": "episodes/scripted-s003123-iid-0p05-r0/preview.mp4",
+  "sha256": {
+    "observations": "361c3d156c2976fc06041285a1950cd16763e81ed22e77e13a6f3b9a72478740",
+    "privileged": "917a4bf4a0412b78b0877bdc2795fa84b3765a935c67268875ac93d267c425b2",
+    "metadata": "ec8844634ceec581a0ed91bcbc2e96c8e7d854556fffa8d8428e03cf28706a26",
+    "video": "b6ca9c8ddb07426337e0827e669790e88880f2ea769bca196eeae6cac2159c26"
+  }
+}

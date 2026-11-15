@@ -1,0 +1,55 @@
+{
+  "scene": 100164,
+  "drop_detected": true,
+  "pickup_succeeded": true,
+  "transport_succeeded": true,
+  "release_attempted": false,
+  "drop_step": 150,
+  "transport_reason": "visual_goal_reached",
+  "placement_reason": "visual_tracking_lost",
+  "attempts": [
+    {
+      "attempt": 1,
+      "rgb_target_xyz": [
+        -0.06934519032716267,
+        0.036673881459992244,
+        0.028885736209484137
+      ],
+      "pickup_succeeded": true,
+      "transport_succeeded": false,
+      "transport_reason": "tracking_lost",
+      "result": "transport_failed"
+    },
+    {
+      "attempt": 2,
+      "rgb_target_xyz": [
+        0.10250204288254187,
+        0.047923803211872854,
+        0.028090179502733816
+      ],
+      "pickup_succeeded": true,
+      "transport_succeeded": true,
+      "transport_reason": "visual_goal_reached",
+      "result": "placement_attempted",
+      "placement_reason": "visual_tracking_lost"
+    }
+  ],
+  "attempt_count": 2,
+  "recovery_control_steps": 412,
+  "outcome": {
+    "final_stable_height_m": 0.059991478297184465,
+    "scored_objects": [
+      1
+    ],
+    "scored_object_count": 1,
+    "elapsed_seconds": 56.2,
+    "time_limit_seconds": 180.0,
+    "stop_reason": "agent_stop",
+    "verification_seconds": 3.0,
+    "finalization_seconds": 11.3,
+    "task_version": 2,
+    "scoring_profile": "upward-support-v2",
+    "park_reached": true
+  },
+  "final_stable_height_m": 0.059991478297184465
+}

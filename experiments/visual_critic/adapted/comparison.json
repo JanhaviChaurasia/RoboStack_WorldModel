@@ -1,0 +1,47 @@
+{
+  "best_epoch": 58,
+  "before": {
+    "mpc_val": {
+      "count_accuracy": 0.7715877437325905,
+      "count_macro_f1": 0.6289116797942376,
+      "presence_accuracy": 0.8337975858867224,
+      "height_mae_cm": 1.726001262664795,
+      "zero_height_mae_cm": 0.5629080533981323,
+      "positive_height_mae_cm": 2.937602996826172
+    },
+    "scripted_val": {
+      "count_accuracy": 0.9455894476504534,
+      "count_macro_f1": 0.942863309077936,
+      "presence_accuracy": 0.9793899422918384,
+      "height_mae_cm": 1.0325486660003662,
+      "zero_height_mae_cm": 0.3706798553466797,
+      "positive_height_mae_cm": 1.2202532291412354
+    }
+  },
+  "after": {
+    "mpc_val": {
+      "count_accuracy": 0.8458681522748375,
+      "count_macro_f1": 0.6895391666302508,
+      "presence_accuracy": 0.8816155988857939,
+      "height_mae_cm": 1.4006731510162354,
+      "zero_height_mae_cm": 1.0583869218826294,
+      "positive_height_mae_cm": 1.757235050201416
+    },
+    "scripted_val": {
+      "count_accuracy": 0.9480626545754328,
+      "count_macro_f1": 0.9440653504685663,
+      "presence_accuracy": 0.9814509480626545,
+      "height_mae_cm": 1.156801462173462,
+      "zero_height_mae_cm": 0.40521863102912903,
+      "positive_height_mae_cm": 1.3699486255645752
+    }
+  },
+  "mpc_validation_scenes": [
+    100098,
+    100152,
+    100175,
+    100223,
+    100287,
+    100349
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "single": {
+    "best_epoch": 47,
+    "validation": {
+      "count_accuracy": 0.9455894476504534,
+      "count_macro_f1": 0.942863309077936,
+      "presence_accuracy": 0.9793899422918384,
+      "height_mae_cm": 1.0325486660003662,
+      "zero_height_mae_cm": 0.3706798553466797,
+      "positive_height_mae_cm": 1.2202532291412354
+    },
+    "test": {
+      "count_accuracy": 0.9552715654952076,
+      "count_macro_f1": 0.9576442671363615,
+      "presence_accuracy": 0.9925452609158679,
+      "height_mae_cm": 0.9109104871749878,
+      "zero_height_mae_cm": 0.09752636402845383,
+      "positive_height_mae_cm": 1.2315540313720703
+    }
+  },
+  "temporal": {
+    "best_epoch": 29,
+    "validation": {
+      "count_accuracy": 0.9455894476504534,
+      "count_macro_f1": 0.9426583373103767,
+      "presence_accuracy": 0.9760923330585326,
+      "height_mae_cm": 1.0399696826934814,
+      "zero_height_mae_cm": 0.4618843197822571,
+      "positive_height_mae_cm": 1.2039134502410889
+    },
+    "test": {
+      "count_accuracy": 0.9579339723109691,
+      "count_macro_f1": 0.9622700657232578,
+      "presence_accuracy": 0.9898828541001065,
+      "height_mae_cm": 0.8627632856369019,
+      "zero_height_mae_cm": 0.11505337059497833,
+      "positive_height_mae_cm": 1.157517433166504
+    }
+  }
+}

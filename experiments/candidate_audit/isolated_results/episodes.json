@@ -1,0 +1,32 @@
+[
+  {
+    "scene": 100035,
+    "audit_step": 550,
+    "audited": true,
+    "episode_peak": 3,
+    "episode_final": 3,
+    "episode_success": false,
+    "episode_goal_index": 11,
+    "episode_steps": 1795
+  },
+  {
+    "scene": 100060,
+    "audit_step": 750,
+    "audited": true,
+    "episode_peak": 1,
+    "episode_final": 0,
+    "episode_success": false,
+    "episode_goal_index": 4,
+    "episode_steps": 1795
+  },
+  {
+    "scene": 100085,
+    "audit_step": 300,
+    "audited": true,
+    "episode_peak": 0,
+    "episode_final": 0,
+    "episode_success": false,
+    "episode_goal_index": 2,
+    "episode_steps": 1795
+  }
+]

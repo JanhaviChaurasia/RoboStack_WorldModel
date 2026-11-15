@@ -1,0 +1,3157 @@
+{
+  "schema": "stacking-trajectories-v0.3",
+  "episode_id": "scripted-s003112-iid-0p05-r0",
+  "source": "scripted",
+  "condition": "iid:0.05",
+  "scene_seed": 3112,
+  "split": "train",
+  "policy": {
+    "kind": "scripted",
+    "mode": "nominal",
+    "recovery": false,
+    "variation": null,
+    "sweep": false
+  },
+  "noise": {
+    "kind": "iid",
+    "sigma": 0.05,
+    "rho": 0.0,
+    "wrist_scale": 1.0,
+    "finger_scale": 1.0,
+    "p_random": 0.0,
+    "scale_vector": null,
+    "log_sigma": false,
+    "p_zero": 0.0,
+    "sampled_sigma": 0.05
+  },
+  "noise_seed": 386573106,
+  "policy_seed": 2062708687,
+  "start": {
+    "kind": "init"
+  },
+  "provenance": {
+    "repeat": 0
+  },
+  "execution_status": "ok",
+  "outcome_class": "no_stable_height",
+  "outcome": {
+    "final_stable_height_m": 0.0,
+    "scored_objects": [],
+    "scored_object_count": 0,
+    "elapsed_seconds": 15.3,
+    "time_limit_seconds": 180.0,
+    "stop_reason": "agent_stop",
+    "verification_seconds": 3.0,
+    "finalization_seconds": 9.9,
+    "task_version": 2,
+    "scoring_profile": "upward-support-v2",
+    "park_reached": true
+  },
+  "success": false,
+  "summary": {
+    "final_stable_height_m": 0.0,
+    "scored_object_count": 0,
+    "max_instant_height_m": 0.0,
+    "max_instant_structure_count": 0,
+    "task_return": 0.0,
+    "stage_fraction": {
+      "free_hand": 0.7470355731225297,
+      "touch": 0.08695652173913043,
+      "lifted": 0.16600790513833993,
+      "placing": 0.0
+    },
+    "event_counts": {
+      "grasp_attempt": 1,
+      "lift": 1,
+      "grasp_failure": 0,
+      "placement": 0,
+      "drop": 1,
+      "collapse": 0,
+      "ground_fall": 0,
+      "regrasp": 0
+    },
+    "recovered": false,
+    "failure_types": [
+      "drop"
+    ]
+  },
+  "events": [
+    {
+      "step": 51,
+      "event": "grasp_attempt",
+      "object": 0
+    },
+    {
+      "step": 73,
+      "event": "lift",
+      "object": 0
+    },
+    {
+      "step": 115,
+      "event": "drop",
+      "object": 0
+    }
+  ],
+  "resolution": 128,
+  "rgb_every": 5,
+  "render_backend": "egl",
+  "time_limit": 180.0,
+  "source_sha256": {
+    "cube_pick/recording.py": "b1fb27e6d7912aa3bb79b3274c545f5420d60b713cf50c8cd36c278461d15333",
+    "cube_pick/support_score.py": "0196b21bfa797f02d61c7b96e64e3dddb34a6172cb5fc600ce17bd06e00a5f6d",
+    "cube_pick/box_stacking.py": "079c59a42bf5ae260af282925afe6287c9faa0654f2e1bff492392c67eabfec0",
+    "cube_pick/mixed_feedback.py": "1a376bf28ac9ec2efc3c73859c0f1200f7faaca46cf20ba6b7deccb2e2c1e871",
+    "cube_pick/mixed_stacking.py": "011e6ec476a8ad3470df6358e6c2e031dac441378393bd66f2e19f00cc3507da",
+    "cube_pick/multicube.py": "4d5c5594c6160c1abce4e25e8c1e66b0c42aa4205fc367ad00df7614b38fefed",
+    "cube_pick/whole_hand.py": "e6c702ec3f7d926b4092fc293dbb46d0aff473f8f8dbf2172ae4458983a17982",
+    "cube_pick/sharpa.py": "704761dee062df1b5f7c394baca0b7331ad3d6cfa0c5623e64b7092ff533698f",
+    "cube_pick/env.py": "7310e0d549d96a340489c7e0e29ca00866eaab08657271221e1e550473c631c4",
+    "assets/sharpa-size-grasps.json": "609f6d5c0cc5cc9a302acb91ec24b2661602327fe15e1aa5b87cf077de0d28f2",
+    "assets/sharpa-mixed-grasps.json": "7a9335e7c2d2918e81bd3eea7cc11c056d4cdd0d1528b00afeb6ea59cb458ba9",
+    "cube_pick/varied_boxes.py": "8b7465fa55f84ed9b296ef0e333af69a93e151b929021b28280fa4497a996d76",
+    "assignment/training/data/signals.py": "cd4927c1443369ae569ecd1d5de85d28d4c1273ff5ec528268922e6f2d900a15",
+    "assignment/training/data/scripted.py": "fbed0260170b2af8fd5497271d340914a71804a6acbb3ecd75cf850dabef9fdc",
+    "assignment/training/data/recording.py": "297c501be527541b537e62b87487cccef290386fa4f1a38518f8f2fc1335c09a",
+    "assignment/training/data/teacher.py": "c211248df9ad4b4aa5c469a6e3b369c7e65a0d5824d449392c89467756ce779b",
+    "assignment/training/data/task.py": "73b7abb68fa0914b08fe71fb4d8348281d7840cccc2b1df1db5465ca423d5153"
+  },
+  "mujoco": "3.13.0",
+  "control_steps": 153,
+  "camera_names": [
+    "front",
+    "side"
+  ],
+  "action_dt": 0.1,
+  "physics_dt": 0.002,
+  "integration_state_spec": 16383,
+  "stages": [
+    "free_hand",
+    "touch",
+    "lifted",
+    "placing"
+  ],
+  "shaping_terms": [
+    "reach",
+    "grasp",
+    "lift",
+    "carry",
+    "drop",
+    "action"
+  ],
+  "labeler_version": 4,
+  "reward": "instant supported-height progress; terminal step adds verified final height minus last potential",
+  "scene": {
+    "seed": 3112,
+    "cube_edge": 0.055,
+    "cube_x": -0.16949149045997106,
+    "cube_y": -0.1450759993993371,
+    "cube_yaw": 0.0,
+    "goal_x": 0.16,
+    "goal_y": 0.0,
+    "table_rgb": [
+      0.3075183243455558,
+      0.20611050211900156,
+      0.24136532801056834
+    ],
+    "light_scale": 1.060605748553874,
+    "objects": [
+      {
+        "shape": "cuboid",
+        "size": [
+          0.06,
+          0.06,
+          0.055
+        ],
+        "material": "orange",
+        "xy": [
+          -0.16949149045997106,
+          -0.1450759993993371
+        ],
+        "yaw": 0.0
+      },
+      {
+        "shape": "cuboid",
+        "size": [
+          0.05,
+          0.05,
+          0.055
+        ],
+        "material": "blue",
+        "xy": [
+          -0.16966963523713158,
+          0.1534558602299531
+        ],
+        "yaw": 0.0
+      },
+      {
+        "shape": "cuboid",
+        "size": [
+          0.055,
+          0.055,
+          0.085
+        ],
+        "material": "purple",
+        "xy": [
+          -0.3362580043575462,
+          -0.14401385253013796
+        ],
+        "yaw": 0.0
+      },
+      {
+        "shape": "cuboid",
+        "size": [
+          0.055,
+          0.055,
+          0.085
+        ],
+        "material": "orange",
+        "xy": [
+          -0.34089217870846467,
+          0.15226396766763237
+        ],
+        "yaw": 0.0
+      }
+    ],
+    "time_limit": 180.0,
+    "goal_half_width": 0.085,
+    "task_version": 2
+  },
+  "legacy_unused_scene_fields": {
+    "cube_mass": 0.042271423669084894,
+    "cube_friction": 0.6597314532136581,
+    "cube_rgb": [
+      0.2393780283910153,
+      0.7141326484922907,
+      0.4844551155500662
+    ]
+  },
+  "physics": {
+    "contact_profile": "synthetic-rigid-v1",
+    "note": "Explicit contact pairs override geom solref/solimp, including fingertip pads.",
+    "objects": [
+      {
+        "index": 0,
+        "mass_kg": 0.1881,
+        "principal_inertia_kg_m2": [
+          0.00010384687499999998,
+          0.00010384687499999998,
+          0.00011285999999999999
+        ],
+        "geom_friction": [
+          0.9,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "index": 1,
+        "mass_kg": 0.08250000000000002,
+        "principal_inertia_kg_m2": [
+          3.798437500000001e-05,
+          3.798437500000001e-05,
+          3.4375000000000016e-05
+        ],
+        "geom_friction": [
+          0.45,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "index": 2,
+        "mass_kg": 0.3342625,
+        "principal_inertia_kg_m2": [
+          0.00028551588541666676,
+          0.00028551588541666676,
+          0.00016852401041666666
+        ],
+        "geom_friction": [
+          0.28,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "index": 3,
+        "mass_kg": 0.24426875000000003,
+        "principal_inertia_kg_m2": [
+          0.0002086462239583334,
+          0.0002086462239583334,
+          0.00012315216145833335
+        ],
+        "geom_friction": [
+          0.9,
+          0.005,
+          0.0001
+        ]
+      }
+    ],
+    "contact_pairs": [
+      {
+        "geom1": "table",
+        "geom2": "cube",
+        "friction": [
+          0.7937253933193772,
+          0.7937253933193772,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "ground",
+        "geom2": "cube",
+        "friction": [
+          0.7937253933193772,
+          0.7937253933193772,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "table",
+        "geom2": "object_1",
+        "friction": [
+          0.5612486080160912,
+          0.5612486080160912,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "ground",
+        "geom2": "object_1",
+        "friction": [
+          0.5612486080160912,
+          0.5612486080160912,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "table",
+        "geom2": "object_2",
+        "friction": [
+          0.4427188724235731,
+          0.4427188724235731,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "ground",
+        "geom2": "object_2",
+        "friction": [
+          0.4427188724235731,
+          0.4427188724235731,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "table",
+        "geom2": "object_3",
+        "friction": [
+          0.7937253933193772,
+          0.7937253933193772,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "ground",
+        "geom2": "object_3",
+        "friction": [
+          0.7937253933193772,
+          0.7937253933193772,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_hand_C_MC",
+        "geom2": "cube",
+        "friction": [
+          0.9,
+          0.9,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_hand_C_MC",
+        "geom2": "object_1",
+        "friction": [
+          0.6363961030678927,
+          0.6363961030678927,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_hand_C_MC",
+        "geom2": "object_2",
+        "friction": [
+          0.5019960159204454,
+          0.5019960159204454,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_hand_C_MC",
+        "geom2": "object_3",
+        "friction": [
+          0.9,
+          0.9,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_thumb_MC",
+        "geom2": "cube",
+        "friction": [
+          0.9,
+          0.9,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_thumb_MC",
+        "geom2": "object_1",
+        "friction": [
+          0.6363961030678927,
+          0.6363961030678927,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_thumb_MC",
+        "geom2": "object_2",
+        "friction": [
+          0.5019960159204454,
+          0.5019960159204454,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_thumb_MC",
+        "geom2": "object_3",
+        "friction": [
+          0.9,
+          0.9,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_thumb_PP",
+        "geom2": "cube",
+        "friction": [
+          0.9,
+          0.9,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_thumb_PP",
+        "geom2": "object_1",
+        "friction": [
+          0.6363961030678927,
+          0.6363961030678927,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_thumb_PP",
+        "geom2": "object_2",
+        "friction": [
+          0.5019960159204454,
+          0.5019960159204454,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_thumb_PP",
+        "geom2": "object_3",
+        "friction": [
+          0.9,
+          0.9,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_thumb_DP",
+        "geom2": "cube",
+        "friction": [
+          0.9,
+          0.9,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_thumb_elastomer",
+        "geom2": "cube",
+        "friction": [
+          0.9,
+          0.9,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_thumb_DP",
+        "geom2": "object_1",
+        "friction": [
+          0.6363961030678927,
+          0.6363961030678927,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_thumb_elastomer",
+        "geom2": "object_1",
+        "friction": [
+          0.6363961030678927,
+          0.6363961030678927,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_thumb_DP",
+        "geom2": "object_2",
+        "friction": [
+          0.5019960159204454,
+          0.5019960159204454,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_thumb_elastomer",
+        "geom2": "object_2",
+        "friction": [
+          0.5019960159204454,
+          0.5019960159204454,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_thumb_DP",
+        "geom2": "object_3",
+        "friction": [
+          0.9,
+          0.9,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_thumb_elastomer",
+        "geom2": "object_3",
+        "friction": [
+          0.9,
+          0.9,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "mixed_hand_geom_13",
+        "geom2": "cube",
+        "friction": [
+          0.9,
+          0.9,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "mixed_hand_geom_13",
+        "geom2": "object_1",
+        "friction": [
+          0.6363961030678927,
+          0.6363961030678927,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "mixed_hand_geom_13",
+        "geom2": "object_2",
+        "friction": [
+          0.5019960159204454,
+          0.5019960159204454,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "mixed_hand_geom_13",
+        "geom2": "object_3",
+        "friction": [
+          0.9,
+          0.9,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_index_PP",
+        "geom2": "cube",
+        "friction": [
+          0.9,
+          0.9,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_index_PP",
+        "geom2": "object_1",
+        "friction": [
+          0.6363961030678927,
+          0.6363961030678927,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_index_PP",
+        "geom2": "object_2",
+        "friction": [
+          0.5019960159204454,
+          0.5019960159204454,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_index_PP",
+        "geom2": "object_3",
+        "friction": [
+          0.9,
+          0.9,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_index_MP",
+        "geom2": "cube",
+        "friction": [
+          0.9,
+          0.9,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_index_MP",
+        "geom2": "object_1",
+        "friction": [
+          0.6363961030678927,
+          0.6363961030678927,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_index_MP",
+        "geom2": "object_2",
+        "friction": [
+          0.5019960159204454,
+          0.5019960159204454,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_index_MP",
+        "geom2": "object_3",
+        "friction": [
+          0.9,
+          0.9,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_index_DP",
+        "geom2": "cube",
+        "friction": [
+          0.9,
+          0.9,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_index_elastomer",
+        "geom2": "cube",
+        "friction": [
+          0.9,
+          0.9,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_index_DP",
+        "geom2": "object_1",
+        "friction": [
+          0.6363961030678927,
+          0.6363961030678927,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_index_elastomer",
+        "geom2": "object_1",
+        "friction": [
+          0.6363961030678927,
+          0.6363961030678927,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_index_DP",
+        "geom2": "object_2",
+        "friction": [
+          0.5019960159204454,
+          0.5019960159204454,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_index_elastomer",
+        "geom2": "object_2",
+        "friction": [
+          0.5019960159204454,
+          0.5019960159204454,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_index_DP",
+        "geom2": "object_3",
+        "friction": [
+          0.9,
+          0.9,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_index_elastomer",
+        "geom2": "object_3",
+        "friction": [
+          0.9,
+          0.9,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "mixed_hand_geom_23",
+        "geom2": "cube",
+        "friction": [
+          0.9,
+          0.9,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "mixed_hand_geom_23",
+        "geom2": "object_1",
+        "friction": [
+          0.6363961030678927,
+          0.6363961030678927,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "mixed_hand_geom_23",
+        "geom2": "object_2",
+        "friction": [
+          0.5019960159204454,
+          0.5019960159204454,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "mixed_hand_geom_23",
+        "geom2": "object_3",
+        "friction": [
+          0.9,
+          0.9,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_middle_PP",
+        "geom2": "cube",
+        "friction": [
+          0.9,
+          0.9,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_middle_PP",
+        "geom2": "object_1",
+        "friction": [
+          0.6363961030678927,
+          0.6363961030678927,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_middle_PP",
+        "geom2": "object_2",
+        "friction": [
+          0.5019960159204454,
+          0.5019960159204454,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_middle_PP",
+        "geom2": "object_3",
+        "friction": [
+          0.9,
+          0.9,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_middle_MP",
+        "geom2": "cube",
+        "friction": [
+          0.9,
+          0.9,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_middle_MP",
+        "geom2": "object_1",
+        "friction": [
+          0.6363961030678927,
+          0.6363961030678927,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_middle_MP",
+        "geom2": "object_2",
+        "friction": [
+          0.5019960159204454,
+          0.5019960159204454,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_middle_MP",
+        "geom2": "object_3",
+        "friction": [
+          0.9,
+          0.9,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_middle_DP",
+        "geom2": "cube",
+        "friction": [
+          0.9,
+          0.9,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_middle_elastomer",
+        "geom2": "cube",
+        "friction": [
+          0.9,
+          0.9,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_middle_DP",
+        "geom2": "object_1",
+        "friction": [
+          0.6363961030678927,
+          0.6363961030678927,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_middle_elastomer",
+        "geom2": "object_1",
+        "friction": [
+          0.6363961030678927,
+          0.6363961030678927,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_middle_DP",
+        "geom2": "object_2",
+        "friction": [
+          0.5019960159204454,
+          0.5019960159204454,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_middle_elastomer",
+        "geom2": "object_2",
+        "friction": [
+          0.5019960159204454,
+          0.5019960159204454,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_middle_DP",
+        "geom2": "object_3",
+        "friction": [
+          0.9,
+          0.9,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_middle_elastomer",
+        "geom2": "object_3",
+        "friction": [
+          0.9,
+          0.9,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "mixed_hand_geom_33",
+        "geom2": "cube",
+        "friction": [
+          0.9,
+          0.9,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "mixed_hand_geom_33",
+        "geom2": "object_1",
+        "friction": [
+          0.6363961030678927,
+          0.6363961030678927,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "mixed_hand_geom_33",
+        "geom2": "object_2",
+        "friction": [
+          0.5019960159204454,
+          0.5019960159204454,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "mixed_hand_geom_33",
+        "geom2": "object_3",
+        "friction": [
+          0.9,
+          0.9,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_ring_PP",
+        "geom2": "cube",
+        "friction": [
+          0.9,
+          0.9,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_ring_PP",
+        "geom2": "object_1",
+        "friction": [
+          0.6363961030678927,
+          0.6363961030678927,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_ring_PP",
+        "geom2": "object_2",
+        "friction": [
+          0.5019960159204454,
+          0.5019960159204454,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_ring_PP",
+        "geom2": "object_3",
+        "friction": [
+          0.9,
+          0.9,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_ring_MP",
+        "geom2": "cube",
+        "friction": [
+          0.9,
+          0.9,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_ring_MP",
+        "geom2": "object_1",
+        "friction": [
+          0.6363961030678927,
+          0.6363961030678927,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_ring_MP",
+        "geom2": "object_2",
+        "friction": [
+          0.5019960159204454,
+          0.5019960159204454,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_ring_MP",
+        "geom2": "object_3",
+        "friction": [
+          0.9,
+          0.9,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_ring_DP",
+        "geom2": "cube",
+        "friction": [
+          0.9,
+          0.9,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_ring_elastomer",
+        "geom2": "cube",
+        "friction": [
+          0.9,
+          0.9,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_ring_DP",
+        "geom2": "object_1",
+        "friction": [
+          0.6363961030678927,
+          0.6363961030678927,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_ring_elastomer",
+        "geom2": "object_1",
+        "friction": [
+          0.6363961030678927,
+          0.6363961030678927,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_ring_DP",
+        "geom2": "object_2",
+        "friction": [
+          0.5019960159204454,
+          0.5019960159204454,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_ring_elastomer",
+        "geom2": "object_2",
+        "friction": [
+          0.5019960159204454,
+          0.5019960159204454,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_ring_DP",
+        "geom2": "object_3",
+        "friction": [
+          0.9,
+          0.9,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_ring_elastomer",
+        "geom2": "object_3",
+        "friction": [
+          0.9,
+          0.9,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_pinky_MC",
+        "geom2": "cube",
+        "friction": [
+          0.9,
+          0.9,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_pinky_MC",
+        "geom2": "object_1",
+        "friction": [
+          0.6363961030678927,
+          0.6363961030678927,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_pinky_MC",
+        "geom2": "object_2",
+        "friction": [
+          0.5019960159204454,
+          0.5019960159204454,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_pinky_MC",
+        "geom2": "object_3",
+        "friction": [
+          0.9,
+          0.9,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "mixed_hand_geom_45",
+        "geom2": "cube",
+        "friction": [
+          0.9,
+          0.9,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "mixed_hand_geom_45",
+        "geom2": "object_1",
+        "friction": [
+          0.6363961030678927,
+          0.6363961030678927,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "mixed_hand_geom_45",
+        "geom2": "object_2",
+        "friction": [
+          0.5019960159204454,
+          0.5019960159204454,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "mixed_hand_geom_45",
+        "geom2": "object_3",
+        "friction": [
+          0.9,
+          0.9,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_pinky_PP",
+        "geom2": "cube",
+        "friction": [
+          0.9,
+          0.9,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_pinky_PP",
+        "geom2": "object_1",
+        "friction": [
+          0.6363961030678927,
+          0.6363961030678927,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_pinky_PP",
+        "geom2": "object_2",
+        "friction": [
+          0.5019960159204454,
+          0.5019960159204454,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_pinky_PP",
+        "geom2": "object_3",
+        "friction": [
+          0.9,
+          0.9,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_pinky_MP",
+        "geom2": "cube",
+        "friction": [
+          0.9,
+          0.9,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_pinky_MP",
+        "geom2": "object_1",
+        "friction": [
+          0.6363961030678927,
+          0.6363961030678927,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_pinky_MP",
+        "geom2": "object_2",
+        "friction": [
+          0.5019960159204454,
+          0.5019960159204454,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_pinky_MP",
+        "geom2": "object_3",
+        "friction": [
+          0.9,
+          0.9,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_pinky_DP",
+        "geom2": "cube",
+        "friction": [
+          0.9,
+          0.9,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_pinky_elastomer",
+        "geom2": "cube",
+        "friction": [
+          0.9,
+          0.9,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_pinky_DP",
+        "geom2": "object_1",
+        "friction": [
+          0.6363961030678927,
+          0.6363961030678927,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_pinky_elastomer",
+        "geom2": "object_1",
+        "friction": [
+          0.6363961030678927,
+          0.6363961030678927,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_pinky_DP",
+        "geom2": "object_2",
+        "friction": [
+          0.5019960159204454,
+          0.5019960159204454,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_pinky_elastomer",
+        "geom2": "object_2",
+        "friction": [
+          0.5019960159204454,
+          0.5019960159204454,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_pinky_DP",
+        "geom2": "object_3",
+        "friction": [
+          0.9,
+          0.9,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "right_pinky_elastomer",
+        "geom2": "object_3",
+        "friction": [
+          0.9,
+          0.9,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "cube",
+        "geom2": "object_1",
+        "friction": [
+          0.6363961030678927,
+          0.6363961030678927,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "cube",
+        "geom2": "object_2",
+        "friction": [
+          0.5019960159204454,
+          0.5019960159204454,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "cube",
+        "geom2": "object_3",
+        "friction": [
+          0.9,
+          0.9,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "object_1",
+        "geom2": "object_2",
+        "friction": [
+          0.354964786985977,
+          0.354964786985977,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "object_1",
+        "geom2": "object_3",
+        "friction": [
+          0.6363961030678927,
+          0.6363961030678927,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      },
+      {
+        "geom1": "object_2",
+        "geom2": "object_3",
+        "friction": [
+          0.5019960159204454,
+          0.5019960159204454,
+          0.005,
+          0.0001,
+          0.0001
+        ],
+        "solref": [
+          0.008,
+          1.0
+        ],
+        "solimp": [
+          0.95,
+          0.99,
+          0.001,
+          0.5,
+          2.0
+        ]
+      }
+    ]
+  },
+  "material_catalog": {
+    "blue": {
+      "rgb": [
+        0.2,
+        0.55,
+        0.9
+      ],
+      "density": 600.0,
+      "friction": 0.45
+    },
+    "orange": {
+      "rgb": [
+        0.95,
+        0.48,
+        0.12
+      ],
+      "density": 950.0,
+      "friction": 0.9
+    },
+    "purple": {
+      "rgb": [
+        0.64,
+        0.3,
+        0.8
+      ],
+      "density": 1300.0,
+      "friction": 0.28
+    }
+  },
+  "action_scale": [
+    0.015,
+    0.015,
+    0.015,
+    0.15,
+    0.15,
+    0.15,
+    0.15,
+    0.15,
+    0.15,
+    0.15,
+    0.15,
+    0.15,
+    0.15,
+    0.15,
+    0.15,
+    0.15,
+    0.15,
+    0.15,
+    0.15,
+    0.15,
+    0.15,
+    0.15,
+    0.15,
+    0.15,
+    0.15
+  ],
+  "joint_names": [
+    "wrist_x",
+    "wrist_y",
+    "wrist_z",
+    "right_thumb_CMC_FE",
+    "right_thumb_CMC_AA",
+    "right_thumb_MCP_FE",
+    "right_thumb_MCP_AA",
+    "right_thumb_IP",
+    "right_index_MCP_FE",
+    "right_index_MCP_AA",
+    "right_index_PIP",
+    "right_index_DIP",
+    "right_middle_MCP_FE",
+    "right_middle_MCP_AA",
+    "right_middle_PIP",
+    "right_middle_DIP",
+    "right_ring_MCP_FE",
+    "right_ring_MCP_AA",
+    "right_ring_PIP",
+    "right_ring_DIP",
+    "right_pinky_CMC",
+    "right_pinky_MCP_FE",
+    "right_pinky_MCP_AA",
+    "right_pinky_PIP",
+    "right_pinky_DIP"
+  ],
+  "actuator_limits": [
+    [
+      -0.5,
+      0.5
+    ],
+    [
+      -0.5,
+      0.5
+    ],
+    [
+      0.030000000000000027,
+      0.75
+    ],
+    [
+      -0.17449999999999988,
+      1.9199
+    ],
+    [
+      -0.3491,
+      0.3491
+    ],
+    [
+      -0.5236000000000001,
+      1.3963
+    ],
+    [
+      -0.3491,
+      0.3491
+    ],
+    [
+      0.0,
+      1.7453
+    ],
+    [
+      -0.17453293000000003,
+      1.5708
+    ],
+    [
+      -0.3491,
+      0.3491
+    ],
+    [
+      0.0,
+      1.7453
+    ],
+    [
+      0.0,
+      1.3963
+    ],
+    [
+      -0.17453293000000003,
+      1.5708
+    ],
+    [
+      -0.3491,
+      0.3491
+    ],
+    [
+      0.0,
+      1.7453
+    ],
+    [
+      0.0,
+      1.3963
+    ],
+    [
+      -0.17453293000000003,
+      1.5708
+    ],
+    [
+      -0.3491,
+      0.3491
+    ],
+    [
+      0.0,
+      1.7453
+    ],
+    [
+      0.0,
+      1.3963
+    ],
+    [
+      0.0,
+      0.2618
+    ],
+    [
+      -0.17453293000000003,
+      1.5708
+    ],
+    [
+      -0.3491,
+      0.3491
+    ],
+    [
+      0.0,
+      1.7453
+    ],
+    [
+      0.0,
+      1.3963
+    ]
+  ],
+  "mjcf_sha256": "41fbd36d8aa6da5318fb28eef0359c3d7390f5b2494698a9b503e354505676c8",
+  "order": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "controller_events": [
+    {
+      "step": 0,
+      "object_index": 0,
+      "phase": "clear"
+    },
+    {
+      "step": 4,
+      "object_index": 0,
+      "phase": "approach"
+    },
+    {
+      "step": 6,
+      "object_index": 0,
+      "phase": "descend"
+    },
+    {
+      "step": 44,
+      "object_index": 0,
+      "phase": "close"
+    },
+    {
+      "step": 69,
+      "object_index": 0,
+      "phase": "lift"
+    },
+    {
+      "step": 96,
+      "object_index": 0,
+      "phase": "transport"
+    },
+    {
+      "step": 119,
+      "object_index": 0,
+      "phase": "failed_grasp",
+      "reason": "lost_object"
+    },
+    {
+      "step": 121,
+      "object_index": 0,
+      "phase": "settle"
+    },
+    {
+      "step": 152,
+      "object_index": 0,
+      "phase": "placement_result",
+      "height_m": 0.0,
+      "object_indices": [],
+      "object_count": 0
+    },
+    {
+      "step": 152,
+      "object_index": 0,
+      "phase": "stop",
+      "reason": "placement_not_stable"
+    }
+  ],
+  "policy_parameters": {
+    "mode": "nominal",
+    "target_placement": 2,
+    "order": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "offset_xy_m": [
+      0.0,
+      0.0
+    ],
+    "grip_fraction": 1.0,
+    "release_distance_m": null,
+    "recovery": false,
+    "plan_variation": null,
+    "sweep": null
+  },
+  "intervention_step": null
+}

@@ -1,0 +1,22 @@
+{
+  "scene": 100164,
+  "target": 1,
+  "release_attempted": false,
+  "lowering_reason": "visual_tracking_lost",
+  "final_stable_height_m": 0.05999147829715437,
+  "outcome": {
+    "final_stable_height_m": 0.05999147829715437,
+    "scored_objects": [
+      1
+    ],
+    "scored_object_count": 1,
+    "elapsed_seconds": 56.5,
+    "time_limit_seconds": 180.0,
+    "stop_reason": "agent_stop",
+    "verification_seconds": 3.0,
+    "finalization_seconds": 11.3,
+    "task_version": 2,
+    "scoring_profile": "upward-support-v2",
+    "park_reached": true
+  }
+}

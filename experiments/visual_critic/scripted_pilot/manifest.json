@@ -1,0 +1,267 @@
+{
+  "schema": "stacking-trajectories-v0.3",
+  "source": "scripted",
+  "settings": {
+    "source": "scripted",
+    "scenes": 2,
+    "start_seed": 3000,
+    "split": null,
+    "conditions": [
+      "nominal"
+    ],
+    "curriculum_starts": 0,
+    "start_data": [],
+    "repeats": 1,
+    "resolution": 128,
+    "rgb_every": 5,
+    "time_limit": 180.0,
+    "rendered": true,
+    "checkpoints": [],
+    "bc": null
+  },
+  "source_sha256": {
+    "cube_pick/recording.py": "b1fb27e6d7912aa3bb79b3274c545f5420d60b713cf50c8cd36c278461d15333",
+    "cube_pick/support_score.py": "0196b21bfa797f02d61c7b96e64e3dddb34a6172cb5fc600ce17bd06e00a5f6d",
+    "cube_pick/box_stacking.py": "079c59a42bf5ae260af282925afe6287c9faa0654f2e1bff492392c67eabfec0",
+    "cube_pick/mixed_feedback.py": "1a376bf28ac9ec2efc3c73859c0f1200f7faaca46cf20ba6b7deccb2e2c1e871",
+    "cube_pick/mixed_stacking.py": "011e6ec476a8ad3470df6358e6c2e031dac441378393bd66f2e19f00cc3507da",
+    "cube_pick/multicube.py": "4d5c5594c6160c1abce4e25e8c1e66b0c42aa4205fc367ad00df7614b38fefed",
+    "cube_pick/whole_hand.py": "e6c702ec3f7d926b4092fc293dbb46d0aff473f8f8dbf2172ae4458983a17982",
+    "cube_pick/sharpa.py": "704761dee062df1b5f7c394baca0b7331ad3d6cfa0c5623e64b7092ff533698f",
+    "cube_pick/env.py": "7310e0d549d96a340489c7e0e29ca00866eaab08657271221e1e550473c631c4",
+    "assets/sharpa-size-grasps.json": "609f6d5c0cc5cc9a302acb91ec24b2661602327fe15e1aa5b87cf077de0d28f2",
+    "assets/sharpa-mixed-grasps.json": "7a9335e7c2d2918e81bd3eea7cc11c056d4cdd0d1528b00afeb6ea59cb458ba9",
+    "cube_pick/varied_boxes.py": "8b7465fa55f84ed9b296ef0e333af69a93e151b929021b28280fa4497a996d76",
+    "assignment/training/data/signals.py": "cd4927c1443369ae569ecd1d5de85d28d4c1273ff5ec528268922e6f2d900a15",
+    "assignment/training/data/scripted.py": "fbed0260170b2af8fd5497271d340914a71804a6acbb3ecd75cf850dabef9fdc",
+    "assignment/training/data/recording.py": "297c501be527541b537e62b87487cccef290386fa4f1a38518f8f2fc1335c09a",
+    "assignment/training/data/teacher.py": "c211248df9ad4b4aa5c469a6e3b369c7e65a0d5824d449392c89467756ce779b",
+    "assignment/training/data/task.py": "73b7abb68fa0914b08fe71fb4d8348281d7840cccc2b1df1db5465ca423d5153"
+  },
+  "labeler_version": 4,
+  "episodes": [
+    {
+      "episode_id": "scripted-s003000-nominal-r0",
+      "source": "scripted",
+      "condition": "nominal",
+      "mode": "nominal",
+      "scene_seed": 3000,
+      "split": "val",
+      "success": true,
+      "execution_status": "ok",
+      "outcome_class": "full_stack",
+      "outcome": {
+        "final_stable_height_m": 0.279931196421326,
+        "scored_objects": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "scored_object_count": 4,
+        "elapsed_seconds": 151.8,
+        "time_limit_seconds": 180.0,
+        "stop_reason": "agent_stop",
+        "verification_seconds": 3.0,
+        "finalization_seconds": 10.1,
+        "task_version": 2,
+        "scoring_profile": "upward-support-v2",
+        "park_reached": true
+      },
+      "transitions": 1619,
+      "control_steps": 1518,
+      "rendered": true,
+      "task_return": 0.2799311876296997,
+      "summary": {
+        "final_stable_height_m": 0.279931196421326,
+        "scored_object_count": 4,
+        "max_instant_height_m": 0.2799335258019197,
+        "max_instant_structure_count": 4,
+        "task_return": 0.2799311876296997,
+        "stage_fraction": {
+          "free_hand": 0.4660493827160494,
+          "touch": 0.08148148148148149,
+          "lifted": 0.43333333333333335,
+          "placing": 0.019135802469135803
+        },
+        "event_counts": {
+          "grasp_attempt": 4,
+          "lift": 4,
+          "grasp_failure": 0,
+          "placement": 4,
+          "drop": 0,
+          "collapse": 0,
+          "ground_fall": 0,
+          "regrasp": 0
+        },
+        "recovered": false,
+        "failure_types": []
+      },
+      "provenance": {
+        "repeat": 0
+      },
+      "timing": {
+        "simulate_s": 5.1021952629089355,
+        "labels_s": 0.19438767433166504,
+        "render_s": 3.128647804260254,
+        "write_s": 0.2859220504760742,
+        "total_s": 8.711158990859985
+      },
+      "bytes": {
+        "observations": 4542585,
+        "privileged": 2247263,
+        "metadata": 60717,
+        "video": 317695
+      },
+      "observations": "episodes/scripted-s003000-nominal-r0/observations.npz",
+      "privileged": "episodes/scripted-s003000-nominal-r0/privileged.npz",
+      "metadata": "episodes/scripted-s003000-nominal-r0/metadata.json",
+      "video": "episodes/scripted-s003000-nominal-r0/preview.mp4",
+      "sha256": {
+        "observations": "5f5fb65d2cd9ba098fee1ccfcb26bba66a8f4e35b0c2101f0c63d293b79db52b",
+        "privileged": "692274201320c7b43184a14bfef8c5e4e5d70386543c8a107a9fa4fd919d465f",
+        "metadata": "20885fa35a052becb79fba8719dc6e2f2be1a4212384fa87697b896c525ce7a4",
+        "video": "629b40d63b50f6c03024908546ebea008fda3677d7437f4334d3ca1222aa8a07"
+      }
+    },
+    {
+      "episode_id": "scripted-s003001-nominal-r0",
+      "source": "scripted",
+      "condition": "nominal",
+      "mode": "nominal",
+      "scene_seed": 3001,
+      "split": "val",
+      "success": false,
+      "execution_status": "ok",
+      "outcome_class": "partial_stack",
+      "outcome": {
+        "final_stable_height_m": 0.19493676441307023,
+        "scored_objects": [
+          0,
+          1,
+          2
+        ],
+        "scored_object_count": 3,
+        "elapsed_seconds": 150.9,
+        "time_limit_seconds": 180.0,
+        "stop_reason": "agent_stop",
+        "verification_seconds": 3.0,
+        "finalization_seconds": 10.0,
+        "task_version": 2,
+        "scoring_profile": "upward-support-v2",
+        "park_reached": true
+      },
+      "transitions": 1609,
+      "control_steps": 1509,
+      "rendered": true,
+      "task_return": 0.19493676722049713,
+      "summary": {
+        "final_stable_height_m": 0.19493676441307023,
+        "scored_object_count": 3,
+        "max_instant_height_m": 0.30171296834723244,
+        "max_instant_structure_count": 4,
+        "task_return": 0.19493676722049713,
+        "stage_fraction": {
+          "free_hand": 0.45714285714285713,
+          "touch": 0.08385093167701864,
+          "lifted": 0.44161490683229815,
+          "placing": 0.017391304347826087
+        },
+        "event_counts": {
+          "grasp_attempt": 4,
+          "lift": 4,
+          "grasp_failure": 0,
+          "placement": 3,
+          "drop": 1,
+          "collapse": 1,
+          "ground_fall": 0,
+          "regrasp": 0
+        },
+        "recovered": false,
+        "failure_types": [
+          "collapse",
+          "drop"
+        ]
+      },
+      "provenance": {
+        "repeat": 0
+      },
+      "timing": {
+        "simulate_s": 5.308253765106201,
+        "labels_s": 0.18695998191833496,
+        "render_s": 0.4193587303161621,
+        "write_s": 0.2914605140686035,
+        "total_s": 6.206037998199463
+      },
+      "bytes": {
+        "observations": 4921821,
+        "privileged": 2270974,
+        "metadata": 61631,
+        "video": 309975
+      },
+      "observations": "episodes/scripted-s003001-nominal-r0/observations.npz",
+      "privileged": "episodes/scripted-s003001-nominal-r0/privileged.npz",
+      "metadata": "episodes/scripted-s003001-nominal-r0/metadata.json",
+      "video": "episodes/scripted-s003001-nominal-r0/preview.mp4",
+      "sha256": {
+        "observations": "754577f39fc0a013500d4777318ee51ba2d611e6177bf8f022132f75cd850706",
+        "privileged": "4f5cb6613e2d8ddff195e2d262d922b0eaf828717100274ff6be8b2170dfc520",
+        "metadata": "54850d3aec5ed9d1e83c93b8cb0ee85e5f4d5906630d95cbd3c075fddd09ba6b",
+        "video": "016ac469a9e692e9c04dcfe6fc36cd34e6760554b2a8a1fbdd7dff525f398183"
+      }
+    }
+  ],
+  "errors": [],
+  "splits": {
+    "val": [
+      "scripted-s003000-nominal-r0",
+      "scripted-s003001-nominal-r0"
+    ]
+  },
+  "summary": {
+    "nominal": {
+      "episodes": 2,
+      "errors": 0,
+      "outcome_class": {
+        "full_stack": 1,
+        "partial_stack": 1
+      },
+      "success_rate": 0.5,
+      "mean_final_height_m": 0.23743398041719813,
+      "final_count": {
+        "4": 1,
+        "3": 1
+      },
+      "episodes_with_event": {
+        "grasp_attempt": 2,
+        "lift": 2,
+        "placement": 2,
+        "drop": 1,
+        "collapse": 1
+      },
+      "recovered": 0,
+      "mean_transitions": 1614.0
+    }
+  },
+  "validation": {
+    "episodes": 0,
+    "all_passed": true,
+    "failures": []
+  },
+  "resources": {
+    "workers": 1,
+    "gpus": [
+      0
+    ],
+    "wall_collect_s": 15.117700099945068,
+    "wall_validate_s": 1.621246337890625e-05,
+    "cpu_seconds": {
+      "simulate_s": 10.410449028015137,
+      "labels_s": 0.38134765625,
+      "render_s": 3.548006534576416,
+      "write_s": 0.5773825645446777
+    },
+    "transitions": 3228,
+    "bytes": 14732661
+  }
+}

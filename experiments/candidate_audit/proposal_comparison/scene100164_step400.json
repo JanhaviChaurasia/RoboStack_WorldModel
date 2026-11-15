@@ -1,0 +1,399 @@
+{
+  "scene": 100164,
+  "step": 400,
+  "selected_original": 10,
+  "reconstruction_max_error": 0.0,
+  "noise_level": 0.35,
+  "pools": {
+    "original": [
+      {
+        "final_count": 0,
+        "final_height_m": 0.0,
+        "peak_count": 0,
+        "peak_height_m": 0.0,
+        "initial_count": 0,
+        "initial_height_m": 0.0
+      },
+      {
+        "final_count": 0,
+        "final_height_m": 0.0,
+        "peak_count": 0,
+        "peak_height_m": 0.0,
+        "initial_count": 0,
+        "initial_height_m": 0.0
+      },
+      {
+        "final_count": 0,
+        "final_height_m": 0.0,
+        "peak_count": 0,
+        "peak_height_m": 0.0,
+        "initial_count": 0,
+        "initial_height_m": 0.0
+      },
+      {
+        "final_count": 0,
+        "final_height_m": 0.0,
+        "peak_count": 0,
+        "peak_height_m": 0.0,
+        "initial_count": 0,
+        "initial_height_m": 0.0
+      },
+      {
+        "final_count": 0,
+        "final_height_m": 0.0,
+        "peak_count": 0,
+        "peak_height_m": 0.0,
+        "initial_count": 0,
+        "initial_height_m": 0.0
+      },
+      {
+        "final_count": 0,
+        "final_height_m": 0.0,
+        "peak_count": 0,
+        "peak_height_m": 0.0,
+        "initial_count": 0,
+        "initial_height_m": 0.0
+      },
+      {
+        "final_count": 0,
+        "final_height_m": 0.0,
+        "peak_count": 0,
+        "peak_height_m": 0.0,
+        "initial_count": 0,
+        "initial_height_m": 0.0
+      },
+      {
+        "final_count": 0,
+        "final_height_m": 0.0,
+        "peak_count": 0,
+        "peak_height_m": 0.0,
+        "initial_count": 0,
+        "initial_height_m": 0.0
+      },
+      {
+        "final_count": 0,
+        "final_height_m": 0.0,
+        "peak_count": 0,
+        "peak_height_m": 0.0,
+        "initial_count": 0,
+        "initial_height_m": 0.0
+      },
+      {
+        "final_count": 0,
+        "final_height_m": 0.0,
+        "peak_count": 0,
+        "peak_height_m": 0.0,
+        "initial_count": 0,
+        "initial_height_m": 0.0
+      },
+      {
+        "final_count": 0,
+        "final_height_m": 0.0,
+        "peak_count": 0,
+        "peak_height_m": 0.0,
+        "initial_count": 0,
+        "initial_height_m": 0.0
+      },
+      {
+        "final_count": 0,
+        "final_height_m": 0.0,
+        "peak_count": 0,
+        "peak_height_m": 0.0,
+        "initial_count": 0,
+        "initial_height_m": 0.0
+      },
+      {
+        "final_count": 0,
+        "final_height_m": 0.0,
+        "peak_count": 0,
+        "peak_height_m": 0.0,
+        "initial_count": 0,
+        "initial_height_m": 0.0
+      },
+      {
+        "final_count": 0,
+        "final_height_m": 0.0,
+        "peak_count": 0,
+        "peak_height_m": 0.0,
+        "initial_count": 0,
+        "initial_height_m": 0.0
+      },
+      {
+        "final_count": 0,
+        "final_height_m": 0.0,
+        "peak_count": 0,
+        "peak_height_m": 0.0,
+        "initial_count": 0,
+        "initial_height_m": 0.0
+      },
+      {
+        "final_count": 0,
+        "final_height_m": 0.0,
+        "peak_count": 0,
+        "peak_height_m": 0.0,
+        "initial_count": 0,
+        "initial_height_m": 0.0
+      }
+    ],
+    "independent": [
+      {
+        "final_count": 0,
+        "final_height_m": 0.0,
+        "peak_count": 0,
+        "peak_height_m": 0.0,
+        "initial_count": 0,
+        "initial_height_m": 0.0
+      },
+      {
+        "final_count": 0,
+        "final_height_m": 0.0,
+        "peak_count": 0,
+        "peak_height_m": 0.0,
+        "initial_count": 0,
+        "initial_height_m": 0.0
+      },
+      {
+        "final_count": 0,
+        "final_height_m": 0.0,
+        "peak_count": 0,
+        "peak_height_m": 0.0,
+        "initial_count": 0,
+        "initial_height_m": 0.0
+      },
+      {
+        "final_count": 0,
+        "final_height_m": 0.0,
+        "peak_count": 0,
+        "peak_height_m": 0.0,
+        "initial_count": 0,
+        "initial_height_m": 0.0
+      },
+      {
+        "final_count": 0,
+        "final_height_m": 0.0,
+        "peak_count": 0,
+        "peak_height_m": 0.0,
+        "initial_count": 0,
+        "initial_height_m": 0.0
+      },
+      {
+        "final_count": 0,
+        "final_height_m": 0.0,
+        "peak_count": 0,
+        "peak_height_m": 0.0,
+        "initial_count": 0,
+        "initial_height_m": 0.0
+      },
+      {
+        "final_count": 0,
+        "final_height_m": 0.0,
+        "peak_count": 0,
+        "peak_height_m": 0.0,
+        "initial_count": 0,
+        "initial_height_m": 0.0
+      },
+      {
+        "final_count": 0,
+        "final_height_m": 0.0,
+        "peak_count": 0,
+        "peak_height_m": 0.0,
+        "initial_count": 0,
+        "initial_height_m": 0.0
+      },
+      {
+        "final_count": 0,
+        "final_height_m": 0.0,
+        "peak_count": 0,
+        "peak_height_m": 0.0,
+        "initial_count": 0,
+        "initial_height_m": 0.0
+      },
+      {
+        "final_count": 0,
+        "final_height_m": 0.0,
+        "peak_count": 0,
+        "peak_height_m": 0.0,
+        "initial_count": 0,
+        "initial_height_m": 0.0
+      },
+      {
+        "final_count": 0,
+        "final_height_m": 0.0,
+        "peak_count": 0,
+        "peak_height_m": 0.0,
+        "initial_count": 0,
+        "initial_height_m": 0.0
+      },
+      {
+        "final_count": 0,
+        "final_height_m": 0.0,
+        "peak_count": 0,
+        "peak_height_m": 0.0,
+        "initial_count": 0,
+        "initial_height_m": 0.0
+      },
+      {
+        "final_count": 0,
+        "final_height_m": 0.0,
+        "peak_count": 0,
+        "peak_height_m": 0.0,
+        "initial_count": 0,
+        "initial_height_m": 0.0
+      },
+      {
+        "final_count": 0,
+        "final_height_m": 0.0,
+        "peak_count": 0,
+        "peak_height_m": 0.0,
+        "initial_count": 0,
+        "initial_height_m": 0.0
+      },
+      {
+        "final_count": 0,
+        "final_height_m": 0.0,
+        "peak_count": 0,
+        "peak_height_m": 0.0,
+        "initial_count": 0,
+        "initial_height_m": 0.0
+      },
+      {
+        "final_count": 0,
+        "final_height_m": 0.0,
+        "peak_count": 0,
+        "peak_height_m": 0.0,
+        "initial_count": 0,
+        "initial_height_m": 0.0
+      }
+    ],
+    "refined": [
+      {
+        "final_count": 0,
+        "final_height_m": 0.0,
+        "peak_count": 0,
+        "peak_height_m": 0.0,
+        "initial_count": 0,
+        "initial_height_m": 0.0
+      },
+      {
+        "final_count": 0,
+        "final_height_m": 0.0,
+        "peak_count": 0,
+        "peak_height_m": 0.0,
+        "initial_count": 0,
+        "initial_height_m": 0.0
+      },
+      {
+        "final_count": 0,
+        "final_height_m": 0.0,
+        "peak_count": 0,
+        "peak_height_m": 0.0,
+        "initial_count": 0,
+        "initial_height_m": 0.0
+      },
+      {
+        "final_count": 0,
+        "final_height_m": 0.0,
+        "peak_count": 0,
+        "peak_height_m": 0.0,
+        "initial_count": 0,
+        "initial_height_m": 0.0
+      },
+      {
+        "final_count": 0,
+        "final_height_m": 0.0,
+        "peak_count": 0,
+        "peak_height_m": 0.0,
+        "initial_count": 0,
+        "initial_height_m": 0.0
+      },
+      {
+        "final_count": 0,
+        "final_height_m": 0.0,
+        "peak_count": 0,
+        "peak_height_m": 0.0,
+        "initial_count": 0,
+        "initial_height_m": 0.0
+      },
+      {
+        "final_count": 0,
+        "final_height_m": 0.0,
+        "peak_count": 0,
+        "peak_height_m": 0.0,
+        "initial_count": 0,
+        "initial_height_m": 0.0
+      },
+      {
+        "final_count": 0,
+        "final_height_m": 0.0,
+        "peak_count": 0,
+        "peak_height_m": 0.0,
+        "initial_count": 0,
+        "initial_height_m": 0.0
+      },
+      {
+        "final_count": 0,
+        "final_height_m": 0.0,
+        "peak_count": 0,
+        "peak_height_m": 0.0,
+        "initial_count": 0,
+        "initial_height_m": 0.0
+      },
+      {
+        "final_count": 0,
+        "final_height_m": 0.0,
+        "peak_count": 0,
+        "peak_height_m": 0.0,
+        "initial_count": 0,
+        "initial_height_m": 0.0
+      },
+      {
+        "final_count": 0,
+        "final_height_m": 0.0,
+        "peak_count": 0,
+        "peak_height_m": 0.0,
+        "initial_count": 0,
+        "initial_height_m": 0.0
+      },
+      {
+        "final_count": 0,
+        "final_height_m": 0.0,
+        "peak_count": 0,
+        "peak_height_m": 0.0,
+        "initial_count": 0,
+        "initial_height_m": 0.0
+      },
+      {
+        "final_count": 0,
+        "final_height_m": 0.0,
+        "peak_count": 0,
+        "peak_height_m": 0.0,
+        "initial_count": 0,
+        "initial_height_m": 0.0
+      },
+      {
+        "final_count": 0,
+        "final_height_m": 0.0,
+        "peak_count": 0,
+        "peak_height_m": 0.0,
+        "initial_count": 0,
+        "initial_height_m": 0.0
+      },
+      {
+        "final_count": 0,
+        "final_height_m": 0.0,
+        "peak_count": 0,
+        "peak_height_m": 0.0,
+        "initial_count": 0,
+        "initial_height_m": 0.0
+      },
+      {
+        "final_count": 0,
+        "final_height_m": 0.0,
+        "peak_count": 0,
+        "peak_height_m": 0.0,
+        "initial_count": 0,
+        "initial_height_m": 0.0
+      }
+    ]
+  }
+}

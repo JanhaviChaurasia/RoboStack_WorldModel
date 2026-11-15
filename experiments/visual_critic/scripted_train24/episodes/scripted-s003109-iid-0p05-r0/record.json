@@ -1,0 +1,81 @@
+{
+  "episode_id": "scripted-s003109-iid-0p05-r0",
+  "source": "scripted",
+  "condition": "iid:0.05",
+  "mode": "iid:0.05",
+  "scene_seed": 3109,
+  "split": "train",
+  "success": false,
+  "execution_status": "ok",
+  "outcome_class": "no_stable_height",
+  "outcome": {
+    "final_stable_height_m": 0.0,
+    "scored_objects": [],
+    "scored_object_count": 0,
+    "elapsed_seconds": 20.5,
+    "time_limit_seconds": 180.0,
+    "stop_reason": "agent_stop",
+    "verification_seconds": 3.0,
+    "finalization_seconds": 10.3,
+    "task_version": 2,
+    "scoring_profile": "upward-support-v2",
+    "park_reached": true
+  },
+  "transitions": 308,
+  "control_steps": 205,
+  "rendered": true,
+  "task_return": 0.0,
+  "summary": {
+    "final_stable_height_m": 0.0,
+    "scored_object_count": 0,
+    "max_instant_height_m": 0.0,
+    "max_instant_structure_count": 0,
+    "task_return": 0.0,
+    "stage_fraction": {
+      "free_hand": 0.9093851132686084,
+      "touch": 0.07766990291262135,
+      "lifted": 0.012944983818770227,
+      "placing": 0.0
+    },
+    "event_counts": {
+      "grasp_attempt": 1,
+      "lift": 1,
+      "grasp_failure": 0,
+      "placement": 0,
+      "drop": 1,
+      "collapse": 0,
+      "ground_fall": 0,
+      "regrasp": 0
+    },
+    "recovered": false,
+    "failure_types": [
+      "drop"
+    ]
+  },
+  "provenance": {
+    "repeat": 0
+  },
+  "timing": {
+    "simulate_s": 0.6269416809082031,
+    "labels_s": 0.025848865509033203,
+    "render_s": 0.15735292434692383,
+    "write_s": 0.061669349670410156,
+    "total_s": 0.871819019317627
+  },
+  "bytes": {
+    "observations": 1087654,
+    "privileged": 338233,
+    "metadata": 57112,
+    "video": 93970
+  },
+  "observations": "episodes/scripted-s003109-iid-0p05-r0/observations.npz",
+  "privileged": "episodes/scripted-s003109-iid-0p05-r0/privileged.npz",
+  "metadata": "episodes/scripted-s003109-iid-0p05-r0/metadata.json",
+  "video": "episodes/scripted-s003109-iid-0p05-r0/preview.mp4",
+  "sha256": {
+    "observations": "4b5c5cc3f2e27cd3afe0489deacf32d945c9e57263bba4bae2b3ad6ac3935a77",
+    "privileged": "ee180c1409f36b6f4083e05bdfdcd8f2f9f7542517f3703b95d24f5015297a3f",
+    "metadata": "dc6dcc74687ff7ff06d8107baa5baf057a62e56ec06ad5da93a8b5b5f85d3c95",
+    "video": "dcee461e728afb4c23188c94c822eda0f388df76a7538f7b7c452489f959972d"
+  }
+}

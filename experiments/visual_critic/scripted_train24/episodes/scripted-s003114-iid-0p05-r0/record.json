@@ -1,0 +1,86 @@
+{
+  "episode_id": "scripted-s003114-iid-0p05-r0",
+  "source": "scripted",
+  "condition": "iid:0.05",
+  "mode": "iid:0.05",
+  "scene_seed": 3114,
+  "split": "train",
+  "success": true,
+  "execution_status": "ok",
+  "outcome_class": "full_stack",
+  "outcome": {
+    "final_stable_height_m": 0.27989807207977935,
+    "scored_objects": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "scored_object_count": 4,
+    "elapsed_seconds": 151.8,
+    "time_limit_seconds": 180.0,
+    "stop_reason": "agent_stop",
+    "verification_seconds": 3.0,
+    "finalization_seconds": 10.1,
+    "task_version": 2,
+    "scoring_profile": "upward-support-v2",
+    "park_reached": true
+  },
+  "transitions": 1619,
+  "control_steps": 1518,
+  "rendered": true,
+  "task_return": 0.27989810705184937,
+  "summary": {
+    "final_stable_height_m": 0.27989807207977935,
+    "scored_object_count": 4,
+    "max_instant_height_m": 0.27991452447986365,
+    "max_instant_structure_count": 4,
+    "task_return": 0.27989810705184937,
+    "stage_fraction": {
+      "free_hand": 0.4623456790123457,
+      "touch": 0.08641975308641975,
+      "lifted": 0.4302469135802469,
+      "placing": 0.020987654320987655
+    },
+    "event_counts": {
+      "grasp_attempt": 5,
+      "lift": 4,
+      "grasp_failure": 1,
+      "placement": 3,
+      "drop": 0,
+      "collapse": 0,
+      "ground_fall": 0,
+      "regrasp": 0
+    },
+    "recovered": false,
+    "failure_types": [
+      "grasp_failure"
+    ]
+  },
+  "provenance": {
+    "repeat": 0
+  },
+  "timing": {
+    "simulate_s": 5.5915491580963135,
+    "labels_s": 0.1874103546142578,
+    "render_s": 0.45590734481811523,
+    "write_s": 0.32497549057006836,
+    "total_s": 6.559845924377441
+  },
+  "bytes": {
+    "observations": 5713359,
+    "privileged": 2504001,
+    "metadata": 60844,
+    "video": 338046
+  },
+  "observations": "episodes/scripted-s003114-iid-0p05-r0/observations.npz",
+  "privileged": "episodes/scripted-s003114-iid-0p05-r0/privileged.npz",
+  "metadata": "episodes/scripted-s003114-iid-0p05-r0/metadata.json",
+  "video": "episodes/scripted-s003114-iid-0p05-r0/preview.mp4",
+  "sha256": {
+    "observations": "40315658eb321e27d769fdca17fa47d21389b80371d580ec096bc757820afa46",
+    "privileged": "3a357473ed67d452d52b660bcc8041139b8318ec49a6f7968d780514d59e3546",
+    "metadata": "e1b7874b621d3c70b3840b0bfca04c2d06e060685ff32e8d7e04ff797aba5ec6",
+    "video": "de95ab35900faa062f7e018d17a7c56ba110515b073deda05647153b708957fe"
+  }
+}
