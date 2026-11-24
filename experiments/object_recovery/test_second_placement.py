@@ -242,6 +242,39 @@ try:
             provisional["object_indices"]
         )
 
+
+    # Save the stable two-box state BEFORE terminal finalization.
+    if withdrawn and sim.status == "running":
+        from experiments.candidate_audit.two_phase import snapshot
+
+        diagnostic_score = sim.score(window=31)
+
+        if set(diagnostic_score["object_indices"]) == {0, 1}:
+            output = ROOT / "two_box_running_snapshot.pt"
+
+            torch.save({
+                "config": sim.config,
+                "sim": snapshot(sim),
+                "scene": 100164,
+                "first_two_boxes": [1, 0],
+                "goal_xy": np.asarray(
+                    [sim.config.goal_x, sim.config.goal_y],
+                    dtype=float
+                ),
+            }, output)
+
+            print(
+                "[SAVED] Two-box running snapshot:",
+                output,
+                flush=True
+            )
+        else:
+            print(
+                "[WARNING] Two-box state not stable; "
+                "snapshot not saved",
+                flush=True
+            )
+
     # Terminal official evaluation even if placement aborted.
     if sim.status == "running":
         sim.stop("agent_stop")

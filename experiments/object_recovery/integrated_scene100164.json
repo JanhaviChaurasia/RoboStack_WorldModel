@@ -7,6 +7,11 @@
   "drop_step": 150,
   "transport_reason": "visual_goal_reached",
   "placement_reason": "visual_tracking_lost",
+  "nonterminal_withdraw_succeeded": true,
+  "provisional_height_m": 0.05999147829719213,
+  "provisional_scored_objects": [
+    1
+  ],
   "attempts": [
     {
       "attempt": 1,
@@ -35,21 +40,21 @@
     }
   ],
   "attempt_count": 2,
-  "recovery_control_steps": 412,
+  "recovery_control_steps": 525,
   "outcome": {
-    "final_stable_height_m": 0.059991478297184465,
+    "final_stable_height_m": 0.059991478297142534,
     "scored_objects": [
       1
     ],
     "scored_object_count": 1,
-    "elapsed_seconds": 56.2,
+    "elapsed_seconds": 67.5,
     "time_limit_seconds": 180.0,
     "stop_reason": "agent_stop",
     "verification_seconds": 3.0,
-    "finalization_seconds": 11.3,
+    "finalization_seconds": 5.7,
     "task_version": 2,
     "scoring_profile": "upward-support-v2",
     "park_reached": true
   },
-  "final_stable_height_m": 0.059991478297184465
+  "final_stable_height_m": 0.059991478297142534
 }

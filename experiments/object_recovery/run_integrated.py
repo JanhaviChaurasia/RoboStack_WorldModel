@@ -187,12 +187,22 @@ class RecoveryController:
         """RGB-only stereo association, with geometric priors."""
         frames = self.sim.render()
 
+        import os
+
+        max_component_area = (
+            350
+            if os.environ.get(
+                "ROBO_EXTENDED_COMPONENT_AREA", "0"
+            ) == "1"
+            else 300
+        )
+
         detections = [
             [
                 d for d in components(
                     color_masks(frames[c])[self.color]
                 )
-                if 15 <= d["area"] <= 300
+                if 15 <= d["area"] <= max_component_area
             ]
             for c in range(2)
         ]
@@ -219,11 +229,42 @@ class RecoveryController:
                 ):
                     continue
 
+                # A slightly larger stereo residual is
+                # permissible only with two independent
+                # geometric consistency checks.
+                import os
+
                 if residual > .012:
-                    continue
+                    adaptive = (
+                        os.environ.get(
+                            "ROBO_ADAPTIVE_STEREO", "0"
+                        ) == "1"
+                        and mode == "held"
+                        and prior is not None
+                        and residual <= .018
+                        and np.linalg.norm(
+                            xyz - prior
+                        ) <= .030
+                        and np.linalg.norm(
+                            xyz - hand_prior
+                        ) <= .060
+                    )
+
+                    if not adaptive:
+                        continue
+
+                    print(
+                        "[ADAPTIVE STEREO]",
+                        f"step={self.sim.elapsed_steps}",
+                        f"object={self.target}",
+                        f"residual_mm={1000*residual:.2f}",
+                        f"prior_error_cm="
+                        f"{100*np.linalg.norm(xyz-prior):.2f}",
+                        flush=True,
+                    )
 
                 if mode == "held":
-                    if not .09 <= xyz[2] <= .35:
+                    if not .09 <= xyz[2] <= .55:
                         continue
                     hand_distance = np.linalg.norm(
                         xyz - hand_prior
@@ -264,6 +305,116 @@ class RecoveryController:
         candidates.sort(key=lambda item: item[0])
 
         if not candidates:
+            import os
+
+            if (
+                mode == "held"
+                and os.environ.get(
+                    "ROBO_DEBUG_STEREO", "0"
+                ) == "1"
+            ):
+                count = getattr(
+                    self, "_stereo_debug_count", 0
+                )
+
+                if count < 6:
+                    self._stereo_debug_count = count + 1
+
+                    raw = [
+                        components(
+                            color_masks(frames[c])[self.color]
+                        )
+                        for c in range(2)
+                    ]
+
+                    print(
+                        "[STEREO DEBUG]",
+                        f"step={self.sim.elapsed_steps}",
+                        f"object={self.target}",
+                        f"color={self.color}",
+                        f"raw_blobs={[len(x) for x in raw]}",
+                        f"filtered_blobs={[len(x) for x in detections]}",
+                        f"raw_areas={[sorted([d['area'] for d in x], reverse=True)[:8] for x in raw]}",
+                        flush=True,
+                    )
+
+                    rejected = {
+                        "triangulation": 0,
+                        "residual": 0,
+                        "height": 0,
+                        "hand_gate": 0,
+                        "motion_gate": 0,
+                    }
+                    nearest = []
+
+                    for a in detections[0]:
+                        for b in detections[1]:
+                            try:
+                                xyz, res = self.triangulate_pixels(
+                                    [[a["cx"], a["cy"]],
+                                     [b["cx"], b["cy"]]]
+                                )
+                            except (
+                                RuntimeError,
+                                ValueError,
+                                np.linalg.LinAlgError,
+                            ):
+                                rejected["triangulation"] += 1
+                                continue
+
+                            hd = float(np.linalg.norm(
+                                xyz - hand_prior
+                            ))
+                            md = (
+                                float(np.linalg.norm(xyz - prior))
+                                if prior is not None else 0.0
+                            )
+
+                            nearest.append(
+                                (round(md, 4),
+                                 round(hd, 4),
+                                 round(float(res), 4),
+                                 np.asarray(xyz).round(4).tolist())
+                            )
+
+                            if res > .012:
+                                rejected["residual"] += 1
+                            elif not .09 <= xyz[2] <= .55:
+                                rejected["height"] += 1
+                            elif hd > .10:
+                                rejected["hand_gate"] += 1
+                            elif prior is not None and md > .055:
+                                rejected["motion_gate"] += 1
+
+                    print(
+                        "[STEREO REJECTION]",
+                        rejected,
+                        "nearest=",
+                        sorted(nearest)[:4],
+                        flush=True,
+                    )
+
+                    from pathlib import Path
+                    from PIL import Image
+
+                    folder = Path(
+                        "experiments/phase_world_model/"
+                        "learning_data/stereo_failure_debug"
+                    )
+                    folder.mkdir(parents=True, exist_ok=True)
+
+                    pair = np.concatenate(
+                        [np.asarray(f, dtype=np.uint8)
+                         for f in frames[:2]],
+                        axis=1,
+                    )
+
+                    Image.fromarray(pair).save(
+                        folder /
+                        f"step_{self.sim.elapsed_steps}_"
+                        f"object_{self.target}.png"
+                    )
+
             return None, None
 
         return candidates[0][1], candidates[0][2]
@@ -284,11 +435,38 @@ class RecoveryController:
         clear = wrist_start.copy()
         clear[2] = above[2]
 
-        stages = [
-            ("CLEAR", clear, [.003, .003, .006], 100, .005),
-            ("APPROACH", above, [.005, .005, .006], 120, .005),
-            ("DESCEND", grasp, [.003, .003, .004], 120, .006),
-        ]
+        import os
+
+        if (
+            os.environ.get("ROBO_FAST_HANDOFF") == "1"
+            and wrist_start[2] > above[2] + .025
+        ):
+            transfer = np.r_[
+                above[:2], wrist_start[2]
+            ]
+
+            stages = [
+                (
+                    "HIGH_CLEARANCE_TRANSFER",
+                    transfer,
+                    [.010, .010, .006],
+                    140,
+                    .008,
+                ),
+                (
+                    "DESCEND",
+                    grasp,
+                    [.003, .003, .006],
+                    150,
+                    .006,
+                ),
+            ]
+        else:
+            stages = [
+                ("CLEAR", clear, [.003, .003, .006], 100, .005),
+                ("APPROACH", above, [.005, .005, .006], 120, .005),
+                ("DESCEND", grasp, [.003, .003, .004], 120, .006),
+            ]
 
         for name, desired, limits, budget, tolerance in stages:
             reached = self.move(
@@ -297,7 +475,13 @@ class RecoveryController:
             )
 
             if not reached:
-                if name != "DESCEND" or self.color != "purple":
+                # Reachable-height grasp fallback for tall boxes.
+                # Validated previously on the 8.5 cm purple box.
+                box_height = float(
+                    self.sim.config.objects[self.target].size[2]
+                )
+
+                if name != "DESCEND" or box_height < .075:
                     return False
 
                 actual = self.sim.proprio()[:3].astype(float)
@@ -306,7 +490,7 @@ class RecoveryController:
                 ))
                 z_error = float(actual[2] - desired[2])
 
-                # Experimental fallback for a tall purple box.
+                # Experimental fallback for a tall box.
                 # Do not force the wrist further downward.
                 if not (
                     xy_error < .006
@@ -377,8 +561,16 @@ class RecoveryController:
         )
         return True
 
-    def transport(self):
-        """Short retention prefix, then visual closed-loop transport."""
+    def transport(self, prefix_hold_steps=10):
+        """Short retention prefix, then visual closed-loop transport.
+
+        Default preserves the previously validated controller.
+        Alternative holds are research interventions only.
+        """
+        if not isinstance(prefix_hold_steps, int) or not (
+            0 <= prefix_hold_steps <= 60
+        ):
+            raise ValueError("Invalid prefix hold duration")
         print("\\n========== VISUAL TRANSPORT ==========", flush=True)
 
         # The immediate post-pickup RGB measurement was unreliable:
@@ -414,7 +606,7 @@ class RecoveryController:
         ):
             return False, "prefix_motion_failed", None
 
-        for _ in range(10):
+        for _ in range(prefix_hold_steps):
             if not self.command(
                 prefix_target,
                 self.closed,
@@ -450,7 +642,9 @@ class RecoveryController:
             flush=True
         )
 
-        for iteration in range(50):
+        occlusion_bridges_used = 0
+
+        for iteration in range(80):
             error = self.goal - current[:2]
             distance = float(np.linalg.norm(error))
 
@@ -466,15 +660,37 @@ class RecoveryController:
 
             before = self.sim.proprio()[:3].astype(float)
 
-            move_xy = error / distance * min(.01, distance)
+            # Conservative profile is unchanged by default.
+            # Faster profile is an experimental intervention.
+            import os
+            profile = os.environ.get(
+                "ROBO_TRANSPORT_PROFILE", "conservative"
+            )
+            if profile not in ("conservative", "fast"):
+                raise ValueError(
+                    f"Unknown transport profile: {profile}"
+                )
+
+            xy_step = .015 if profile == "fast" else .01
+            xy_limit = .003 if profile == "fast" else .002
+
+            move_xy = error / distance * min(
+                xy_step, distance
+            )
 
             desired = before.copy()
             desired[:2] += move_xy
 
+            shadow = getattr(self, "transport_shadow", None)
+            if shadow is not None:
+                shadow.begin_iteration(
+                    iteration, current, error, distance, before
+                )
+
             for _ in range(5):
                 if not self.command(
                     desired, self.closed,
-                    [.002, .002, .002]
+                    [xy_limit, xy_limit, .002]
                 ):
                     return False, "episode_ended", current
 
@@ -484,6 +700,291 @@ class RecoveryController:
             updated, residual = self.locate(
                 prior=prior, mode="held"
             )
+
+            if shadow is not None:
+                shadow.end_iteration(
+                    observed=updated,
+                    residual=residual,
+                )
+
+            if (
+                updated is None
+                and os.environ.get(
+                    "ROBO_HELD_TRACKING_RECOVERY", "0"
+                ) == "1"
+            ):
+                print(
+                    "[RGB RECOVERY] Lost held-object stereo; "
+                    "stopping XY transport",
+                    flush=True,
+                )
+
+                # Try stationary re-observation first.
+                # This uses executed wrist motion and the
+                # last visual position, not privileged poses.
+                for retry in range(3):
+                    hold = self.sim.proprio()[:3].astype(float)
+
+                    if not self.command(
+                        hold, self.closed,
+                        [.002, .002, .002]
+                    ):
+                        break
+
+                    actual = self.sim.proprio()[:3].astype(float)
+
+                    updated, residual = self.locate(
+                        prior=prior + (actual - after),
+                        mode="held",
+                    )
+
+                    if updated is not None and residual <= .008:
+                        after = actual
+                        print(
+                            "[RGB RECOVERED]",
+                            f"method=stationary retry={retry+1}",
+                            f"step={self.sim.elapsed_steps}",
+                            flush=True,
+                        )
+                        break
+
+                    updated = None
+
+                # Small upward motion can improve camera
+                # visibility, but is not guaranteed to.
+                if updated is None and self.sim.status == "running":
+                    start = self.sim.proprio()[:3].astype(float)
+                    target = start.copy()
+                    target[2] += .010
+
+                    if target[2] <= .55:
+                        if self.move(
+                            "RGB_RECOVERY_LIFT",
+                            target,
+                            self.closed,
+                            [.002, .002, .004],
+                            max_steps=20,
+                            tolerance=.006,
+                        ):
+                            actual = self.sim.proprio()[:3].astype(float)
+                            updated, residual = self.locate(
+                                prior=prior + (actual - after),
+                                mode="held",
+                            )
+
+                            if updated is not None and residual <= .008:
+                                after = actual
+                                print(
+                                    "[RGB RECOVERED]",
+                                    "method=small_lift",
+                                    f"step={self.sim.elapsed_steps}",
+                                    flush=True,
+                                )
+                            else:
+                                updated = None
+
+                if updated is None:
+                    print(
+                        "[RGB RECOVERY FAILED]",
+                        f"step={self.sim.elapsed_steps}",
+                        flush=True,
+                    )
+
+            # Experimental bounded continuation through a
+            # short stereo occlusion. No privileged poses.
+            if (
+                updated is None
+                and os.environ.get(
+                    "ROBO_OCCLUSION_BRIDGE", "0"
+                ) == "1"
+                and occlusion_bridges_used < 2
+                and self.sim.status == "running"
+            ):
+                ground_prior = np.array([
+                    prior[0], prior[1], .03
+                ], dtype=float)
+
+                ground, ground_residual = self.locate(
+                    prior=ground_prior,
+                    mode="ground",
+                )
+
+                if ground is not None:
+                    print(
+                        "[OCCLUSION GROUND VETO]",
+                        f"step={self.sim.elapsed_steps}",
+                        f"xyz={np.round(ground, 4)}",
+                        flush=True,
+                    )
+
+                else:
+                    # The last observation was valid. Predict
+                    # just one small motion using wrist movement.
+                    remaining = self.goal - prior[:2]
+                    remaining_norm = float(
+                        np.linalg.norm(remaining)
+                    )
+
+                    if remaining_norm > .01:
+                        start_wrist = (
+                            self.sim.proprio()[:3]
+                            .astype(float)
+                        )
+
+                        target_wrist = start_wrist.copy()
+                        target_wrist[:2] += (
+                            remaining / remaining_norm
+                            * min(.012, remaining_norm)
+                        )
+
+                        occlusion_bridges_used += 1
+
+                        print(
+                            "[OCCLUSION BRIDGE]",
+                            f"step={self.sim.elapsed_steps}",
+                            f"attempt={occlusion_bridges_used}",
+                            f"remaining_cm={100*remaining_norm:.2f}",
+                            flush=True,
+                        )
+
+                        completed = True
+
+                        for _ in range(5):
+                            if not self.command(
+                                target_wrist,
+                                self.closed,
+                                [xy_limit, xy_limit, .002],
+                            ):
+                                completed = False
+                                break
+
+                        after_bridge = (
+                            self.sim.proprio()[:3]
+                            .astype(float)
+                        )
+
+                        bridge_prior = (
+                            prior + after_bridge - start_wrist
+                        )
+
+                        if completed:
+                            candidate, candidate_residual = (
+                                self.locate(
+                                    prior=bridge_prior,
+                                    mode="held",
+                                )
+                            )
+
+                            if candidate is not None:
+                                updated = candidate
+                                residual = candidate_residual
+                                after = after_bridge
+
+                                print(
+                                    "[OCCLUSION REACQUIRED]",
+                                    f"step={self.sim.elapsed_steps}",
+                                    f"residual_mm={1000*residual:.2f}",
+                                    flush=True,
+                                )
+                            else:
+                                print(
+                                    "[OCCLUSION UNRESOLVED]",
+                                    f"step={self.sim.elapsed_steps}",
+                                    flush=True,
+                                )
+
+            if (
+                updated is None
+                and os.environ.get(
+                    "ROBO_MONO_AUDIT", "0"
+                ) == "1"
+            ):
+                # Passive RGB geometry audit.
+                # Uses only cameras and proprioceptive prediction.
+                audit_frames = self.sim.render()
+
+                for cam_idx in range(2):
+                    blobs = components(
+                        color_masks(
+                            audit_frames[cam_idx]
+                        )[self.color]
+                    )
+
+                    ranked = []
+
+                    for blob in blobs:
+                        try:
+                            origin, direction = camera_ray(
+                                self.sim,
+                                CAMERAS[cam_idx],
+                                np.array([
+                                    blob["cx"],
+                                    blob["cy"],
+                                ], dtype=float),
+                            )[:2]
+
+                            origin = np.asarray(
+                                origin, dtype=float
+                            ).reshape(3)
+                            direction = np.asarray(
+                                direction, dtype=float
+                            ).reshape(3)
+
+                            direction /= np.linalg.norm(
+                                direction
+                            )
+
+                            difference = prior - origin
+
+                            depth = float(
+                                np.dot(
+                                    difference,
+                                    direction
+                                )
+                            )
+
+                            ray_error = float(
+                                np.linalg.norm(
+                                    difference
+                                    - depth * direction
+                                )
+                            )
+
+                            ranked.append({
+                                "ray_error_cm": round(
+                                    100 * ray_error, 3
+                                ),
+                                "depth_m": round(depth, 4),
+                                "area": blob["area"],
+                                "normal_area": bool(
+                                    15 <= blob["area"] <= 300
+                                ),
+                                "pixel": [
+                                    round(blob["cx"], 1),
+                                    round(blob["cy"], 1),
+                                ],
+                            })
+
+                        except (
+                            ValueError,
+                            RuntimeError,
+                            np.linalg.LinAlgError,
+                        ):
+                            continue
+
+                    ranked.sort(
+                        key=lambda x: x["ray_error_cm"]
+                    )
+
+                    print(
+                        "[MONO AUDIT]",
+                        f"step={self.sim.elapsed_steps}",
+                        f"object={self.target}",
+                        f"camera={cam_idx}",
+                        f"blobs={len(blobs)}",
+                        f"nearest={ranked[:4]}",
+                        flush=True,
+                    )
 
             if updated is None:
                 print(
@@ -559,7 +1060,61 @@ class RecoveryController:
 
             current = updated
 
-            if relative_drop > .015:
+            # Temporal confirmation for noisy stereo depth.
+            # This is optional and does not use privileged state.
+            temporal_slip = (
+                os.environ.get(
+                    "ROBO_TEMPORAL_SLIP_FILTER", "0"
+                ) == "1"
+            )
+
+            if temporal_slip:
+                noisy_depth = residual > .010
+
+                # A large apparent drop should never be
+                # ignored, even under poor triangulation.
+                if relative_drop > .030:
+                    return (
+                        False, "large_possible_slip", current
+                    )
+
+                if relative_drop > .015:
+                    if not noisy_depth:
+                        # High-confidence measurement:
+                        # preserve original immediate abort.
+                        return (
+                            False, "possible_slip", current
+                        )
+
+                    consecutive = getattr(
+                        self, "_noisy_slip_count", 0
+                    ) + 1
+                    self._noisy_slip_count = consecutive
+
+                    print(
+                        "[SLIP UNCERTAIN]",
+                        f"step={self.sim.elapsed_steps}",
+                        f"drop_cm={100*relative_drop:.2f}",
+                        f"residual_mm={1000*residual:.2f}",
+                        f"consecutive={consecutive}",
+                        flush=True,
+                    )
+
+                    if consecutive >= 3:
+                        # Preserve the last accepted stereo quality
+                        # for the high-level near-goal decision.
+                        self.last_transport_visual_residual = float(
+                            residual
+                        )
+                        return (
+                            False,
+                            "persistent_possible_slip",
+                            current,
+                        )
+                else:
+                    self._noisy_slip_count = 0
+
+            elif relative_drop > .015:
                 return False, "possible_slip", current
 
         return False, "iteration_limit", current
@@ -666,6 +1221,40 @@ class RecoveryController:
         return None
 
 
+    def fast_nonterminal_withdraw(self):
+        """Open-hand lift above stack; do not park or idle.
+
+        Development mode. Physical support must be assessed by
+        the normal observation/scoring process.
+        """
+        import os
+
+        if self.sim.status != "running":
+            return False
+
+        wrist = self.sim.proprio()[:3].astype(float)
+        clearance_z = float(
+            getattr(self, "transfer_clearance_z", .45)
+        )
+
+        desired = wrist.copy()
+        desired[2] = max(wrist[2], clearance_z)
+
+        print(
+            "[FAST HANDOFF] vertical clearance",
+            f"target_z={desired[2]:.3f}",
+            flush=True,
+        )
+
+        return self.move(
+            "FAST_HANDOFF_CLEAR",
+            desired,
+            self.opened,
+            [.005, .005, .012],
+            max_steps=110,
+            tolerance=.010,
+        )
+
     def nonterminal_withdraw(self):
         """Replicate V2 finalization motion without ending episode.
 
@@ -678,6 +1267,11 @@ class RecoveryController:
             "\\n========== NONTERMINAL WITHDRAW ==========",
             flush=True
         )
+
+        import os
+
+        if os.environ.get("ROBO_FAST_HANDOFF") == "1":
+            return self.fast_nonterminal_withdraw()
 
         sim = self.sim
 
@@ -775,6 +1369,9 @@ class RecoveryController:
         release_z = rest_z + .007
         reason = "lowering_limit"
         released = False
+        self.last_placement_estimate = np.asarray(
+            estimate, dtype=float
+        ).copy()
 
         for i in range(50):
             if estimate[2] <= release_z:
@@ -808,6 +1405,9 @@ class RecoveryController:
                 break
 
             estimate = updated
+            self.last_placement_estimate = np.asarray(
+                estimate, dtype=float
+            ).copy()
 
             error = np.linalg.norm(
                 estimate[:2] - self.goal
@@ -840,7 +1440,14 @@ class RecoveryController:
                 ):
                     break
 
-            for _ in range(31):
+            import os
+            release_hold = int(os.environ.get(
+                "ROBO_UPPER_RELEASE_HOLD", "31"
+            ))
+            if not 0 <= release_hold <= 31:
+                raise ValueError("Invalid upper release hold")
+
+            for _ in range(release_hold):
                 if not self.command(
                     wrist, self.opened,
                     [.0015, .0015, .002]
