@@ -1,0 +1,193 @@
+{
+  "episodes": 96,
+  "observations": 30740,
+  "valid_transitions": 30644,
+  "archive_gib": 0.47771563567221165,
+  "groups": {
+    "train": {
+      "nominal": {
+        "episodes": 24,
+        "mean_height_cm": 26.90864519666029,
+        "four_object_completions": 23,
+        "interventions_applied": 0,
+        "valid_transitions": 7428,
+        "held_acquisitions": 149,
+        "held_losses": 148,
+        "unexpected_held_losses": 0,
+        "local_held_losses": 0,
+        "support_changes": 317,
+        "contact_mode_transitions": {
+          "0->1": 149,
+          "1->0": 148,
+          "0->2": 10,
+          "2->0": 10
+        }
+      },
+      "suppressed_closure": {
+        "episodes": 12,
+        "mean_height_cm": 25.20050684105141,
+        "four_object_completions": 9,
+        "interventions_applied": 12,
+        "valid_transitions": 3917,
+        "held_acquisitions": 68,
+        "held_losses": 68,
+        "unexpected_held_losses": 6,
+        "local_held_losses": 0,
+        "support_changes": 144,
+        "contact_mode_transitions": {
+          "0->1": 68,
+          "1->0": 68,
+          "0->2": 4,
+          "2->0": 4
+        }
+      },
+      "lift_opening": {
+        "episodes": 12,
+        "mean_height_cm": 27.992244493974457,
+        "four_object_completions": 12,
+        "interventions_applied": 12,
+        "valid_transitions": 4152,
+        "held_acquisitions": 84,
+        "held_losses": 84,
+        "unexpected_held_losses": 12,
+        "local_held_losses": 12,
+        "support_changes": 168,
+        "contact_mode_transitions": {
+          "0->1": 84,
+          "1->0": 82,
+          "1->2": 2,
+          "2->0": 2
+        }
+      },
+      "transport_opening": {
+        "episodes": 12,
+        "mean_height_cm": 27.45007502592367,
+        "four_object_completions": 11,
+        "interventions_applied": 12,
+        "valid_transitions": 3947,
+        "held_acquisitions": 83,
+        "held_losses": 83,
+        "unexpected_held_losses": 16,
+        "local_held_losses": 12,
+        "support_changes": 172,
+        "contact_mode_transitions": {
+          "0->1": 83,
+          "1->2": 17,
+          "2->0": 20,
+          "1->0": 66,
+          "0->2": 3
+        }
+      },
+      "lowering_perturbation": {
+        "episodes": 12,
+        "mean_height_cm": 26.07510185516105,
+        "four_object_completions": 11,
+        "interventions_applied": 12,
+        "valid_transitions": 3678,
+        "held_acquisitions": 69,
+        "held_losses": 68,
+        "unexpected_held_losses": 0,
+        "local_held_losses": 0,
+        "support_changes": 143,
+        "contact_mode_transitions": {
+          "0->1": 69,
+          "1->0": 67,
+          "0->2": 3,
+          "2->0": 4,
+          "1->2": 1
+        }
+      }
+    },
+    "validation": {
+      "nominal": {
+        "episodes": 8,
+        "mean_height_cm": 27.9911152383784,
+        "four_object_completions": 8,
+        "interventions_applied": 0,
+        "valid_transitions": 2405,
+        "held_acquisitions": 46,
+        "held_losses": 46,
+        "unexpected_held_losses": 0,
+        "local_held_losses": 0,
+        "support_changes": 96,
+        "contact_mode_transitions": {
+          "0->1": 46,
+          "1->0": 46,
+          "0->2": 2,
+          "2->0": 2
+        }
+      },
+      "suppressed_closure": {
+        "episodes": 4,
+        "mean_height_cm": 26.617117955250993,
+        "four_object_completions": 3,
+        "interventions_applied": 4,
+        "valid_transitions": 1255,
+        "held_acquisitions": 21,
+        "held_losses": 21,
+        "unexpected_held_losses": 0,
+        "local_held_losses": 0,
+        "support_changes": 42,
+        "contact_mode_transitions": {
+          "0->1": 21,
+          "1->0": 20,
+          "1->2": 1,
+          "2->0": 1
+        }
+      },
+      "lift_opening": {
+        "episodes": 4,
+        "mean_height_cm": 27.988973686494305,
+        "four_object_completions": 4,
+        "interventions_applied": 4,
+        "valid_transitions": 1366,
+        "held_acquisitions": 25,
+        "held_losses": 25,
+        "unexpected_held_losses": 4,
+        "local_held_losses": 4,
+        "support_changes": 52,
+        "contact_mode_transitions": {
+          "0->1": 25,
+          "1->0": 25,
+          "0->2": 1,
+          "2->0": 1
+        }
+      },
+      "transport_opening": {
+        "episodes": 4,
+        "mean_height_cm": 27.990659993453086,
+        "four_object_completions": 4,
+        "interventions_applied": 4,
+        "valid_transitions": 1289,
+        "held_acquisitions": 24,
+        "held_losses": 24,
+        "unexpected_held_losses": 4,
+        "local_held_losses": 4,
+        "support_changes": 50,
+        "contact_mode_transitions": {
+          "0->1": 24,
+          "1->2": 5,
+          "2->0": 6,
+          "1->0": 19,
+          "0->2": 1
+        }
+      },
+      "lowering_perturbation": {
+        "episodes": 4,
+        "mean_height_cm": 27.991734465883532,
+        "four_object_completions": 4,
+        "interventions_applied": 4,
+        "valid_transitions": 1207,
+        "held_acquisitions": 26,
+        "held_losses": 26,
+        "unexpected_held_losses": 0,
+        "local_held_losses": 0,
+        "support_changes": 52,
+        "contact_mode_transitions": {
+          "0->1": 26,
+          "1->0": 26
+        }
+      }
+    }
+  }
+}

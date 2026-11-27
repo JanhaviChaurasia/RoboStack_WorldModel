@@ -1,0 +1,8 @@
+{
+  "/home/janhavic/projects/cis6280-final-project/experiments/task_aligned_planning/final_performance_benchmark/structured_wm/full_stack_dataset_v1/20261127T003320Z/collect.py": true,
+  "/home/janhavic/projects/cis6280-final-project/experiments/task_aligned_planning/final_performance_benchmark/structured_wm/full_stack_dataset_v1/20261127T003320Z/episodes.json": true,
+  "/home/janhavic/projects/cis6280-final-project/assignment/training/data/scripted.py": true,
+  "/home/janhavic/projects/cis6280-final-project/experiments/box_supervisor/physical_control.py": true,
+  "/home/janhavic/projects/cis6280-final-project/checkpoints/jepa/smwm-c3/model.pt": true,
+  "/home/janhavic/projects/cis6280-final-project/checkpoints/policy/df-smwm-c1-sigma04/policy.pt": true
+}

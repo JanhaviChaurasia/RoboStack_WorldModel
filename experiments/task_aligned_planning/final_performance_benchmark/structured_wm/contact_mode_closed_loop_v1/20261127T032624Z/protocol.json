@@ -1,0 +1,26 @@
+{
+  "scenes": [
+    76187,
+    75053,
+    71653,
+    73945,
+    78960,
+    71917
+  ],
+  "methods": [
+    "contact_hybrid",
+    "contact_learned",
+    "mode_independent",
+    "contact_no_action"
+  ],
+  "visual_source": "/home/janhavic/projects/cis6280-final-project/experiments/task_aligned_planning/final_performance_benchmark/structured_wm/contact_mode_visual_v1/20261127T031916Z/run.py",
+  "controller_source": "/home/janhavic/projects/cis6280-final-project/experiments/task_aligned_planning/final_performance_benchmark/teacher_visual_belief/20261126T231534Z/strict_impl.py",
+  "archived_reference": "/home/janhavic/projects/cis6280-final-project/experiments/task_aligned_planning/final_performance_benchmark/structured_wm/recovery_feasibility_v1/20261127T013203Z",
+  "recovery": true,
+  "global_reacquisition": false,
+  "new_training": false,
+  "candidate_action_planning": false,
+  "privileged_controller_channels": true,
+  "development_scenes": true,
+  "bounds_rule": "visible_measurement_fusion"
+}

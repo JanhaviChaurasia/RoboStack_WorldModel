@@ -1,0 +1,56 @@
+{
+  "dataset": "/home/janhavic/projects/cis6280-final-project/experiments/task_aligned_planning/final_performance_benchmark/structured_wm/contact_mode_dataset_v2/20261127T030109Z",
+  "train_scenes": [
+    80539,
+    80625,
+    80832,
+    81152,
+    81820,
+    82017,
+    82342,
+    82862,
+    82989,
+    83005,
+    84155,
+    85082,
+    85256,
+    86641,
+    87087,
+    87581,
+    87691,
+    87813,
+    88432,
+    89442,
+    89639,
+    89865,
+    89906,
+    89989
+  ],
+  "validation_scenes": [
+    82746,
+    84401,
+    84674,
+    85377,
+    85990,
+    86049,
+    87982,
+    89127
+  ],
+  "methods": [
+    "contact_hybrid",
+    "contact_learned",
+    "mode_independent",
+    "contact_no_action"
+  ],
+  "epochs": 18,
+  "batch_size": 256,
+  "training_horizon": 4,
+  "mode_definition": {
+    "0": "supported",
+    "1": "held",
+    "2": "neither"
+  },
+  "physical_state_supervision": true,
+  "visual_deployment_claim": false,
+  "command_inputs": "Recorded command trajectory reconstructed from executed actions by the validated collector"
+}

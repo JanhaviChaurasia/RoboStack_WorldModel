@@ -1,0 +1,132 @@
+{
+  "contact_hybrid": {
+    "1": {
+      "position_effect_error_cm": 0.8506857336324174,
+      "actual_position_effect_cm": 0.9269712526547664,
+      "predicted_position_effect_cm": 0.43084738083416596,
+      "contact_effect_error": 0.02978528089697837,
+      "predicted_contact_effect": 0.07063627862069666,
+      "actual_contact_effect": 0.07291666666666666
+    },
+    "4": {
+      "position_effect_error_cm": 1.1223759077547584,
+      "actual_position_effect_cm": 1.9935042231809348,
+      "predicted_position_effect_cm": 1.7564163368660957,
+      "contact_effect_error": 0.0010467805718974432,
+      "predicted_contact_effect": 0.0827710256399996,
+      "actual_contact_effect": 0.08333333333333333
+    },
+    "8": {
+      "position_effect_error_cm": 1.359921960887732,
+      "actual_position_effect_cm": 2.833440396891092,
+      "predicted_position_effect_cm": 3.0048366692499258,
+      "contact_effect_error": 0.01923464518271582,
+      "predicted_contact_effect": 0.10830818005797482,
+      "actual_contact_effect": 0.09375
+    }
+  },
+  "contact_learned": {
+    "1": {
+      "position_effect_error_cm": 0.9122479521320201,
+      "actual_position_effect_cm": 0.9269712526547664,
+      "predicted_position_effect_cm": 0.4770709400763735,
+      "contact_effect_error": 0.03467271792001725,
+      "predicted_contact_effect": 0.0736172559036703,
+      "actual_contact_effect": 0.07291666666666666
+    },
+    "4": {
+      "position_effect_error_cm": 1.199963143793866,
+      "actual_position_effect_cm": 1.9935042231809348,
+      "predicted_position_effect_cm": 1.7739298935048282,
+      "contact_effect_error": 0.0009544380200784039,
+      "predicted_contact_effect": 0.08266634861109878,
+      "actual_contact_effect": 0.08333333333333333
+    },
+    "8": {
+      "position_effect_error_cm": 1.400624173693359,
+      "actual_position_effect_cm": 2.833440396891092,
+      "predicted_position_effect_cm": 3.0283532012254,
+      "contact_effect_error": 0.008145617349849013,
+      "predicted_contact_effect": 0.09573645383841267,
+      "actual_contact_effect": 0.09375
+    }
+  },
+  "mode_independent": {
+    "1": {
+      "position_effect_error_cm": 0.8895002004283015,
+      "actual_position_effect_cm": 0.9269712526547664,
+      "predicted_position_effect_cm": 0.36889929430617485,
+      "contact_effect_error": 0.03707095824003658,
+      "predicted_contact_effect": 0.08391078345606218,
+      "actual_contact_effect": 0.07291666666666666
+    },
+    "4": {
+      "position_effect_error_cm": 1.2152067520655692,
+      "actual_position_effect_cm": 1.9935042231809348,
+      "predicted_position_effect_cm": 1.6933842576108873,
+      "contact_effect_error": 0.0005880777965217021,
+      "predicted_contact_effect": 0.08311198487865568,
+      "actual_contact_effect": 0.08333333333333333
+    },
+    "8": {
+      "position_effect_error_cm": 1.4650669135153294,
+      "actual_position_effect_cm": 2.833440396891092,
+      "predicted_position_effect_cm": 3.062711637467146,
+      "contact_effect_error": 0.012177591673302384,
+      "predicted_contact_effect": 0.10328589118387299,
+      "actual_contact_effect": 0.09375
+    }
+  },
+  "contact_no_action": {
+    "1": {
+      "position_effect_error_cm": 0.9269712526547664,
+      "actual_position_effect_cm": 0.9269712526547664,
+      "predicted_position_effect_cm": 0.0,
+      "contact_effect_error": 0.07291666666666666,
+      "predicted_contact_effect": 0.0,
+      "actual_contact_effect": 0.07291666666666666
+    },
+    "4": {
+      "position_effect_error_cm": 1.9935042231809348,
+      "actual_position_effect_cm": 1.9935042231809348,
+      "predicted_position_effect_cm": 0.0,
+      "contact_effect_error": 0.08333333333333333,
+      "predicted_contact_effect": 0.0,
+      "actual_contact_effect": 0.08333333333333333
+    },
+    "8": {
+      "position_effect_error_cm": 2.833440396891092,
+      "actual_position_effect_cm": 2.833440396891092,
+      "predicted_position_effect_cm": 0.0,
+      "contact_effect_error": 0.09375,
+      "predicted_contact_effect": 0.0,
+      "actual_contact_effect": 0.09375
+    }
+  },
+  "analytical": {
+    "1": {
+      "position_effect_error_cm": 0.8825586926705,
+      "actual_position_effect_cm": 0.9269712526547664,
+      "predicted_position_effect_cm": 0.11576068494468927,
+      "contact_effect_error": 0.07291666666666666,
+      "predicted_contact_effect": 0.0,
+      "actual_contact_effect": 0.07291666666666666
+    },
+    "4": {
+      "position_effect_error_cm": 1.780885859785485,
+      "actual_position_effect_cm": 1.9935042231809348,
+      "predicted_position_effect_cm": 0.6933415681123734,
+      "contact_effect_error": 0.08333333333333333,
+      "predicted_contact_effect": 0.0,
+      "actual_contact_effect": 0.08333333333333333
+    },
+    "8": {
+      "position_effect_error_cm": 2.151430742451339,
+      "actual_position_effect_cm": 2.833440396891092,
+      "predicted_position_effect_cm": 1.2171706038170669,
+      "contact_effect_error": 0.09375,
+      "predicted_contact_effect": 0.0,
+      "actual_contact_effect": 0.09375
+    }
+  }
+}

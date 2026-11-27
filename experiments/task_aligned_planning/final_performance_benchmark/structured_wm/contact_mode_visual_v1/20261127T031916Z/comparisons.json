@@ -1,0 +1,34 @@
+{
+  "analytical": {
+    "held_xyz_improvement_cm": 5.521534190706635,
+    "scene_macro_held_improvement_cm": 5.518023112273712,
+    "held_xyz_scene_wins": 8,
+    "held_xyz_scene_losses": 0,
+    "held_xyz_scene_ties": 0,
+    "counterfactual_4s_improvement_cm": 1.0458674086491664
+  },
+  "contact_learned": {
+    "held_xyz_improvement_cm": 0.1690342858082794,
+    "scene_macro_held_improvement_cm": 0.1680331367417737,
+    "held_xyz_scene_wins": 3,
+    "held_xyz_scene_losses": 5,
+    "held_xyz_scene_ties": 0,
+    "counterfactual_4s_improvement_cm": 0.011685285350865549
+  },
+  "mode_independent": {
+    "held_xyz_improvement_cm": 0.31666346631480913,
+    "scene_macro_held_improvement_cm": 0.33144255398291267,
+    "held_xyz_scene_wins": 2,
+    "held_xyz_scene_losses": 6,
+    "held_xyz_scene_ties": 0,
+    "counterfactual_4s_improvement_cm": 0.03494826665508177
+  },
+  "contact_no_action": {
+    "held_xyz_improvement_cm": 0.44125290484208524,
+    "scene_macro_held_improvement_cm": 0.437901456891903,
+    "held_xyz_scene_wins": 4,
+    "held_xyz_scene_losses": 4,
+    "held_xyz_scene_ties": 0,
+    "counterfactual_4s_improvement_cm": 1.3730265796528656
+  }
+}

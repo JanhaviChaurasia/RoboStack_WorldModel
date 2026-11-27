@@ -1,0 +1,50 @@
+{
+  "contact_hybrid": {
+    "scenes": 6,
+    "mean_height_cm": 19.578342671469972,
+    "mean_count": 2.8333333333333335,
+    "four_object_completions": 2,
+    "zero_height_episodes": 0,
+    "mean_control_steps": 1672.5,
+    "mean_held_xyz_cm": 1.9261571424268655,
+    "mean_held_f1": 0.8289151494362881,
+    "gain_vs_archived_analytical_cm": -5.663325802187745,
+    "gain_vs_previous_contact_cm": 4.665596223222479
+  },
+  "contact_learned": {
+    "scenes": 6,
+    "mean_height_cm": 16.32685344082925,
+    "mean_count": 2.3333333333333335,
+    "four_object_completions": 1,
+    "zero_height_episodes": 1,
+    "mean_control_steps": 1730.0,
+    "mean_held_xyz_cm": 3.9595560257389706,
+    "mean_held_f1": 0.8461336488564664,
+    "gain_vs_archived_analytical_cm": -8.914815032828466,
+    "gain_vs_previous_contact_cm": 1.4141069925817549
+  },
+  "mode_independent": {
+    "scenes": 6,
+    "mean_height_cm": 17.744829389028226,
+    "mean_count": 2.5,
+    "four_object_completions": 2,
+    "zero_height_episodes": 1,
+    "mean_control_steps": 1720.0,
+    "mean_held_xyz_cm": 4.544274852915408,
+    "mean_held_f1": 0.7942579958525893,
+    "gain_vs_archived_analytical_cm": -7.49683908462949,
+    "gain_vs_previous_contact_cm": 2.8320829407807318
+  },
+  "contact_no_action": {
+    "scenes": 6,
+    "mean_height_cm": 2.332715821665766,
+    "mean_count": 0.3333333333333333,
+    "four_object_completions": 0,
+    "zero_height_episodes": 5,
+    "mean_control_steps": 1270.0,
+    "mean_held_xyz_cm": 16.79965651083559,
+    "mean_held_f1": 0.6277758309357995,
+    "gain_vs_archived_analytical_cm": -22.90895265199195,
+    "gain_vs_previous_contact_cm": -12.580030626581726
+  }
+}

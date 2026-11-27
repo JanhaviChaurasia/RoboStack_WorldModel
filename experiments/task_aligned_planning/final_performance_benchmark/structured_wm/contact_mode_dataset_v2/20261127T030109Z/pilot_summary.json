@@ -1,0 +1,99 @@
+{
+  "episodes": 24,
+  "observations": 7729,
+  "valid_transitions": 7705,
+  "archive_gib": 0.12173112574964762,
+  "groups": {
+    "train": {
+      "nominal": {
+        "episodes": 8,
+        "mean_height_cm": 27.67878540444892,
+        "four_object_completions": 8,
+        "interventions_applied": 0,
+        "valid_transitions": 2482,
+        "held_acquisitions": 50,
+        "held_losses": 50,
+        "unexpected_held_losses": 0,
+        "local_held_losses": 0,
+        "support_changes": 104,
+        "contact_mode_transitions": {
+          "0->1": 50,
+          "1->0": 50,
+          "0->2": 2,
+          "2->0": 2
+        }
+      },
+      "suppressed_closure": {
+        "episodes": 4,
+        "mean_height_cm": 26.617076813555624,
+        "four_object_completions": 3,
+        "interventions_applied": 4,
+        "valid_transitions": 1303,
+        "held_acquisitions": 20,
+        "held_losses": 20,
+        "unexpected_held_losses": 1,
+        "local_held_losses": 0,
+        "support_changes": 46,
+        "contact_mode_transitions": {
+          "0->1": 20,
+          "1->0": 20,
+          "0->2": 3,
+          "2->0": 3
+        }
+      },
+      "lift_opening": {
+        "episodes": 4,
+        "mean_height_cm": 27.992053016020556,
+        "four_object_completions": 4,
+        "interventions_applied": 4,
+        "valid_transitions": 1388,
+        "held_acquisitions": 28,
+        "held_losses": 28,
+        "unexpected_held_losses": 4,
+        "local_held_losses": 4,
+        "support_changes": 56,
+        "contact_mode_transitions": {
+          "0->1": 28,
+          "1->0": 28
+        }
+      },
+      "transport_opening": {
+        "episodes": 4,
+        "mean_height_cm": 26.492749751242357,
+        "four_object_completions": 3,
+        "interventions_applied": 4,
+        "valid_transitions": 1323,
+        "held_acquisitions": 31,
+        "held_losses": 31,
+        "unexpected_held_losses": 6,
+        "local_held_losses": 4,
+        "support_changes": 62,
+        "contact_mode_transitions": {
+          "0->1": 31,
+          "1->2": 6,
+          "2->0": 6,
+          "1->0": 25
+        }
+      },
+      "lowering_perturbation": {
+        "episodes": 4,
+        "mean_height_cm": 27.99174762977456,
+        "four_object_completions": 4,
+        "interventions_applied": 4,
+        "valid_transitions": 1209,
+        "held_acquisitions": 24,
+        "held_losses": 24,
+        "unexpected_held_losses": 0,
+        "local_held_losses": 0,
+        "support_changes": 50,
+        "contact_mode_transitions": {
+          "0->1": 24,
+          "1->0": 24,
+          "0->2": 1,
+          "2->0": 1
+        }
+      }
+    },
+    "validation": {}
+  }
+}

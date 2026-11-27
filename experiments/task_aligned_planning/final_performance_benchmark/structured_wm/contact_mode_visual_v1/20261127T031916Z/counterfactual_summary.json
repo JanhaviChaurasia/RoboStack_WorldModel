@@ -1,0 +1,117 @@
+{
+  "analytical": {
+    "1": {
+      "position_effect_error_cm": 0.9121372808714072,
+      "actual_position_effect_cm": 0.9269711838782055,
+      "predicted_position_effect_cm": 0.07693681083401316,
+      "contact_effect_error": 0.07291666666666666,
+      "initial_visual_xyz_error_cm": 1.714204618566784
+    },
+    "4": {
+      "position_effect_error_cm": 1.8367002859049184,
+      "actual_position_effect_cm": 1.9935042434564207,
+      "predicted_position_effect_cm": 0.4240001536309137,
+      "contact_effect_error": 0.08333333333333333,
+      "initial_visual_xyz_error_cm": 1.714204618566784
+    },
+    "8": {
+      "position_effect_error_cm": 2.5062811731138783,
+      "actual_position_effect_cm": 2.8334403441175775,
+      "predicted_position_effect_cm": 0.6882982652157636,
+      "contact_effect_error": 0.09375,
+      "initial_visual_xyz_error_cm": 1.714204618566784
+    }
+  },
+  "contact_hybrid": {
+    "1": {
+      "position_effect_error_cm": 0.8663200717226269,
+      "actual_position_effect_cm": 0.9269711838782055,
+      "predicted_position_effect_cm": 0.44014768640045077,
+      "contact_effect_error": 0.03158889874549686,
+      "initial_visual_xyz_error_cm": 0.5321271726279486
+    },
+    "4": {
+      "position_effect_error_cm": 1.177016992011628,
+      "actual_position_effect_cm": 1.9935042434564207,
+      "predicted_position_effect_cm": 1.7680190785322338,
+      "contact_effect_error": 0.005685585459559661,
+      "initial_visual_xyz_error_cm": 0.5321271726279486
+    },
+    "8": {
+      "position_effect_error_cm": 1.460413764464712,
+      "actual_position_effect_cm": 2.8334403441175775,
+      "predicted_position_effect_cm": 3.0297723321127705,
+      "contact_effect_error": 0.028081629943945547,
+      "initial_visual_xyz_error_cm": 0.5321271726279486
+    }
+  },
+  "contact_learned": {
+    "1": {
+      "position_effect_error_cm": 0.9320481343787398,
+      "actual_position_effect_cm": 0.9269711838782055,
+      "predicted_position_effect_cm": 0.4826077137258835,
+      "contact_effect_error": 0.037280716988865,
+      "initial_visual_xyz_error_cm": 0.49930677247345734
+    },
+    "4": {
+      "position_effect_error_cm": 1.2206933312856743,
+      "actual_position_effect_cm": 1.9935042434564207,
+      "predicted_position_effect_cm": 1.7646743105724454,
+      "contact_effect_error": 0.0027663790076151904,
+      "initial_visual_xyz_error_cm": 0.49930677247345734
+    },
+    "8": {
+      "position_effect_error_cm": 1.4720990498155775,
+      "actual_position_effect_cm": 2.8334403441175775,
+      "predicted_position_effect_cm": 3.0613138992339373,
+      "contact_effect_error": 0.016758349971174386,
+      "initial_visual_xyz_error_cm": 0.49930677247345734
+    }
+  },
+  "mode_independent": {
+    "1": {
+      "position_effect_error_cm": 0.9225229487751638,
+      "actual_position_effect_cm": 0.9269711838782055,
+      "predicted_position_effect_cm": 0.3579752104560612,
+      "contact_effect_error": 0.04213940647188489,
+      "initial_visual_xyz_error_cm": 0.47720337832530046
+    },
+    "4": {
+      "position_effect_error_cm": 1.2399006133577255,
+      "actual_position_effect_cm": 1.9935042434564207,
+      "predicted_position_effect_cm": 1.676518531050533,
+      "contact_effect_error": 0.0007012640668904169,
+      "initial_visual_xyz_error_cm": 0.47720337832530046
+    },
+    "8": {
+      "position_effect_error_cm": 1.4953620311197937,
+      "actual_position_effect_cm": 2.8334403441175775,
+      "predicted_position_effect_cm": 3.08226184733212,
+      "contact_effect_error": 0.023575479865579986,
+      "initial_visual_xyz_error_cm": 0.47720337832530046
+    }
+  },
+  "contact_no_action": {
+    "1": {
+      "position_effect_error_cm": 0.9269711838782055,
+      "actual_position_effect_cm": 0.9269711838782055,
+      "predicted_position_effect_cm": 0.0,
+      "contact_effect_error": 0.07291666666666666,
+      "initial_visual_xyz_error_cm": 0.853185492282988
+    },
+    "4": {
+      "position_effect_error_cm": 1.9935042434564207,
+      "actual_position_effect_cm": 1.9935042434564207,
+      "predicted_position_effect_cm": 0.0,
+      "contact_effect_error": 0.08333333333333333,
+      "initial_visual_xyz_error_cm": 0.853185492282988
+    },
+    "8": {
+      "position_effect_error_cm": 2.8334403441175775,
+      "actual_position_effect_cm": 2.8334403441175775,
+      "predicted_position_effect_cm": 0.0,
+      "contact_effect_error": 0.09375,
+      "initial_visual_xyz_error_cm": 0.853185492282988
+    }
+  }
+}

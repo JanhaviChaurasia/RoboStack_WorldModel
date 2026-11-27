@@ -1,0 +1,1726 @@
+[
+  {
+    "scene": 76187,
+    "method": "contact_hybrid",
+    "height_cm": 13.998078593673865,
+    "count": 2,
+    "control_steps": 1735,
+    "park_reached": true,
+    "xyz_cm": 7.82251537932855,
+    "held_xyz_cm": 6.937188495619278,
+    "occluded_held_xyz_cm": 22.644967161718398,
+    "held_samples": 121,
+    "visibility": 0.7053314121037464,
+    "held_f1": 0.7741935483870968,
+    "held_brier": 0.015115353278815746,
+    "recovery_events": 4,
+    "failed_grasp_events": 4,
+    "placement_results": [
+      {
+        "step": 228,
+        "object_index": 1,
+        "phase": "placement_result",
+        "height_m": 0.0,
+        "object_indices": [],
+        "object_count": 0
+      },
+      {
+        "step": 408,
+        "object_index": 1,
+        "phase": "placement_result",
+        "height_m": 0.0,
+        "object_indices": [],
+        "object_count": 0
+      },
+      {
+        "step": 595,
+        "object_index": 1,
+        "phase": "placement_result",
+        "height_m": 0.0,
+        "object_indices": [],
+        "object_count": 0
+      },
+      {
+        "step": 934,
+        "object_index": 0,
+        "phase": "placement_result",
+        "height_m": 0.05499147829715406,
+        "object_indices": [
+          0
+        ],
+        "object_count": 1
+      },
+      {
+        "step": 1311,
+        "object_index": 3,
+        "phase": "placement_result",
+        "height_m": 0.054991478297192975,
+        "object_indices": [
+          0
+        ],
+        "object_count": 1
+      },
+      {
+        "step": 1730,
+        "object_index": 2,
+        "phase": "placement_result",
+        "height_m": 0.13998076429652076,
+        "object_indices": [
+          0,
+          2
+        ],
+        "object_count": 2
+      }
+    ],
+    "gain_vs_archived_analytical_cm": -8.494969711910413,
+    "gain_vs_previous_contact_cm": 0.0028495589006798383
+  },
+  {
+    "scene": 76187,
+    "method": "contact_learned",
+    "height_cm": 22.489888148973208,
+    "count": 3,
+    "control_steps": 1740,
+    "park_reached": true,
+    "xyz_cm": 3.0250431124657213,
+    "held_xyz_cm": 0.9546235640828786,
+    "occluded_held_xyz_cm": 1.2740158388677831,
+    "held_samples": 117,
+    "visibility": 0.7801724137931034,
+    "held_f1": 0.95,
+    "held_brier": 0.005533987190574408,
+    "recovery_events": 3,
+    "failed_grasp_events": 3,
+    "placement_results": [
+      {
+        "step": 228,
+        "object_index": 1,
+        "phase": "placement_result",
+        "height_m": 0.0,
+        "object_indices": [],
+        "object_count": 0
+      },
+      {
+        "step": 407,
+        "object_index": 1,
+        "phase": "placement_result",
+        "height_m": 0.0,
+        "object_indices": [],
+        "object_count": 0
+      },
+      {
+        "step": 594,
+        "object_index": 1,
+        "phase": "placement_result",
+        "height_m": 0.0,
+        "object_indices": [],
+        "object_count": 0
+      },
+      {
+        "step": 934,
+        "object_index": 0,
+        "phase": "placement_result",
+        "height_m": 0.054991478297192614,
+        "object_indices": [
+          0
+        ],
+        "object_count": 1
+      },
+      {
+        "step": 1316,
+        "object_index": 3,
+        "phase": "placement_result",
+        "height_m": 0.13995249750799432,
+        "object_indices": [
+          0,
+          3
+        ],
+        "object_count": 2
+      },
+      {
+        "step": 1735,
+        "object_index": 2,
+        "phase": "placement_result",
+        "height_m": 0.22489856021738727,
+        "object_indices": [
+          0,
+          2,
+          3
+        ],
+        "object_count": 3
+      }
+    ],
+    "gain_vs_archived_analytical_cm": -0.003160156611070164,
+    "gain_vs_previous_contact_cm": 8.494659114200022
+  },
+  {
+    "scene": 76187,
+    "method": "mode_independent",
+    "height_cm": 22.490187225588915,
+    "count": 3,
+    "control_steps": 1740,
+    "park_reached": true,
+    "xyz_cm": 4.973724822158272,
+    "held_xyz_cm": 0.8621044253522854,
+    "occluded_held_xyz_cm": null,
+    "held_samples": 120,
+    "visibility": 0.7844827586206896,
+    "held_f1": 0.9111969111969112,
+    "held_brier": 0.014257580041885376,
+    "recovery_events": 3,
+    "failed_grasp_events": 3,
+    "placement_results": [
+      {
+        "step": 228,
+        "object_index": 1,
+        "phase": "placement_result",
+        "height_m": 0.0,
+        "object_indices": [],
+        "object_count": 0
+      },
+      {
+        "step": 416,
+        "object_index": 1,
+        "phase": "placement_result",
+        "height_m": 0.0,
+        "object_indices": [],
+        "object_count": 0
+      },
+      {
+        "step": 588,
+        "object_index": 1,
+        "phase": "placement_result",
+        "height_m": 0.0,
+        "object_indices": [],
+        "object_count": 0
+      },
+      {
+        "step": 934,
+        "object_index": 0,
+        "phase": "placement_result",
+        "height_m": 0.05499147829716425,
+        "object_indices": [
+          0
+        ],
+        "object_count": 1
+      },
+      {
+        "step": 1316,
+        "object_index": 3,
+        "phase": "placement_result",
+        "height_m": 0.13995717060477786,
+        "object_indices": [
+          0,
+          3
+        ],
+        "object_count": 2
+      },
+      {
+        "step": 1736,
+        "object_index": 2,
+        "phase": "placement_result",
+        "height_m": 0.22490165860818445,
+        "object_indices": [
+          0,
+          2,
+          3
+        ],
+        "object_count": 3
+      }
+    ],
+    "gain_vs_archived_analytical_cm": -0.0028610799953625587,
+    "gain_vs_previous_contact_cm": 8.49495819081573
+  },
+  {
+    "scene": 76187,
+    "method": "contact_no_action",
+    "height_cm": 0.0,
+    "count": 0,
+    "control_steps": 1200,
+    "park_reached": true,
+    "xyz_cm": 11.66149022752931,
+    "held_xyz_cm": 15.2604492047504,
+    "occluded_held_xyz_cm": 21.220449815040006,
+    "held_samples": 39,
+    "visibility": 0.66875,
+    "held_f1": 0.7238095238095238,
+    "held_brier": 0.027927981689572334,
+    "recovery_events": 4,
+    "failed_grasp_events": 5,
+    "placement_results": [
+      {
+        "step": 228,
+        "object_index": 1,
+        "phase": "placement_result",
+        "height_m": 0.0,
+        "object_indices": [],
+        "object_count": 0
+      },
+      {
+        "step": 402,
+        "object_index": 1,
+        "phase": "placement_result",
+        "height_m": 0.0,
+        "object_indices": [],
+        "object_count": 0
+      },
+      {
+        "step": 595,
+        "object_index": 1,
+        "phase": "placement_result",
+        "height_m": 0.0,
+        "object_indices": [],
+        "object_count": 0
+      },
+      {
+        "step": 879,
+        "object_index": 0,
+        "phase": "placement_result",
+        "height_m": 0.0,
+        "object_indices": [],
+        "object_count": 0
+      },
+      {
+        "step": 1197,
+        "object_index": 2,
+        "phase": "placement_result",
+        "height_m": 0.0,
+        "object_indices": [],
+        "object_count": 0
+      }
+    ],
+    "gain_vs_archived_analytical_cm": -22.493048305584278,
+    "gain_vs_previous_contact_cm": -13.995229034773185
+  },
+  {
+    "scene": 75053,
+    "method": "contact_hybrid",
+    "height_cm": 27.993704452289826,
+    "count": 4,
+    "control_steps": 1720,
+    "park_reached": true,
+    "xyz_cm": 0.5013277201238554,
+    "held_xyz_cm": 0.7692788059527448,
+    "occluded_held_xyz_cm": 0.7976233590332689,
+    "held_samples": 136,
+    "visibility": 0.9542151162790697,
+    "held_f1": 0.967741935483871,
+    "held_brier": 0.004953895695507526,
+    "recovery_events": 1,
+    "failed_grasp_events": 1,
+    "placement_results": [
+      {
+        "step": 231,
+        "object_index": 3,
+        "phase": "placement_result",
+        "height_m": 0.0,
+        "object_indices": [],
+        "object_count": 0
+      },
+      {
+        "step": 592,
+        "object_index": 3,
+        "phase": "placement_result",
+        "height_m": 0.05499147829738442,
+        "object_indices": [
+          3
+        ],
+        "object_count": 1
+      },
+      {
+        "step": 982,
+        "object_index": 2,
+        "phase": "placement_result",
+        "height_m": 0.10997978792598448,
+        "object_indices": [
+          2,
+          3
+        ],
+        "object_count": 2
+      },
+      {
+        "step": 1337,
+        "object_index": 0,
+        "phase": "placement_result",
+        "height_m": 0.19496313595255305,
+        "object_indices": [
+          0,
+          2,
+          3
+        ],
+        "object_count": 3
+      },
+      {
+        "step": 1716,
+        "object_index": 1,
+        "phase": "placement_result",
+        "height_m": 0.2799370441706814,
+        "object_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "object_count": 4
+      }
+    ],
+    "gain_vs_archived_analytical_cm": -0.0005044474742135208,
+    "gain_vs_previous_contact_cm": 13.995819556467877
+  },
+  {
+    "scene": 75053,
+    "method": "contact_learned",
+    "height_cm": 5.499147829736016,
+    "count": 1,
+    "control_steps": 1800,
+    "park_reached": true,
+    "xyz_cm": 1.5953100334394794,
+    "held_xyz_cm": 0.9458781174466153,
+    "occluded_held_xyz_cm": 1.7457106487452057,
+    "held_samples": 137,
+    "visibility": 0.9034722222222222,
+    "held_f1": 0.9424460431654677,
+    "held_brier": 0.006401526741683483,
+    "recovery_events": 2,
+    "failed_grasp_events": 1,
+    "placement_results": [
+      {
+        "step": 231,
+        "object_index": 3,
+        "phase": "placement_result",
+        "height_m": 0.0,
+        "object_indices": [],
+        "object_count": 0
+      },
+      {
+        "step": 586,
+        "object_index": 3,
+        "phase": "placement_result",
+        "height_m": 0.05499147829730992,
+        "object_indices": [
+          3
+        ],
+        "object_count": 1
+      },
+      {
+        "step": 977,
+        "object_index": 2,
+        "phase": "placement_result",
+        "height_m": 0.10997667342220101,
+        "object_indices": [
+          2,
+          3
+        ],
+        "object_count": 2
+      },
+      {
+        "step": 1331,
+        "object_index": 0,
+        "phase": "placement_result",
+        "height_m": 0.19496057315436024,
+        "object_indices": [
+          0,
+          2,
+          3
+        ],
+        "object_count": 3
+      },
+      {
+        "step": 1711,
+        "object_index": 1,
+        "phase": "placement_result",
+        "height_m": 0.0549914782972966,
+        "object_indices": [
+          3
+        ],
+        "object_count": 1
+      }
+    ],
+    "gain_vs_archived_analytical_cm": -22.495061070028022,
+    "gain_vs_previous_contact_cm": -8.498737066085933
+  },
+  {
+    "scene": 75053,
+    "method": "mode_independent",
+    "height_cm": 27.9948355916562,
+    "count": 4,
+    "control_steps": 1715,
+    "park_reached": true,
+    "xyz_cm": 0.5054220967866933,
+    "held_xyz_cm": 1.0220640140181514,
+    "occluded_held_xyz_cm": 2.3456995518761867,
+    "held_samples": 136,
+    "visibility": 0.9497084548104956,
+    "held_f1": 0.9602888086642599,
+    "held_brier": 0.006013602018356323,
+    "recovery_events": 1,
+    "failed_grasp_events": 1,
+    "placement_results": [
+      {
+        "step": 231,
+        "object_index": 3,
+        "phase": "placement_result",
+        "height_m": 0.0,
+        "object_indices": [],
+        "object_count": 0
+      },
+      {
+        "step": 586,
+        "object_index": 3,
+        "phase": "placement_result",
+        "height_m": 0.054991478297267096,
+        "object_indices": [
+          3
+        ],
+        "object_count": 1
+      },
+      {
+        "step": 982,
+        "object_index": 2,
+        "phase": "placement_result",
+        "height_m": 0.10997949288332934,
+        "object_indices": [
+          2,
+          3
+        ],
+        "object_count": 2
+      },
+      {
+        "step": 1331,
+        "object_index": 0,
+        "phase": "placement_result",
+        "height_m": 0.1949647849855632,
+        "object_indices": [
+          0,
+          2,
+          3
+        ],
+        "object_count": 3
+      },
+      {
+        "step": 1711,
+        "object_index": 1,
+        "phase": "placement_result",
+        "height_m": 0.2799483354695359,
+        "object_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "object_count": 4
+      }
+    ],
+    "gain_vs_archived_analytical_cm": 0.0006266918921618014,
+    "gain_vs_previous_contact_cm": 13.996950695834252
+  },
+  {
+    "scene": 75053,
+    "method": "contact_no_action",
+    "height_cm": 0.0,
+    "count": 0,
+    "control_steps": 1440,
+    "park_reached": true,
+    "xyz_cm": 12.518127135063398,
+    "held_xyz_cm": 22.233943980756887,
+    "occluded_held_xyz_cm": 26.009125458153527,
+    "held_samples": 39,
+    "visibility": 0.5538194444444444,
+    "held_f1": 0.5507246376811594,
+    "held_brier": 0.034829720854759216,
+    "recovery_events": 4,
+    "failed_grasp_events": 5,
+    "placement_results": [
+      {
+        "step": 371,
+        "object_index": 3,
+        "phase": "placement_result",
+        "height_m": 0.0,
+        "object_indices": [],
+        "object_count": 0
+      },
+      {
+        "step": 603,
+        "object_index": 3,
+        "phase": "placement_result",
+        "height_m": 0.0,
+        "object_indices": [],
+        "object_count": 0
+      },
+      {
+        "step": 811,
+        "object_index": 3,
+        "phase": "placement_result",
+        "height_m": 0.0,
+        "object_indices": [],
+        "object_count": 0
+      },
+      {
+        "step": 1105,
+        "object_index": 2,
+        "phase": "placement_result",
+        "height_m": 0.0,
+        "object_indices": [],
+        "object_count": 0
+      },
+      {
+        "step": 1434,
+        "object_index": 0,
+        "phase": "placement_result",
+        "height_m": 0.0,
+        "object_indices": [],
+        "object_count": 0
+      }
+    ],
+    "gain_vs_archived_analytical_cm": -27.99420889976404,
+    "gain_vs_previous_contact_cm": -13.997884895821949
+  },
+  {
+    "scene": 71653,
+    "method": "contact_hybrid",
+    "height_cm": 22.495910386912897,
+    "count": 3,
+    "control_steps": 1685,
+    "park_reached": true,
+    "xyz_cm": 3.1404219307117,
+    "held_xyz_cm": 0.920053117845025,
+    "occluded_held_xyz_cm": 2.6065257782411217,
+    "held_samples": 110,
+    "visibility": 0.7151335311572701,
+    "held_f1": 0.8404669260700389,
+    "held_brier": 0.013164786621928215,
+    "recovery_events": 3,
+    "failed_grasp_events": 3,
+    "placement_results": [
+      {
+        "step": 172,
+        "object_index": 2,
+        "phase": "placement_result",
+        "height_m": 0.0,
+        "object_indices": [],
+        "object_count": 0
+      },
+      {
+        "step": 361,
+        "object_index": 2,
+        "phase": "placement_result",
+        "height_m": 0.0,
+        "object_indices": [],
+        "object_count": 0
+      },
+      {
+        "step": 566,
+        "object_index": 2,
+        "phase": "placement_result",
+        "height_m": 0.0,
+        "object_indices": [],
+        "object_count": 0
+      },
+      {
+        "step": 974,
+        "object_index": 3,
+        "phase": "placement_result",
+        "height_m": 0.05499147829717098,
+        "object_indices": [
+          3
+        ],
+        "object_count": 1
+      },
+      {
+        "step": 1315,
+        "object_index": 1,
+        "phase": "placement_result",
+        "height_m": 0.13997742201563665,
+        "object_indices": [
+          1,
+          3
+        ],
+        "object_count": 2
+      },
+      {
+        "step": 1682,
+        "object_index": 0,
+        "phase": "placement_result",
+        "height_m": 0.22495897702124446,
+        "object_indices": [
+          0,
+          1,
+          3
+        ],
+        "object_count": 3
+      }
+    ],
+    "gain_vs_archived_analytical_cm": -0.0007757787891762291,
+    "gain_vs_previous_contact_cm": 8.498987821395422
+  },
+  {
+    "scene": 71653,
+    "method": "contact_learned",
+    "height_cm": 22.496861360378883,
+    "count": 3,
+    "control_steps": 1715,
+    "park_reached": true,
+    "xyz_cm": 4.2722928744931155,
+    "held_xyz_cm": 1.1656699816352214,
+    "occluded_held_xyz_cm": 7.0561390177005485,
+    "held_samples": 110,
+    "visibility": 0.7244897959183674,
+    "held_f1": 0.8122605363984674,
+    "held_brier": 0.028948180377483368,
+    "recovery_events": 3,
+    "failed_grasp_events": 3,
+    "placement_results": [
+      {
+        "step": 218,
+        "object_index": 2,
+        "phase": "placement_result",
+        "height_m": 0.0,
+        "object_indices": [],
+        "object_count": 0
+      },
+      {
+        "step": 398,
+        "object_index": 2,
+        "phase": "placement_result",
+        "height_m": 0.0,
+        "object_indices": [],
+        "object_count": 0
+      },
+      {
+        "step": 588,
+        "object_index": 2,
+        "phase": "placement_result",
+        "height_m": 0.0,
+        "object_indices": [],
+        "object_count": 0
+      },
+      {
+        "step": 988,
+        "object_index": 3,
+        "phase": "placement_result",
+        "height_m": 0.05499147829722218,
+        "object_indices": [
+          3
+        ],
+        "object_count": 1
+      },
+      {
+        "step": 1341,
+        "object_index": 1,
+        "phase": "placement_result",
+        "height_m": 0.139978949990359,
+        "object_indices": [
+          1,
+          3
+        ],
+        "object_count": 2
+      },
+      {
+        "step": 1712,
+        "object_index": 0,
+        "phase": "placement_result",
+        "height_m": 0.22496852058701108,
+        "object_indices": [
+          0,
+          1,
+          3
+        ],
+        "object_count": 3
+      }
+    ],
+    "gain_vs_archived_analytical_cm": 0.00017519467681026413,
+    "gain_vs_previous_contact_cm": 8.499938794861409
+  },
+  {
+    "scene": 71653,
+    "method": "mode_independent",
+    "height_cm": 22.497067220817378,
+    "count": 3,
+    "control_steps": 1800,
+    "park_reached": true,
+    "xyz_cm": 6.331540629317629,
+    "held_xyz_cm": 1.1124839812157934,
+    "occluded_held_xyz_cm": 7.159665805353182,
+    "held_samples": 109,
+    "visibility": 0.73125,
+    "held_f1": 0.7593984962406015,
+    "held_brier": 0.0389573909342289,
+    "recovery_events": 3,
+    "failed_grasp_events": 3,
+    "placement_results": [
+      {
+        "step": 218,
+        "object_index": 2,
+        "phase": "placement_result",
+        "height_m": 0.0,
+        "object_indices": [],
+        "object_count": 0
+      },
+      {
+        "step": 581,
+        "object_index": 2,
+        "phase": "placement_result",
+        "height_m": 0.0,
+        "object_indices": [],
+        "object_count": 0
+      },
+      {
+        "step": 723,
+        "object_index": 2,
+        "phase": "placement_result",
+        "height_m": 0.0,
+        "object_indices": [],
+        "object_count": 0
+      },
+      {
+        "step": 1108,
+        "object_index": 3,
+        "phase": "placement_result",
+        "height_m": 0.05499147829723329,
+        "object_indices": [
+          3
+        ],
+        "object_count": 1
+      },
+      {
+        "step": 1445,
+        "object_index": 1,
+        "phase": "placement_result",
+        "height_m": 0.13998099779126633,
+        "object_indices": [
+          1,
+          3
+        ],
+        "object_count": 2
+      }
+    ],
+    "gain_vs_archived_analytical_cm": 0.00038105511530517333,
+    "gain_vs_previous_contact_cm": 8.500144655299904
+  },
+  {
+    "scene": 71653,
+    "method": "contact_no_action",
+    "height_cm": 13.996294929994596,
+    "count": 2,
+    "control_steps": 1800,
+    "park_reached": true,
+    "xyz_cm": 4.909676801698515,
+    "held_xyz_cm": 6.294454195808713,
+    "occluded_held_xyz_cm": 32.58712136770131,
+    "held_samples": 99,
+    "visibility": 0.6965277777777777,
+    "held_f1": 0.9170731707317074,
+    "held_brier": 0.008504717610776424,
+    "recovery_events": 3,
+    "failed_grasp_events": 3,
+    "placement_results": [
+      {
+        "step": 358,
+        "object_index": 2,
+        "phase": "placement_result",
+        "height_m": 0.0,
+        "object_indices": [],
+        "object_count": 0
+      },
+      {
+        "step": 597,
+        "object_index": 2,
+        "phase": "placement_result",
+        "height_m": 0.0,
+        "object_indices": [],
+        "object_count": 0
+      },
+      {
+        "step": 816,
+        "object_index": 2,
+        "phase": "placement_result",
+        "height_m": 0.0,
+        "object_indices": [],
+        "object_count": 0
+      },
+      {
+        "step": 1220,
+        "object_index": 3,
+        "phase": "placement_result",
+        "height_m": 0.054991478297180915,
+        "object_indices": [
+          3
+        ],
+        "object_count": 1
+      },
+      {
+        "step": 1565,
+        "object_index": 1,
+        "phase": "placement_result",
+        "height_m": 0.13996289093271722,
+        "object_indices": [
+          1,
+          3
+        ],
+        "object_count": 2
+      }
+    ],
+    "gain_vs_archived_analytical_cm": -8.500391235707477,
+    "gain_vs_previous_contact_cm": -0.000627635522878478
+  },
+  {
+    "scene": 73945,
+    "method": "contact_hybrid",
+    "height_cm": 5.499147829721442,
+    "count": 1,
+    "control_steps": 1800,
+    "park_reached": true,
+    "xyz_cm": 9.401192224579315,
+    "held_xyz_cm": 1.0935277349279724,
+    "occluded_held_xyz_cm": 2.3002031475637343,
+    "held_samples": 77,
+    "visibility": 0.4305555555555556,
+    "held_f1": 0.6239316239316239,
+    "held_brier": 0.04870373383164406,
+    "recovery_events": 7,
+    "failed_grasp_events": 6,
+    "placement_results": [
+      {
+        "step": 203,
+        "object_index": 3,
+        "phase": "placement_result",
+        "height_m": 0.0,
+        "object_indices": [],
+        "object_count": 0
+      },
+      {
+        "step": 394,
+        "object_index": 3,
+        "phase": "placement_result",
+        "height_m": 0.0,
+        "object_indices": [],
+        "object_count": 0
+      },
+      {
+        "step": 590,
+        "object_index": 3,
+        "phase": "placement_result",
+        "height_m": 0.0,
+        "object_indices": [],
+        "object_count": 0
+      },
+      {
+        "step": 939,
+        "object_index": 1,
+        "phase": "placement_result",
+        "height_m": 0.05499147829727631,
+        "object_indices": [
+          1
+        ],
+        "object_count": 1
+      },
+      {
+        "step": 1335,
+        "object_index": 2,
+        "phase": "placement_result",
+        "height_m": 0.05499147829719746,
+        "object_indices": [
+          1
+        ],
+        "object_count": 1
+      },
+      {
+        "step": 1454,
+        "object_index": 2,
+        "phase": "placement_result",
+        "height_m": 0.054991478297207796,
+        "object_indices": [
+          1
+        ],
+        "object_count": 1
+      },
+      {
+        "step": 1548,
+        "object_index": 2,
+        "phase": "placement_result",
+        "height_m": 0.05499147829719155,
+        "object_indices": [
+          1
+        ],
+        "object_count": 1
+      },
+      {
+        "step": 1737,
+        "object_index": 0,
+        "phase": "placement_result",
+        "height_m": 0.05499147829721274,
+        "object_indices": [
+          1
+        ],
+        "object_count": 1
+      }
+    ],
+    "gain_vs_archived_analytical_cm": -16.99389529927324,
+    "gain_vs_previous_contact_cm": -2.999999999990684
+  },
+  {
+    "scene": 73945,
+    "method": "contact_learned",
+    "height_cm": 0.0,
+    "count": 0,
+    "control_steps": 1800,
+    "park_reached": true,
+    "xyz_cm": 17.745050482812463,
+    "held_xyz_cm": 18.76514528089823,
+    "occluded_held_xyz_cm": 21.820106607554646,
+    "held_samples": 59,
+    "visibility": 0.30972222222222223,
+    "held_f1": 0.4321608040201005,
+    "held_brier": 0.08208782225847244,
+    "recovery_events": 7,
+    "failed_grasp_events": 7,
+    "placement_results": [
+      {
+        "step": 246,
+        "object_index": 3,
+        "phase": "placement_result",
+        "height_m": 0.0,
+        "object_indices": [],
+        "object_count": 0
+      },
+      {
+        "step": 436,
+        "object_index": 3,
+        "phase": "placement_result",
+        "height_m": 0.0,
+        "object_indices": [],
+        "object_count": 0
+      },
+      {
+        "step": 640,
+        "object_index": 3,
+        "phase": "placement_result",
+        "height_m": 0.0,
+        "object_indices": [],
+        "object_count": 0
+      },
+      {
+        "step": 867,
+        "object_index": 1,
+        "phase": "placement_result",
+        "height_m": 0.0,
+        "object_indices": [],
+        "object_count": 0
+      },
+      {
+        "step": 1079,
+        "object_index": 1,
+        "phase": "placement_result",
+        "height_m": 0.0,
+        "object_indices": [],
+        "object_count": 0
+      },
+      {
+        "step": 1292,
+        "object_index": 1,
+        "phase": "placement_result",
+        "height_m": 0.0,
+        "object_indices": [],
+        "object_count": 0
+      },
+      {
+        "step": 1640,
+        "object_index": 2,
+        "phase": "placement_result",
+        "height_m": 0.0,
+        "object_indices": [],
+        "object_count": 0
+      }
+    ],
+    "gain_vs_archived_analytical_cm": -22.49304312899468,
+    "gain_vs_previous_contact_cm": -8.499147829712125
+  },
+  {
+    "scene": 73945,
+    "method": "mode_independent",
+    "height_cm": 0.0,
+    "count": 0,
+    "control_steps": 1750,
+    "park_reached": true,
+    "xyz_cm": 25.232021506784054,
+    "held_xyz_cm": 22.51640751239411,
+    "occluded_held_xyz_cm": 24.871962631511067,
+    "held_samples": 86,
+    "visibility": 0.23,
+    "held_f1": 0.27586206896551724,
+    "held_brier": 0.12788493931293488,
+    "recovery_events": 7,
+    "failed_grasp_events": 7,
+    "placement_results": [
+      {
+        "step": 170,
+        "object_index": 3,
+        "phase": "placement_result",
+        "height_m": 0.0,
+        "object_indices": [],
+        "object_count": 0
+      },
+      {
+        "step": 253,
+        "object_index": 3,
+        "phase": "placement_result",
+        "height_m": 0.0,
+        "object_indices": [],
+        "object_count": 0
+      },
+      {
+        "step": 332,
+        "object_index": 3,
+        "phase": "placement_result",
+        "height_m": 0.0,
+        "object_indices": [],
+        "object_count": 0
+      },
+      {
+        "step": 549,
+        "object_index": 1,
+        "phase": "placement_result",
+        "height_m": 0.0,
+        "object_indices": [],
+        "object_count": 0
+      },
+      {
+        "step": 762,
+        "object_index": 1,
+        "phase": "placement_result",
+        "height_m": 0.0,
+        "object_indices": [],
+        "object_count": 0
+      },
+      {
+        "step": 984,
+        "object_index": 1,
+        "phase": "placement_result",
+        "height_m": 0.0,
+        "object_indices": [],
+        "object_count": 0
+      },
+      {
+        "step": 1351,
+        "object_index": 2,
+        "phase": "placement_result",
+        "height_m": 0.0,
+        "object_indices": [],
+        "object_count": 0
+      },
+      {
+        "step": 1746,
+        "object_index": 0,
+        "phase": "placement_result",
+        "height_m": 0.0,
+        "object_indices": [],
+        "object_count": 0
+      }
+    ],
+    "gain_vs_archived_analytical_cm": -22.49304312899468,
+    "gain_vs_previous_contact_cm": -8.499147829712125
+  },
+  {
+    "scene": 73945,
+    "method": "contact_no_action",
+    "height_cm": 0.0,
+    "count": 0,
+    "control_steps": 1800,
+    "park_reached": true,
+    "xyz_cm": 11.330440198925459,
+    "held_xyz_cm": 8.8502181539648,
+    "occluded_held_xyz_cm": 10.646894214298422,
+    "held_samples": 31,
+    "visibility": 0.3625,
+    "held_f1": 0.425531914893617,
+    "held_brier": 0.04269656166434288,
+    "recovery_events": 6,
+    "failed_grasp_events": 6,
+    "placement_results": [
+      {
+        "step": 370,
+        "object_index": 3,
+        "phase": "placement_result",
+        "height_m": 0.0,
+        "object_indices": [],
+        "object_count": 0
+      },
+      {
+        "step": 617,
+        "object_index": 3,
+        "phase": "placement_result",
+        "height_m": 0.0,
+        "object_indices": [],
+        "object_count": 0
+      },
+      {
+        "step": 850,
+        "object_index": 3,
+        "phase": "placement_result",
+        "height_m": 0.0,
+        "object_indices": [],
+        "object_count": 0
+      },
+      {
+        "step": 1167,
+        "object_index": 1,
+        "phase": "placement_result",
+        "height_m": 0.0,
+        "object_indices": [],
+        "object_count": 0
+      },
+      {
+        "step": 1364,
+        "object_index": 1,
+        "phase": "placement_result",
+        "height_m": 0.0,
+        "object_indices": [],
+        "object_count": 0
+      },
+      {
+        "step": 1588,
+        "object_index": 1,
+        "phase": "placement_result",
+        "height_m": 0.0,
+        "object_indices": [],
+        "object_count": 0
+      }
+    ],
+    "gain_vs_archived_analytical_cm": -22.49304312899468,
+    "gain_vs_previous_contact_cm": -8.499147829712125
+  },
+  {
+    "scene": 78960,
+    "method": "contact_hybrid",
+    "height_cm": 19.495560218913553,
+    "count": 3,
+    "control_steps": 1515,
+    "park_reached": true,
+    "xyz_cm": 4.196686332892996,
+    "held_xyz_cm": 0.9674136898227981,
+    "occluded_held_xyz_cm": 1.985898790593732,
+    "held_samples": 101,
+    "visibility": 0.858085808580858,
+    "held_f1": 0.792156862745098,
+    "held_brier": 0.03116251714527607,
+    "recovery_events": 2,
+    "failed_grasp_events": 3,
+    "placement_results": [
+      {
+        "step": 379,
+        "object_index": 2,
+        "phase": "placement_result",
+        "height_m": 0.0549914782971937,
+        "object_indices": [
+          2
+        ],
+        "object_count": 1
+      },
+      {
+        "step": 702,
+        "object_index": 0,
+        "phase": "placement_result",
+        "height_m": 0.10998257446522808,
+        "object_indices": [
+          0,
+          2
+        ],
+        "object_count": 2
+      },
+      {
+        "step": 1056,
+        "object_index": 1,
+        "phase": "placement_result",
+        "height_m": 0.19495517390959888,
+        "object_indices": [
+          0,
+          1,
+          2
+        ],
+        "object_count": 3
+      },
+      {
+        "step": 1231,
+        "object_index": 3,
+        "phase": "placement_result",
+        "height_m": 0.19495531055312137,
+        "object_indices": [
+          0,
+          1,
+          2
+        ],
+        "object_count": 3
+      },
+      {
+        "step": 1366,
+        "object_index": 3,
+        "phase": "placement_result",
+        "height_m": 0.1949554160449984,
+        "object_indices": [
+          0,
+          1,
+          2
+        ],
+        "object_count": 3
+      },
+      {
+        "step": 1509,
+        "object_index": 3,
+        "phase": "placement_result",
+        "height_m": 0.19495552551644063,
+        "object_indices": [
+          0,
+          1,
+          2
+        ],
+        "object_count": 3
+      }
+    ],
+    "gain_vs_archived_analytical_cm": -8.491751388123593,
+    "gain_vs_previous_contact_cm": 0.001498559690617185
+  },
+  {
+    "scene": 78960,
+    "method": "contact_learned",
+    "height_cm": 19.490262250194526,
+    "count": 3,
+    "control_steps": 1750,
+    "park_reached": true,
+    "xyz_cm": 3.24442522684357,
+    "held_xyz_cm": 0.9800421628301536,
+    "occluded_held_xyz_cm": 1.4698543096369596,
+    "held_samples": 127,
+    "visibility": 0.8385714285714285,
+    "held_f1": 0.9652509652509652,
+    "held_brier": 0.005779433064162731,
+    "recovery_events": 3,
+    "failed_grasp_events": 3,
+    "placement_results": [
+      {
+        "step": 383,
+        "object_index": 2,
+        "phase": "placement_result",
+        "height_m": 0.05499147829728333,
+        "object_indices": [
+          2
+        ],
+        "object_count": 1
+      },
+      {
+        "step": 702,
+        "object_index": 0,
+        "phase": "placement_result",
+        "height_m": 0.10998048504026933,
+        "object_indices": [
+          0,
+          2
+        ],
+        "object_count": 2
+      },
+      {
+        "step": 957,
+        "object_index": 1,
+        "phase": "placement_result",
+        "height_m": 0.10998179103810707,
+        "object_indices": [
+          0,
+          2
+        ],
+        "object_count": 2
+      },
+      {
+        "step": 1145,
+        "object_index": 1,
+        "phase": "placement_result",
+        "height_m": 0.10998179201557569,
+        "object_indices": [
+          0,
+          2
+        ],
+        "object_count": 2
+      },
+      {
+        "step": 1349,
+        "object_index": 1,
+        "phase": "placement_result",
+        "height_m": 0.10998179304406988,
+        "object_indices": [
+          0,
+          2
+        ],
+        "object_count": 2
+      },
+      {
+        "step": 1747,
+        "object_index": 3,
+        "phase": "placement_result",
+        "height_m": 0.19490258811279743,
+        "object_indices": [
+          0,
+          2,
+          3
+        ],
+        "object_count": 3
+      }
+    ],
+    "gain_vs_archived_analytical_cm": -8.49704935684262,
+    "gain_vs_previous_contact_cm": -0.003799409028410139
+  },
+  {
+    "scene": 78960,
+    "method": "mode_independent",
+    "height_cm": 27.98773846638686,
+    "count": 4,
+    "control_steps": 1515,
+    "park_reached": true,
+    "xyz_cm": 0.6111205066948333,
+    "held_xyz_cm": 0.893558018487409,
+    "occluded_held_xyz_cm": 1.8455761364347212,
+    "held_samples": 143,
+    "visibility": 0.9653465346534653,
+    "held_f1": 0.9692832764505119,
+    "held_brier": 0.005196490325033665,
+    "recovery_events": 0,
+    "failed_grasp_events": 0,
+    "placement_results": [
+      {
+        "step": 379,
+        "object_index": 2,
+        "phase": "placement_result",
+        "height_m": 0.05499147829730193,
+        "object_indices": [
+          2
+        ],
+        "object_count": 1
+      },
+      {
+        "step": 706,
+        "object_index": 0,
+        "phase": "placement_result",
+        "height_m": 0.1099826823063148,
+        "object_indices": [
+          0,
+          2
+        ],
+        "object_count": 2
+      },
+      {
+        "step": 1066,
+        "object_index": 1,
+        "phase": "placement_result",
+        "height_m": 0.19493899957627486,
+        "object_indices": [
+          0,
+          1,
+          2
+        ],
+        "object_count": 3
+      },
+      {
+        "step": 1512,
+        "object_index": 3,
+        "phase": "placement_result",
+        "height_m": 0.2798772898820996,
+        "object_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "object_count": 4
+      }
+    ],
+    "gain_vs_archived_analytical_cm": 0.0004268593497123163,
+    "gain_vs_previous_contact_cm": 8.493676807163922
+  },
+  {
+    "scene": 78960,
+    "method": "contact_no_action",
+    "height_cm": 0.0,
+    "count": 0,
+    "control_steps": 760,
+    "park_reached": true,
+    "xyz_cm": 19.34189594585592,
+    "held_xyz_cm": 26.3637108116592,
+    "occluded_held_xyz_cm": 26.3637108116592,
+    "held_samples": 34,
+    "visibility": 0.41776315789473684,
+    "held_f1": 0.6071428571428571,
+    "held_brier": 0.051976386457681656,
+    "recovery_events": 2,
+    "failed_grasp_events": 3,
+    "placement_results": [
+      {
+        "step": 259,
+        "object_index": 2,
+        "phase": "placement_result",
+        "height_m": 0.0,
+        "object_indices": [],
+        "object_count": 0
+      },
+      {
+        "step": 575,
+        "object_index": 0,
+        "phase": "placement_result",
+        "height_m": 0.0,
+        "object_indices": [],
+        "object_count": 0
+      },
+      {
+        "step": 756,
+        "object_index": 1,
+        "phase": "placement_result",
+        "height_m": 0.0,
+        "object_indices": [],
+        "object_count": 0
+      }
+    ],
+    "gain_vs_archived_analytical_cm": -27.987311607037146,
+    "gain_vs_previous_contact_cm": -19.494061659222936
+  },
+  {
+    "scene": 71917,
+    "method": "contact_hybrid",
+    "height_cm": 27.987654547308242,
+    "count": 4,
+    "control_steps": 1580,
+    "park_reached": true,
+    "xyz_cm": 0.53757005318141,
+    "held_xyz_cm": 0.8694810103933734,
+    "occluded_held_xyz_cm": 1.2807573186963574,
+    "held_samples": 159,
+    "visibility": 0.9612341772151899,
+    "held_f1": 0.975,
+    "held_brier": 0.004952108021825552,
+    "recovery_events": 0,
+    "failed_grasp_events": 0,
+    "placement_results": [
+      {
+        "step": 384,
+        "object_index": 2,
+        "phase": "placement_result",
+        "height_m": 0.05499147829730767,
+        "object_indices": [
+          2
+        ],
+        "object_count": 1
+      },
+      {
+        "step": 777,
+        "object_index": 1,
+        "phase": "placement_result",
+        "height_m": 0.10998451754041078,
+        "object_indices": [
+          1,
+          2
+        ],
+        "object_count": 2
+      },
+      {
+        "step": 1125,
+        "object_index": 0,
+        "phase": "placement_result",
+        "height_m": 0.1949314897889074,
+        "object_indices": [
+          0,
+          1,
+          2
+        ],
+        "object_count": 3
+      },
+      {
+        "step": 1576,
+        "object_index": 3,
+        "phase": "placement_result",
+        "height_m": 0.2798764057648357,
+        "object_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "object_count": 4
+      }
+    ],
+    "gain_vs_archived_analytical_cm": 0.0019418124441763496,
+    "gain_vs_previous_contact_cm": 8.494421842870956
+  },
+  {
+    "scene": 71917,
+    "method": "contact_learned",
+    "height_cm": 27.984961055692853,
+    "count": 4,
+    "control_steps": 1575,
+    "park_reached": true,
+    "xyz_cm": 0.6058687660607275,
+    "held_xyz_cm": 0.9459770475407228,
+    "occluded_held_xyz_cm": 1.3782353702847614,
+    "held_samples": 158,
+    "visibility": 0.946031746031746,
+    "held_f1": 0.9746835443037974,
+    "held_brier": 0.005209299270063639,
+    "recovery_events": 0,
+    "failed_grasp_events": 0,
+    "placement_results": [
+      {
+        "step": 379,
+        "object_index": 2,
+        "phase": "placement_result",
+        "height_m": 0.054991478297279725,
+        "object_indices": [
+          2
+        ],
+        "object_count": 1
+      },
+      {
+        "step": 752,
+        "object_index": 1,
+        "phase": "placement_result",
+        "height_m": 0.1099835808522315,
+        "object_indices": [
+          1,
+          2
+        ],
+        "object_count": 2
+      },
+      {
+        "step": 1101,
+        "object_index": 0,
+        "phase": "placement_result",
+        "height_m": 0.19488763281116883,
+        "object_indices": [
+          0,
+          1,
+          2
+        ],
+        "object_count": 3
+      },
+      {
+        "step": 1571,
+        "object_index": 3,
+        "phase": "placement_result",
+        "height_m": 0.27984954502960796,
+        "object_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "object_count": 4
+      }
+    ],
+    "gain_vs_archived_analytical_cm": -0.0007516791712127713,
+    "gain_vs_previous_contact_cm": 8.491728351255567
+  },
+  {
+    "scene": 71917,
+    "method": "mode_independent",
+    "height_cm": 5.499147829719996,
+    "count": 1,
+    "control_steps": 1800,
+    "park_reached": true,
+    "xyz_cm": 4.222306805503089,
+    "held_xyz_cm": 0.8590311660247023,
+    "occluded_held_xyz_cm": 1.06154432592705,
+    "held_samples": 160,
+    "visibility": 0.8826388888888889,
+    "held_f1": 0.8895184135977338,
+    "held_brier": 0.02390238642692566,
+    "recovery_events": 2,
+    "failed_grasp_events": 1,
+    "placement_results": [
+      {
+        "step": 379,
+        "object_index": 2,
+        "phase": "placement_result",
+        "height_m": 0.05499147829728078,
+        "object_indices": [
+          2
+        ],
+        "object_count": 1
+      },
+      {
+        "step": 772,
+        "object_index": 1,
+        "phase": "placement_result",
+        "height_m": 0.10998256875665166,
+        "object_indices": [
+          1,
+          2
+        ],
+        "object_count": 2
+      },
+      {
+        "step": 1120,
+        "object_index": 0,
+        "phase": "placement_result",
+        "height_m": 0.19491823301798425,
+        "object_indices": [
+          0,
+          1,
+          2
+        ],
+        "object_count": 3
+      },
+      {
+        "step": 1581,
+        "object_index": 3,
+        "phase": "placement_result",
+        "height_m": 0.0549629148112217,
+        "object_indices": [
+          2
+        ],
+        "object_count": 1
+      },
+      {
+        "step": 1796,
+        "object_index": 1,
+        "phase": "placement_result",
+        "height_m": 0.05499147829722342,
+        "object_indices": [
+          2
+        ],
+        "object_count": 1
+      }
+    ],
+    "gain_vs_archived_analytical_cm": -22.48656490514407,
+    "gain_vs_previous_contact_cm": -13.994084874717291
+  },
+  {
+    "scene": 71917,
+    "method": "contact_no_action",
+    "height_cm": 0.0,
+    "count": 0,
+    "control_steps": 620,
+    "park_reached": true,
+    "xyz_cm": 23.270033158298844,
+    "held_xyz_cm": 21.79516271807354,
+    "occluded_held_xyz_cm": 25.566167220272675,
+    "held_samples": 32,
+    "visibility": 0.4778225806451613,
+    "held_f1": 0.5423728813559322,
+    "held_brier": 0.09113624691963196,
+    "recovery_events": 1,
+    "failed_grasp_events": 2,
+    "placement_results": [
+      {
+        "step": 280,
+        "object_index": 2,
+        "phase": "placement_result",
+        "height_m": 0.0,
+        "object_indices": [],
+        "object_count": 0
+      },
+      {
+        "step": 615,
+        "object_index": 0,
+        "phase": "placement_result",
+        "height_m": 0.0,
+        "object_indices": [],
+        "object_count": 0
+      }
+    ],
+    "gain_vs_archived_analytical_cm": -27.985712734864066,
+    "gain_vs_previous_contact_cm": -19.493232704437286
+  }
+]

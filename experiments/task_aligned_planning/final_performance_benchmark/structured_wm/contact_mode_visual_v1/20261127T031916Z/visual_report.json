@@ -1,0 +1,172 @@
+{
+  "analytical": {
+    "episodes": 24,
+    "xyz_cm": 6.501847253947006,
+    "held_xyz_cm": 6.927589457037468,
+    "scene_macro_held_xyz_cm": 6.918486358710865,
+    "held_prior_xyz_cm": 7.034826787863796,
+    "occluded_held_xyz_cm": 24.592444247370477,
+    "occluded_held_samples": 862,
+    "visibility": 0.7785913066525312,
+    "mode_f1": {
+      "0": 0.9393758312932513,
+      "1": 0.7935234699940582,
+      "2": 0.0011370096645821489
+    },
+    "held_brier": 0.041157715022563934,
+    "held_exit_examples": 119,
+    "held_exit_prevalence": 0.03563941299790356,
+    "held_exit_ap": 0.04045498766368482,
+    "held_exit_brier": 0.21609288454055786,
+    "lift_transport_exit_examples": 4,
+    "lift_transport_test_samples": 2208,
+    "lift_transport_exit_ap": 0.004381725344340077,
+    "lift_transport_exit_brier": 0.20323382318019867,
+    "per_scene_held_xyz_cm": {
+      "82746": 14.689984086011268,
+      "84401": 14.771093572005876,
+      "84674": 0.8124205715378101,
+      "85377": 6.220449767260774,
+      "85990": 4.208561074436916,
+      "86049": 7.781327484764964,
+      "87982": 2.532140964925615,
+      "89127": 4.331913348743687
+    }
+  },
+  "contact_hybrid": {
+    "episodes": 24,
+    "xyz_cm": 1.5876933809074367,
+    "held_xyz_cm": 1.4060552663308323,
+    "scene_macro_held_xyz_cm": 1.4004632464371518,
+    "held_prior_xyz_cm": 1.4251340498855074,
+    "occluded_held_xyz_cm": 5.212143460242729,
+    "occluded_held_samples": 506,
+    "visibility": 0.8127153458786112,
+    "mode_f1": {
+      "0": 0.9878869954482188,
+      "1": 0.9659543109801032,
+      "2": 0.004796163069544364
+    },
+    "held_brier": 0.004835536703467369,
+    "held_exit_examples": 119,
+    "held_exit_prevalence": 0.03563941299790356,
+    "held_exit_ap": 0.7642248888991977,
+    "held_exit_brier": 0.022796044126152992,
+    "lift_transport_exit_examples": 4,
+    "lift_transport_test_samples": 2208,
+    "lift_transport_exit_ap": 1.0,
+    "lift_transport_exit_brier": 0.0015804709400981665,
+    "per_scene_held_xyz_cm": {
+      "82746": 0.8259808389283098,
+      "84401": 1.6047351893391562,
+      "84674": 0.7597461327580757,
+      "85377": 1.7482076056903129,
+      "85990": 1.8963143532303783,
+      "86049": 0.8036407276722715,
+      "87982": 1.5612030073566494,
+      "89127": 2.0038781165220607
+    }
+  },
+  "contact_learned": {
+    "episodes": 24,
+    "xyz_cm": 1.4700617175082111,
+    "held_xyz_cm": 1.5750895521391117,
+    "scene_macro_held_xyz_cm": 1.5684963831789256,
+    "held_prior_xyz_cm": 1.6335994016909414,
+    "occluded_held_xyz_cm": 6.150548896339363,
+    "occluded_held_samples": 509,
+    "visibility": 0.8172541743970315,
+    "mode_f1": {
+      "0": 0.9870754433423504,
+      "1": 0.9555160142348754,
+      "2": 0.00510204081632653
+    },
+    "held_brier": 0.0067168851383030415,
+    "held_exit_examples": 119,
+    "held_exit_prevalence": 0.03563941299790356,
+    "held_exit_ap": 0.7458621541831727,
+    "held_exit_brier": 0.0355105958878994,
+    "lift_transport_exit_examples": 4,
+    "lift_transport_test_samples": 2208,
+    "lift_transport_exit_ap": 1.0,
+    "lift_transport_exit_brier": 0.007046905346214771,
+    "per_scene_held_xyz_cm": {
+      "82746": 0.7941211645927833,
+      "84401": 1.3976675841920978,
+      "84674": 0.7852798108680957,
+      "85377": 3.592471273639509,
+      "85990": 1.802582804174785,
+      "86049": 0.8346933584804834,
+      "87982": 1.4783077661930353,
+      "89127": 1.8628473032906148
+    }
+  },
+  "mode_independent": {
+    "episodes": 24,
+    "xyz_cm": 1.6170186146810333,
+    "held_xyz_cm": 1.7227187326456415,
+    "scene_macro_held_xyz_cm": 1.7319058004200645,
+    "held_prior_xyz_cm": 1.7459547566454812,
+    "occluded_held_xyz_cm": 7.063204235191728,
+    "occluded_held_samples": 526,
+    "visibility": 0.8188112907500663,
+    "mode_f1": {
+      "0": 0.9839013723420299,
+      "1": 0.9509933774834437,
+      "2": 0.0038095238095238095
+    },
+    "held_brier": 0.00802017841488123,
+    "held_exit_examples": 119,
+    "held_exit_prevalence": 0.03563941299790356,
+    "held_exit_ap": 0.5307183218815521,
+    "held_exit_brier": 0.029537800699472427,
+    "lift_transport_exit_examples": 4,
+    "lift_transport_test_samples": 2208,
+    "lift_transport_exit_ap": 0.20716089466089466,
+    "lift_transport_exit_brier": 0.013452066108584404,
+    "per_scene_held_xyz_cm": {
+      "82746": 0.7502294160569519,
+      "84401": 1.5214159163017724,
+      "84674": 0.7400461862823897,
+      "85377": 3.070075902600121,
+      "85990": 1.7988115209939426,
+      "86049": 2.579542491523436,
+      "87982": 1.491590399423031,
+      "89127": 1.903534570178871
+    }
+  },
+  "contact_no_action": {
+    "episodes": 24,
+    "xyz_cm": 1.4307329090100627,
+    "held_xyz_cm": 1.8473081711729176,
+    "scene_macro_held_xyz_cm": 1.8383647033290549,
+    "held_prior_xyz_cm": 1.986204284839537,
+    "occluded_held_xyz_cm": 7.458896698322612,
+    "occluded_held_samples": 539,
+    "visibility": 0.8408759607739199,
+    "mode_f1": {
+      "0": 0.9871065818366083,
+      "1": 0.948242621978348,
+      "2": 0.005847953216374269
+    },
+    "held_brier": 0.008519204333424568,
+    "held_exit_examples": 119,
+    "held_exit_prevalence": 0.03563941299790356,
+    "held_exit_ap": 0.4142980583174347,
+    "held_exit_brier": 0.04735048487782478,
+    "lift_transport_exit_examples": 4,
+    "lift_transport_test_samples": 2208,
+    "lift_transport_exit_ap": 0.03810976129582268,
+    "lift_transport_exit_brier": 0.019872216507792473,
+    "per_scene_held_xyz_cm": {
+      "82746": 1.219173711315239,
+      "84401": 1.435296052293289,
+      "84674": 0.9599014810645876,
+      "85377": 5.961763229037099,
+      "85990": 1.5576424902260653,
+      "86049": 0.8663562284260771,
+      "87982": 1.4344777626597176,
+      "89127": 1.2723066716103637
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "all_pilot_episodes_complete": true,
+  "all_perturbations_exercised": true,
+  "closure_failure_examples": true,
+  "lift_contact_loss_examples": true,
+  "transport_contact_loss_examples": true,
+  "all_command_recurrences_valid": true,
+  "all_counterfactual_prefixes_valid": true,
+  "passed": true
+}

@@ -1,0 +1,33 @@
+{
+  "dataset": "/home/janhavic/projects/cis6280-final-project/experiments/task_aligned_planning/final_performance_benchmark/structured_wm/contact_mode_dataset_v2/20261127T030109Z",
+  "model_source": "/home/janhavic/projects/cis6280-final-project/experiments/task_aligned_planning/final_performance_benchmark/structured_wm/contact_mode_world_model_v1/20261127T031534Z",
+  "visual_source": "/home/janhavic/projects/cis6280-final-project/experiments/task_aligned_planning/final_performance_benchmark/structured_wm/contact_conditioned_wm_v1/20261127T011954Z/run.py",
+  "methods": [
+    "analytical",
+    "contact_hybrid",
+    "contact_learned",
+    "mode_independent",
+    "contact_no_action"
+  ],
+  "validation_scenes": [
+    82746,
+    84401,
+    84674,
+    85377,
+    85990,
+    86049,
+    87982,
+    89127
+  ],
+  "episodes": 24,
+  "matched_pairs": 16,
+  "mode_fusion": 0.7,
+  "xyz_fusion": 0.7,
+  "reacquisition_enabled": false,
+  "future_observation_during_imagination": false,
+  "physical_labels_used_for_metrics_only": true,
+  "recorded_initial_command_used": true,
+  "development_validation": true,
+  "new_training": false,
+  "new_controller_rollouts": false
+}

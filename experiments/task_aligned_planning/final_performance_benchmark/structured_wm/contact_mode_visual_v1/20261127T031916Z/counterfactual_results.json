@@ -1,0 +1,2412 @@
+{
+  "analytical": [
+    {
+      "scene": 82746,
+      "variant": "lift_opening",
+      "horizon": 1,
+      "position_effect_error_cm": 0.7160276087174637,
+      "actual_position_effect_cm": 0.7077972743185303,
+      "predicted_position_effect_cm": 0.008300798945128918,
+      "contact_effect_error": 0.16666666666666666,
+      "initial_visual_xyz_error_cm": 0.5448673505248096
+    },
+    {
+      "scene": 82746,
+      "variant": "lift_opening",
+      "horizon": 4,
+      "position_effect_error_cm": 3.010959693828042,
+      "actual_position_effect_cm": 2.9339829761055447,
+      "predicted_position_effect_cm": 0.07766976207494736,
+      "contact_effect_error": 0.16666666666666666,
+      "initial_visual_xyz_error_cm": 0.5448673505248096
+    },
+    {
+      "scene": 82746,
+      "variant": "lift_opening",
+      "horizon": 8,
+      "position_effect_error_cm": 4.8299377927247855,
+      "actual_position_effect_cm": 4.428698591260821,
+      "predicted_position_effect_cm": 0.4046074151992798,
+      "contact_effect_error": 0.16666666666666666,
+      "initial_visual_xyz_error_cm": 0.5448673505248096
+    },
+    {
+      "scene": 82746,
+      "variant": "suppressed_closure",
+      "horizon": 1,
+      "position_effect_error_cm": 0.0013204865968878014,
+      "actual_position_effect_cm": 0.0013204865968878014,
+      "predicted_position_effect_cm": 0.0,
+      "contact_effect_error": 0.0,
+      "initial_visual_xyz_error_cm": 0.46640765112876265
+    },
+    {
+      "scene": 82746,
+      "variant": "suppressed_closure",
+      "horizon": 4,
+      "position_effect_error_cm": 0.01712680460309127,
+      "actual_position_effect_cm": 0.01712680460309127,
+      "predicted_position_effect_cm": 0.0,
+      "contact_effect_error": 0.0,
+      "initial_visual_xyz_error_cm": 0.46640765112876265
+    },
+    {
+      "scene": 82746,
+      "variant": "suppressed_closure",
+      "horizon": 8,
+      "position_effect_error_cm": 0.12591564632524274,
+      "actual_position_effect_cm": 0.12551240847574993,
+      "predicted_position_effect_cm": 0.0005791157600469887,
+      "contact_effect_error": 0.0,
+      "initial_visual_xyz_error_cm": 0.46640765112876265
+    },
+    {
+      "scene": 84401,
+      "variant": "lowering_perturbation",
+      "horizon": 1,
+      "position_effect_error_cm": 0.5061327982902347,
+      "actual_position_effect_cm": 0.5057012566846145,
+      "predicted_position_effect_cm": 0.0014352803118526936,
+      "contact_effect_error": 0.0,
+      "initial_visual_xyz_error_cm": 10.078865637419037
+    },
+    {
+      "scene": 84401,
+      "variant": "lowering_perturbation",
+      "horizon": 4,
+      "position_effect_error_cm": 0.5969909079650959,
+      "actual_position_effect_cm": 0.5964818814521277,
+      "predicted_position_effect_cm": 0.0016933683073148131,
+      "contact_effect_error": 0.0,
+      "initial_visual_xyz_error_cm": 10.078865637419037
+    },
+    {
+      "scene": 84401,
+      "variant": "lowering_perturbation",
+      "horizon": 8,
+      "position_effect_error_cm": 0.001969300918689188,
+      "actual_position_effect_cm": 0.001966420433277556,
+      "predicted_position_effect_cm": 3.770077910303371e-06,
+      "contact_effect_error": 0.0,
+      "initial_visual_xyz_error_cm": 10.078865637419037
+    },
+    {
+      "scene": 84401,
+      "variant": "transport_opening",
+      "horizon": 1,
+      "position_effect_error_cm": 3.779509099306671,
+      "actual_position_effect_cm": 3.7780913389677333,
+      "predicted_position_effect_cm": 0.0014178454875946045,
+      "contact_effect_error": 0.16666666666666666,
+      "initial_visual_xyz_error_cm": 3.9233042748824936
+    },
+    {
+      "scene": 84401,
+      "variant": "transport_opening",
+      "horizon": 4,
+      "position_effect_error_cm": 4.624241436375839,
+      "actual_position_effect_cm": 4.594983898512854,
+      "predicted_position_effect_cm": 0.0319223515689373,
+      "contact_effect_error": 0.16666666666666666,
+      "initial_visual_xyz_error_cm": 3.9233042748824936
+    },
+    {
+      "scene": 84401,
+      "variant": "transport_opening",
+      "horizon": 8,
+      "position_effect_error_cm": 6.647070790094321,
+      "actual_position_effect_cm": 6.580949974111454,
+      "predicted_position_effect_cm": 0.07472280412912369,
+      "contact_effect_error": 0.16666666666666666,
+      "initial_visual_xyz_error_cm": 3.9233042748824936
+    },
+    {
+      "scene": 84674,
+      "variant": "lowering_perturbation",
+      "horizon": 1,
+      "position_effect_error_cm": 0.002454982558362806,
+      "actual_position_effect_cm": 0.226104716364219,
+      "predicted_position_effect_cm": 0.22476795315742493,
+      "contact_effect_error": 0.0,
+      "initial_visual_xyz_error_cm": 0.3453417721046038
+    },
+    {
+      "scene": 84674,
+      "variant": "lowering_perturbation",
+      "horizon": 4,
+      "position_effect_error_cm": 0.007189601295353723,
+      "actual_position_effect_cm": 0.7174186482081523,
+      "predicted_position_effect_cm": 0.7138041257858276,
+      "contact_effect_error": 0.0,
+      "initial_visual_xyz_error_cm": 0.3453417721046038
+    },
+    {
+      "scene": 84674,
+      "variant": "lowering_perturbation",
+      "horizon": 8,
+      "position_effect_error_cm": 0.0014393428222462072,
+      "actual_position_effect_cm": 0.006878876557874412,
+      "predicted_position_effect_cm": 0.0055539547465741634,
+      "contact_effect_error": 0.0,
+      "initial_visual_xyz_error_cm": 0.3453417721046038
+    },
+    {
+      "scene": 84674,
+      "variant": "suppressed_closure",
+      "horizon": 1,
+      "position_effect_error_cm": 0.0003706780863993406,
+      "actual_position_effect_cm": 0.0003706780863993406,
+      "predicted_position_effect_cm": 0.0,
+      "contact_effect_error": 0.0,
+      "initial_visual_xyz_error_cm": 0.45412324388464187
+    },
+    {
+      "scene": 84674,
+      "variant": "suppressed_closure",
+      "horizon": 4,
+      "position_effect_error_cm": 0.046458508828697176,
+      "actual_position_effect_cm": 0.046458508828697176,
+      "predicted_position_effect_cm": 0.0,
+      "contact_effect_error": 0.0,
+      "initial_visual_xyz_error_cm": 0.45412324388464187
+    },
+    {
+      "scene": 84674,
+      "variant": "suppressed_closure",
+      "horizon": 8,
+      "position_effect_error_cm": 0.11840830380671022,
+      "actual_position_effect_cm": 0.11832049035010511,
+      "predicted_position_effect_cm": 0.00011552848445717245,
+      "contact_effect_error": 0.0,
+      "initial_visual_xyz_error_cm": 0.45412324388464187
+    },
+    {
+      "scene": 85377,
+      "variant": "lowering_perturbation",
+      "horizon": 1,
+      "position_effect_error_cm": 0.04149768000856743,
+      "actual_position_effect_cm": 0.1309836638837135,
+      "predicted_position_effect_cm": 0.09013736248016357,
+      "contact_effect_error": 0.0,
+      "initial_visual_xyz_error_cm": 4.269467917071566
+    },
+    {
+      "scene": 85377,
+      "variant": "lowering_perturbation",
+      "horizon": 4,
+      "position_effect_error_cm": 0.23791325242850772,
+      "actual_position_effect_cm": 0.7474426246498255,
+      "predicted_position_effect_cm": 0.5132418870925903,
+      "contact_effect_error": 0.0,
+      "initial_visual_xyz_error_cm": 4.269467917071566
+    },
+    {
+      "scene": 85377,
+      "variant": "lowering_perturbation",
+      "horizon": 8,
+      "position_effect_error_cm": 0.004265024623764308,
+      "actual_position_effect_cm": 0.01279510764718264,
+      "predicted_position_effect_cm": 0.0087022939696908,
+      "contact_effect_error": 0.0,
+      "initial_visual_xyz_error_cm": 4.269467917071566
+    },
+    {
+      "scene": 85377,
+      "variant": "suppressed_closure",
+      "horizon": 1,
+      "position_effect_error_cm": 0.0028921762250603096,
+      "actual_position_effect_cm": 0.0028921762250603096,
+      "predicted_position_effect_cm": 0.0,
+      "contact_effect_error": 0.0,
+      "initial_visual_xyz_error_cm": 0.5748838580990325
+    },
+    {
+      "scene": 85377,
+      "variant": "suppressed_closure",
+      "horizon": 4,
+      "position_effect_error_cm": 0.044003065516552066,
+      "actual_position_effect_cm": 0.044003065516552066,
+      "predicted_position_effect_cm": 0.0,
+      "contact_effect_error": 0.0,
+      "initial_visual_xyz_error_cm": 0.5748838580990325
+    },
+    {
+      "scene": 85377,
+      "variant": "suppressed_closure",
+      "horizon": 8,
+      "position_effect_error_cm": 0.08598463076165348,
+      "actual_position_effect_cm": 0.08567726641094273,
+      "predicted_position_effect_cm": 0.0003696288331411779,
+      "contact_effect_error": 0.0,
+      "initial_visual_xyz_error_cm": 0.5748838580990325
+    },
+    {
+      "scene": 85990,
+      "variant": "lowering_perturbation",
+      "horizon": 1,
+      "position_effect_error_cm": 0.0028890201076639385,
+      "actual_position_effect_cm": 0.4131505394617773,
+      "predicted_position_effect_cm": 0.4128107726573944,
+      "contact_effect_error": 0.0,
+      "initial_visual_xyz_error_cm": 0.3921440546999123
+    },
+    {
+      "scene": 85990,
+      "variant": "lowering_perturbation",
+      "horizon": 4,
+      "position_effect_error_cm": 0.005108134796857013,
+      "actual_position_effect_cm": 0.6416450897345624,
+      "predicted_position_effect_cm": 0.6404224038124084,
+      "contact_effect_error": 0.0,
+      "initial_visual_xyz_error_cm": 0.3921440546999123
+    },
+    {
+      "scene": 85990,
+      "variant": "lowering_perturbation",
+      "horizon": 8,
+      "position_effect_error_cm": 0.0005210956663986228,
+      "actual_position_effect_cm": 0.0010730336661040805,
+      "predicted_position_effect_cm": 0.0009355812799185514,
+      "contact_effect_error": 0.0,
+      "initial_visual_xyz_error_cm": 0.3921440546999123
+    },
+    {
+      "scene": 85990,
+      "variant": "transport_opening",
+      "horizon": 1,
+      "position_effect_error_cm": 4.176348368520167,
+      "actual_position_effect_cm": 3.9994532230649265,
+      "predicted_position_effect_cm": 0.18687158823013306,
+      "contact_effect_error": 0.16666666666666666,
+      "initial_visual_xyz_error_cm": 0.4558206364578361
+    },
+    {
+      "scene": 85990,
+      "variant": "transport_opening",
+      "horizon": 4,
+      "position_effect_error_cm": 4.581446633123843,
+      "actual_position_effect_cm": 5.219490096848113,
+      "predicted_position_effect_cm": 2.304471015930176,
+      "contact_effect_error": 0.16666666666666666,
+      "initial_visual_xyz_error_cm": 0.4558206364578361
+    },
+    {
+      "scene": 85990,
+      "variant": "transport_opening",
+      "horizon": 8,
+      "position_effect_error_cm": 4.017202474863744,
+      "actual_position_effect_cm": 7.142434830325922,
+      "predicted_position_effect_cm": 4.902945518493652,
+      "contact_effect_error": 0.16666666666666666,
+      "initial_visual_xyz_error_cm": 0.4558206364578361
+    },
+    {
+      "scene": 86049,
+      "variant": "lift_opening",
+      "horizon": 1,
+      "position_effect_error_cm": 0.5879277926997499,
+      "actual_position_effect_cm": 0.5834893396483066,
+      "predicted_position_effect_cm": 0.004967835266143084,
+      "contact_effect_error": 0.16666666666666666,
+      "initial_visual_xyz_error_cm": 0.40661648202998313
+    },
+    {
+      "scene": 86049,
+      "variant": "lift_opening",
+      "horizon": 4,
+      "position_effect_error_cm": 2.7803954114361704,
+      "actual_position_effect_cm": 2.7377397858607893,
+      "predicted_position_effect_cm": 0.05018344894051552,
+      "contact_effect_error": 0.16666666666666666,
+      "initial_visual_xyz_error_cm": 0.40661648202998313
+    },
+    {
+      "scene": 86049,
+      "variant": "lift_opening",
+      "horizon": 8,
+      "position_effect_error_cm": 4.388025847440645,
+      "actual_position_effect_cm": 4.240941189900174,
+      "predicted_position_effect_cm": 0.1807451993227005,
+      "contact_effect_error": 0.16666666666666666,
+      "initial_visual_xyz_error_cm": 0.40661648202998313
+    },
+    {
+      "scene": 86049,
+      "variant": "suppressed_closure",
+      "horizon": 1,
+      "position_effect_error_cm": 0.0,
+      "actual_position_effect_cm": 0.0,
+      "predicted_position_effect_cm": 0.0,
+      "contact_effect_error": 0.0,
+      "initial_visual_xyz_error_cm": 0.4564248960581285
+    },
+    {
+      "scene": 86049,
+      "variant": "suppressed_closure",
+      "horizon": 4,
+      "position_effect_error_cm": 0.11445238781184551,
+      "actual_position_effect_cm": 0.11445238781184551,
+      "predicted_position_effect_cm": 0.0,
+      "contact_effect_error": 0.0,
+      "initial_visual_xyz_error_cm": 0.4564248960581285
+    },
+    {
+      "scene": 86049,
+      "variant": "suppressed_closure",
+      "horizon": 8,
+      "position_effect_error_cm": 2.139150055454803,
+      "actual_position_effect_cm": 2.137883270186234,
+      "predicted_position_effect_cm": 0.0015280229272320867,
+      "contact_effect_error": 0.16666666666666666,
+      "initial_visual_xyz_error_cm": 0.4564248960581285
+    },
+    {
+      "scene": 87982,
+      "variant": "lift_opening",
+      "horizon": 1,
+      "position_effect_error_cm": 0.16340358301049157,
+      "actual_position_effect_cm": 0.16340358301049157,
+      "predicted_position_effect_cm": 0.0,
+      "contact_effect_error": 0.16666666666666666,
+      "initial_visual_xyz_error_cm": 0.444158846921763
+    },
+    {
+      "scene": 87982,
+      "variant": "lift_opening",
+      "horizon": 4,
+      "position_effect_error_cm": 2.4552347665606535,
+      "actual_position_effect_cm": 2.4348979658969956,
+      "predicted_position_effect_cm": 0.021358300000429153,
+      "contact_effect_error": 0.16666666666666666,
+      "initial_visual_xyz_error_cm": 0.444158846921763
+    },
+    {
+      "scene": 87982,
+      "variant": "lift_opening",
+      "horizon": 8,
+      "position_effect_error_cm": 4.175140719840758,
+      "actual_position_effect_cm": 4.1042323287617055,
+      "predicted_position_effect_cm": 0.07491739839315414,
+      "contact_effect_error": 0.16666666666666666,
+      "initial_visual_xyz_error_cm": 0.444158846921763
+    },
+    {
+      "scene": 87982,
+      "variant": "transport_opening",
+      "horizon": 1,
+      "position_effect_error_cm": 4.145927258841861,
+      "actual_position_effect_cm": 3.8516064635652394,
+      "predicted_position_effect_cm": 0.29993996024131775,
+      "contact_effect_error": 0.16666666666666666,
+      "initial_visual_xyz_error_cm": 0.5245387507184012
+    },
+    {
+      "scene": 87982,
+      "variant": "transport_opening",
+      "horizon": 4,
+      "position_effect_error_cm": 4.28397759757591,
+      "actual_position_effect_cm": 4.512562104080075,
+      "predicted_position_effect_cm": 2.358431816101074,
+      "contact_effect_error": 0.16666666666666666,
+      "initial_visual_xyz_error_cm": 0.5245387507184012
+    },
+    {
+      "scene": 87982,
+      "variant": "transport_opening",
+      "horizon": 8,
+      "position_effect_error_cm": 3.6652384645968836,
+      "actual_position_effect_cm": 6.51868333148387,
+      "predicted_position_effect_cm": 5.151371479034424,
+      "contact_effect_error": 0.16666666666666666,
+      "initial_visual_xyz_error_cm": 0.5245387507184012
+    },
+    {
+      "scene": 89127,
+      "variant": "lift_opening",
+      "horizon": 1,
+      "position_effect_error_cm": 0.42225816361823104,
+      "actual_position_effect_cm": 0.4219374048186837,
+      "predicted_position_effect_cm": 0.00033957656705752015,
+      "contact_effect_error": 0.16666666666666666,
+      "initial_visual_xyz_error_cm": 0.42028636191663765
+    },
+    {
+      "scene": 89127,
+      "variant": "lift_opening",
+      "horizon": 4,
+      "position_effect_error_cm": 2.6216647152160912,
+      "actual_position_effect_cm": 2.61068561432073,
+      "predicted_position_effect_cm": 0.011548985727131367,
+      "contact_effect_error": 0.16666666666666666,
+      "initial_visual_xyz_error_cm": 0.42028636191663765
+    },
+    {
+      "scene": 89127,
+      "variant": "lift_opening",
+      "horizon": 8,
+      "position_effect_error_cm": 4.285138910454863,
+      "actual_position_effect_cm": 4.243108838472644,
+      "predicted_position_effect_cm": 0.043314117938280106,
+      "contact_effect_error": 0.16666666666666666,
+      "initial_visual_xyz_error_cm": 0.42028636191663765
+    },
+    {
+      "scene": 89127,
+      "variant": "transport_opening",
+      "horizon": 1,
+      "position_effect_error_cm": 0.04523679735470454,
+      "actual_position_effect_cm": 0.04523679735470454,
+      "predicted_position_effect_cm": 0.0,
+      "contact_effect_error": 0.0,
+      "initial_visual_xyz_error_cm": 3.670022163150935
+    },
+    {
+      "scene": 89127,
+      "variant": "transport_opening",
+      "horizon": 4,
+      "position_effect_error_cm": 3.960041657116147,
+      "actual_position_effect_cm": 3.926696442872777,
+      "predicted_position_effect_cm": 0.05925499275326729,
+      "contact_effect_error": 0.16666666666666666,
+      "initial_visual_xyz_error_cm": 3.670022163150935
+    },
+    {
+      "scene": 89127,
+      "variant": "transport_opening",
+      "horizon": 8,
+      "position_effect_error_cm": 5.615090369426544,
+      "actual_position_effect_cm": 5.585889547837179,
+      "predicted_position_effect_cm": 0.16236041486263275,
+      "contact_effect_error": 0.16666666666666666,
+      "initial_visual_xyz_error_cm": 3.670022163150935
+    }
+  ],
+  "contact_hybrid": [
+    {
+      "scene": 82746,
+      "variant": "lift_opening",
+      "horizon": 1,
+      "position_effect_error_cm": 0.18800450961575485,
+      "actual_position_effect_cm": 0.7077972743185303,
+      "predicted_position_effect_cm": 0.7413805723190308,
+      "contact_effect_error": 0.029955348363728262,
+      "initial_visual_xyz_error_cm": 0.581860977932901
+    },
+    {
+      "scene": 82746,
+      "variant": "lift_opening",
+      "horizon": 4,
+      "position_effect_error_cm": 0.5041705005143161,
+      "actual_position_effect_cm": 2.9339829761055447,
+      "predicted_position_effect_cm": 3.190786361694336,
+      "contact_effect_error": 0.024028270174312638,
+      "initial_visual_xyz_error_cm": 0.581860977932901
+    },
+    {
+      "scene": 82746,
+      "variant": "lift_opening",
+      "horizon": 8,
+      "position_effect_error_cm": 0.7066926970513971,
+      "actual_position_effect_cm": 4.428698591260821,
+      "predicted_position_effect_cm": 4.69087028503418,
+      "contact_effect_error": 0.02341520868988785,
+      "initial_visual_xyz_error_cm": 0.581860977932901
+    },
+    {
+      "scene": 82746,
+      "variant": "suppressed_closure",
+      "horizon": 1,
+      "position_effect_error_cm": 0.007422657438954859,
+      "actual_position_effect_cm": 0.0013204865968878014,
+      "predicted_position_effect_cm": 0.006701079662889242,
+      "contact_effect_error": 1.8772343537420966e-06,
+      "initial_visual_xyz_error_cm": 0.48983329754413607
+    },
+    {
+      "scene": 82746,
+      "variant": "suppressed_closure",
+      "horizon": 4,
+      "position_effect_error_cm": 0.08175511545812024,
+      "actual_position_effect_cm": 0.01712680460309127,
+      "predicted_position_effect_cm": 0.06667640060186386,
+      "contact_effect_error": 9.807952604508803e-05,
+      "initial_visual_xyz_error_cm": 0.48983329754413607
+    },
+    {
+      "scene": 82746,
+      "variant": "suppressed_closure",
+      "horizon": 8,
+      "position_effect_error_cm": 0.8258894743402497,
+      "actual_position_effect_cm": 0.12551240847574993,
+      "predicted_position_effect_cm": 0.9512872695922852,
+      "contact_effect_error": 0.05929768790520029,
+      "initial_visual_xyz_error_cm": 0.48983329754413607
+    },
+    {
+      "scene": 84401,
+      "variant": "lowering_perturbation",
+      "horizon": 1,
+      "position_effect_error_cm": 0.005435897811236982,
+      "actual_position_effect_cm": 0.5057012566846145,
+      "predicted_position_effect_cm": 0.5057861804962158,
+      "contact_effect_error": 0.00011501300832605921,
+      "initial_visual_xyz_error_cm": 0.3015439868983406
+    },
+    {
+      "scene": 84401,
+      "variant": "lowering_perturbation",
+      "horizon": 4,
+      "position_effect_error_cm": 0.008260203255369037,
+      "actual_position_effect_cm": 0.5964818814521277,
+      "predicted_position_effect_cm": 0.5985285639762878,
+      "contact_effect_error": 5.749850606662221e-05,
+      "initial_visual_xyz_error_cm": 0.3015439868983406
+    },
+    {
+      "scene": 84401,
+      "variant": "lowering_perturbation",
+      "horizon": 8,
+      "position_effect_error_cm": 0.009716998466843697,
+      "actual_position_effect_cm": 0.001966420433277556,
+      "predicted_position_effect_cm": 0.01095082238316536,
+      "contact_effect_error": 0.00017840680447989143,
+      "initial_visual_xyz_error_cm": 0.3015439868983406
+    },
+    {
+      "scene": 84401,
+      "variant": "transport_opening",
+      "horizon": 1,
+      "position_effect_error_cm": 3.6574555525811,
+      "actual_position_effect_cm": 3.7780913389677333,
+      "predicted_position_effect_cm": 0.5887115597724915,
+      "contact_effect_error": 0.01321808816404276,
+      "initial_visual_xyz_error_cm": 0.5940143981739288
+    },
+    {
+      "scene": 84401,
+      "variant": "transport_opening",
+      "horizon": 4,
+      "position_effect_error_cm": 3.663545614093037,
+      "actual_position_effect_cm": 4.594983898512854,
+      "predicted_position_effect_cm": 3.215352773666382,
+      "contact_effect_error": 0.0035057036475336645,
+      "initial_visual_xyz_error_cm": 0.5940143981739288
+    },
+    {
+      "scene": 84401,
+      "variant": "transport_opening",
+      "horizon": 8,
+      "position_effect_error_cm": 3.699294306519584,
+      "actual_position_effect_cm": 6.580949974111454,
+      "predicted_position_effect_cm": 5.9745097160339355,
+      "contact_effect_error": 0.004473806880923803,
+      "initial_visual_xyz_error_cm": 0.5940143981739288
+    },
+    {
+      "scene": 84674,
+      "variant": "lowering_perturbation",
+      "horizon": 1,
+      "position_effect_error_cm": 0.007492560258466546,
+      "actual_position_effect_cm": 0.226104716364219,
+      "predicted_position_effect_cm": 0.2230340540409088,
+      "contact_effect_error": 0.00012459435917359465,
+      "initial_visual_xyz_error_cm": 0.3442517399532903
+    },
+    {
+      "scene": 84674,
+      "variant": "lowering_perturbation",
+      "horizon": 4,
+      "position_effect_error_cm": 0.012538041684007416,
+      "actual_position_effect_cm": 0.7174186482081523,
+      "predicted_position_effect_cm": 0.7124072313308716,
+      "contact_effect_error": 0.00015557388057156155,
+      "initial_visual_xyz_error_cm": 0.3442517399532903
+    },
+    {
+      "scene": 84674,
+      "variant": "lowering_perturbation",
+      "horizon": 8,
+      "position_effect_error_cm": 0.007315374450096335,
+      "actual_position_effect_cm": 0.006878876557874412,
+      "predicted_position_effect_cm": 0.009344976395368576,
+      "contact_effect_error": 0.00028801449116144795,
+      "initial_visual_xyz_error_cm": 0.3442517399532903
+    },
+    {
+      "scene": 84674,
+      "variant": "suppressed_closure",
+      "horizon": 1,
+      "position_effect_error_cm": 0.01539277976529934,
+      "actual_position_effect_cm": 0.0003706780863993406,
+      "predicted_position_effect_cm": 0.015220390632748604,
+      "contact_effect_error": 2.5279244558381226e-05,
+      "initial_visual_xyz_error_cm": 0.4534366975257902
+    },
+    {
+      "scene": 84674,
+      "variant": "suppressed_closure",
+      "horizon": 4,
+      "position_effect_error_cm": 0.06636023909033599,
+      "actual_position_effect_cm": 0.046458508828697176,
+      "predicted_position_effect_cm": 0.0380081869661808,
+      "contact_effect_error": 0.000382131557065198,
+      "initial_visual_xyz_error_cm": 0.4534366975257902
+    },
+    {
+      "scene": 84674,
+      "variant": "suppressed_closure",
+      "horizon": 8,
+      "position_effect_error_cm": 1.4138075450884309,
+      "actual_position_effect_cm": 0.11832049035010511,
+      "predicted_position_effect_cm": 1.531437635421753,
+      "contact_effect_error": 0.11607964911187689,
+      "initial_visual_xyz_error_cm": 0.4534366975257902
+    },
+    {
+      "scene": 85377,
+      "variant": "lowering_perturbation",
+      "horizon": 1,
+      "position_effect_error_cm": 0.016698685833541286,
+      "actual_position_effect_cm": 0.1309836638837135,
+      "predicted_position_effect_cm": 0.12013525515794754,
+      "contact_effect_error": 0.0004238422504082943,
+      "initial_visual_xyz_error_cm": 1.320124680254562
+    },
+    {
+      "scene": 85377,
+      "variant": "lowering_perturbation",
+      "horizon": 4,
+      "position_effect_error_cm": 0.06763891010354184,
+      "actual_position_effect_cm": 0.7474426246498255,
+      "predicted_position_effect_cm": 0.6901325583457947,
+      "contact_effect_error": 0.00044404059372027405,
+      "initial_visual_xyz_error_cm": 1.320124680254562
+    },
+    {
+      "scene": 85377,
+      "variant": "lowering_perturbation",
+      "horizon": 8,
+      "position_effect_error_cm": 0.02538862956013466,
+      "actual_position_effect_cm": 0.01279510764718264,
+      "predicted_position_effect_cm": 0.015251120552420616,
+      "contact_effect_error": 0.0006826817910526491,
+      "initial_visual_xyz_error_cm": 1.320124680254562
+    },
+    {
+      "scene": 85377,
+      "variant": "suppressed_closure",
+      "horizon": 1,
+      "position_effect_error_cm": 0.00985738547363462,
+      "actual_position_effect_cm": 0.0028921762250603096,
+      "predicted_position_effect_cm": 0.007239843253046274,
+      "contact_effect_error": 2.1731387581288195e-06,
+      "initial_visual_xyz_error_cm": 0.5884370566518623
+    },
+    {
+      "scene": 85377,
+      "variant": "suppressed_closure",
+      "horizon": 4,
+      "position_effect_error_cm": 0.08525834624615182,
+      "actual_position_effect_cm": 0.044003065516552066,
+      "predicted_position_effect_cm": 0.04563990980386734,
+      "contact_effect_error": 2.2452196693241906e-05,
+      "initial_visual_xyz_error_cm": 0.5884370566518623
+    },
+    {
+      "scene": 85377,
+      "variant": "suppressed_closure",
+      "horizon": 8,
+      "position_effect_error_cm": 1.5219438558365253,
+      "actual_position_effect_cm": 0.08567726641094273,
+      "predicted_position_effect_cm": 1.6074020862579346,
+      "contact_effect_error": 0.17054028999215612,
+      "initial_visual_xyz_error_cm": 0.5884370566518623
+    },
+    {
+      "scene": 85990,
+      "variant": "lowering_perturbation",
+      "horizon": 1,
+      "position_effect_error_cm": 0.008085099057025298,
+      "actual_position_effect_cm": 0.4131505394617773,
+      "predicted_position_effect_cm": 0.4125179648399353,
+      "contact_effect_error": 0.00013818888449653363,
+      "initial_visual_xyz_error_cm": 0.3922446643292222
+    },
+    {
+      "scene": 85990,
+      "variant": "lowering_perturbation",
+      "horizon": 4,
+      "position_effect_error_cm": 0.015142781666047309,
+      "actual_position_effect_cm": 0.6416450897345624,
+      "predicted_position_effect_cm": 0.639029324054718,
+      "contact_effect_error": 9.444186010417373e-05,
+      "initial_visual_xyz_error_cm": 0.3922446643292222
+    },
+    {
+      "scene": 85990,
+      "variant": "lowering_perturbation",
+      "horizon": 8,
+      "position_effect_error_cm": 0.011806104462226425,
+      "actual_position_effect_cm": 0.0010730336661040805,
+      "predicted_position_effect_cm": 0.011572432704269886,
+      "contact_effect_error": 0.0003997380881628487,
+      "initial_visual_xyz_error_cm": 0.3922446643292222
+    },
+    {
+      "scene": 85990,
+      "variant": "transport_opening",
+      "horizon": 1,
+      "position_effect_error_cm": 3.9297564857647744,
+      "actual_position_effect_cm": 3.9994532230649265,
+      "predicted_position_effect_cm": 0.974949061870575,
+      "contact_effect_error": 0.0050667941104620695,
+      "initial_visual_xyz_error_cm": 0.4224919400800345
+    },
+    {
+      "scene": 85990,
+      "variant": "transport_opening",
+      "horizon": 4,
+      "position_effect_error_cm": 3.91736721488365,
+      "actual_position_effect_cm": 5.219490096848113,
+      "predicted_position_effect_cm": 3.612663984298706,
+      "contact_effect_error": 0.004199419470144979,
+      "initial_visual_xyz_error_cm": 0.4224919400800345
+    },
+    {
+      "scene": 85990,
+      "variant": "transport_opening",
+      "horizon": 8,
+      "position_effect_error_cm": 3.919802920599468,
+      "actual_position_effect_cm": 7.142434830325922,
+      "predicted_position_effect_cm": 6.2502264976501465,
+      "contact_effect_error": 0.0064421675739746815,
+      "initial_visual_xyz_error_cm": 0.4224919400800345
+    },
+    {
+      "scene": 86049,
+      "variant": "lift_opening",
+      "horizon": 1,
+      "position_effect_error_cm": 0.37047198110060325,
+      "actual_position_effect_cm": 0.5834893396483066,
+      "predicted_position_effect_cm": 0.6854695081710815,
+      "contact_effect_error": 0.026609868141046416,
+      "initial_visual_xyz_error_cm": 0.4138863661420331
+    },
+    {
+      "scene": 86049,
+      "variant": "lift_opening",
+      "horizon": 4,
+      "position_effect_error_cm": 0.39260328336417855,
+      "actual_position_effect_cm": 2.7377397858607893,
+      "predicted_position_effect_cm": 2.7497897148132324,
+      "contact_effect_error": 0.017306282968396165,
+      "initial_visual_xyz_error_cm": 0.4138863661420331
+    },
+    {
+      "scene": 86049,
+      "variant": "lift_opening",
+      "horizon": 8,
+      "position_effect_error_cm": 0.4718789655951515,
+      "actual_position_effect_cm": 4.240941189900174,
+      "predicted_position_effect_cm": 4.169191837310791,
+      "contact_effect_error": 0.017200944571110693,
+      "initial_visual_xyz_error_cm": 0.4138863661420331
+    },
+    {
+      "scene": 86049,
+      "variant": "suppressed_closure",
+      "horizon": 1,
+      "position_effect_error_cm": 0.01907560951228487,
+      "actual_position_effect_cm": 0.0,
+      "predicted_position_effect_cm": 0.019075609743595123,
+      "contact_effect_error": 3.488724663232764e-05,
+      "initial_visual_xyz_error_cm": 0.45241130280258385
+    },
+    {
+      "scene": 86049,
+      "variant": "suppressed_closure",
+      "horizon": 4,
+      "position_effect_error_cm": 0.15543185464066073,
+      "actual_position_effect_cm": 0.11445238781184551,
+      "predicted_position_effect_cm": 0.1274421215057373,
+      "contact_effect_error": 8.931942951069989e-05,
+      "initial_visual_xyz_error_cm": 0.45241130280258385
+    },
+    {
+      "scene": 86049,
+      "variant": "suppressed_closure",
+      "horizon": 8,
+      "position_effect_error_cm": 0.8409457989671418,
+      "actual_position_effect_cm": 2.137883270186234,
+      "predicted_position_effect_cm": 1.9705435037612915,
+      "contact_effect_error": 0.014800173506349287,
+      "initial_visual_xyz_error_cm": 0.45241130280258385
+    },
+    {
+      "scene": 87982,
+      "variant": "lift_opening",
+      "horizon": 1,
+      "position_effect_error_cm": 0.2474934183989041,
+      "actual_position_effect_cm": 0.16340358301049157,
+      "predicted_position_effect_cm": 0.17642436921596527,
+      "contact_effect_error": 0.20543038798496127,
+      "initial_visual_xyz_error_cm": 0.4744536149259199
+    },
+    {
+      "scene": 87982,
+      "variant": "lift_opening",
+      "horizon": 4,
+      "position_effect_error_cm": 0.38501344535460846,
+      "actual_position_effect_cm": 2.4348979658969956,
+      "predicted_position_effect_cm": 2.4871091842651367,
+      "contact_effect_error": 0.0020327440282320217,
+      "initial_visual_xyz_error_cm": 0.4744536149259199
+    },
+    {
+      "scene": 87982,
+      "variant": "lift_opening",
+      "horizon": 8,
+      "position_effect_error_cm": 0.4484313981812895,
+      "actual_position_effect_cm": 4.1042323287617055,
+      "predicted_position_effect_cm": 4.087704658508301,
+      "contact_effect_error": 0.0030118362959304554,
+      "initial_visual_xyz_error_cm": 0.4744536149259199
+    },
+    {
+      "scene": 87982,
+      "variant": "transport_opening",
+      "horizon": 1,
+      "position_effect_error_cm": 4.041917656434319,
+      "actual_position_effect_cm": 3.8516064635652394,
+      "predicted_position_effect_cm": 0.9153079986572266,
+      "contact_effect_error": 0.009139535463570306,
+      "initial_visual_xyz_error_cm": 0.5208752551511774
+    },
+    {
+      "scene": 87982,
+      "variant": "transport_opening",
+      "horizon": 4,
+      "position_effect_error_cm": 4.028043513426713,
+      "actual_position_effect_cm": 4.512562104080075,
+      "predicted_position_effect_cm": 3.502631187438965,
+      "contact_effect_error": 0.0028064840101554487,
+      "initial_visual_xyz_error_cm": 0.5208752551511774
+    },
+    {
+      "scene": 87982,
+      "variant": "transport_opening",
+      "horizon": 8,
+      "position_effect_error_cm": 4.033781779849422,
+      "actual_position_effect_cm": 6.51868333148387,
+      "predicted_position_effect_cm": 6.212080001831055,
+      "contact_effect_error": 0.003419303170630883,
+      "initial_visual_xyz_error_cm": 0.5208752551511774
+    },
+    {
+      "scene": 89127,
+      "variant": "lift_opening",
+      "horizon": 1,
+      "position_effect_error_cm": 1.1660281642283288,
+      "actual_position_effect_cm": 0.4219374048186837,
+      "predicted_position_effect_cm": 1.5012876987457275,
+      "contact_effect_error": 0.20476772527520856,
+      "initial_visual_xyz_error_cm": 0.4420921484964478
+    },
+    {
+      "scene": 89127,
+      "variant": "lift_opening",
+      "horizon": 4,
+      "position_effect_error_cm": 1.4815299688716466,
+      "actual_position_effect_cm": 2.61068561432073,
+      "predicted_position_effect_cm": 4.008559226989746,
+      "contact_effect_error": 0.0289078290394779,
+      "initial_visual_xyz_error_cm": 0.4420921484964478
+    },
+    {
+      "scene": 89127,
+      "variant": "lift_opening",
+      "horizon": 8,
+      "position_effect_error_cm": 1.462990659753248,
+      "actual_position_effect_cm": 4.243108838472644,
+      "predicted_position_effect_cm": 5.451104640960693,
+      "contact_effect_error": 0.02163395508371953,
+      "initial_visual_xyz_error_cm": 0.4420921484964478
+    },
+    {
+      "scene": 89127,
+      "variant": "transport_opening",
+      "horizon": 1,
+      "position_effect_error_cm": 0.17053270428780146,
+      "actual_position_effect_cm": 0.04523679735470454,
+      "predicted_position_effect_cm": 0.14912183582782745,
+      "contact_effect_error": 0.010368777058223108,
+      "initial_visual_xyz_error_cm": 0.7220766351849487
+    },
+    {
+      "scene": 89127,
+      "variant": "transport_opening",
+      "horizon": 4,
+      "position_effect_error_cm": 3.9676128395336643,
+      "actual_position_effect_cm": 3.926696442872777,
+      "predicted_position_effect_cm": 2.603548526763916,
+      "contact_effect_error": 0.006839096464924903,
+      "initial_visual_xyz_error_cm": 0.7220766351849487
+    },
+    {
+      "scene": 89127,
+      "variant": "transport_opening",
+      "horizon": 8,
+      "position_effect_error_cm": 3.9669337227141823,
+      "actual_position_effect_cm": 5.585889547837179,
+      "predicted_position_effect_cm": 5.532879829406738,
+      "contact_effect_error": 0.007442215146511444,
+      "initial_visual_xyz_error_cm": 0.7220766351849487
+    }
+  ],
+  "contact_learned": [
+    {
+      "scene": 82746,
+      "variant": "lift_opening",
+      "horizon": 1,
+      "position_effect_error_cm": 0.22845489400741426,
+      "actual_position_effect_cm": 0.7077972743185303,
+      "predicted_position_effect_cm": 0.6622498631477356,
+      "contact_effect_error": 0.028265185101190582,
+      "initial_visual_xyz_error_cm": 0.5711189845417908
+    },
+    {
+      "scene": 82746,
+      "variant": "lift_opening",
+      "horizon": 4,
+      "position_effect_error_cm": 0.3083736054909165,
+      "actual_position_effect_cm": 2.9339829761055447,
+      "predicted_position_effect_cm": 3.0102202892303467,
+      "contact_effect_error": 0.016097234414094903,
+      "initial_visual_xyz_error_cm": 0.5711189845417908
+    },
+    {
+      "scene": 82746,
+      "variant": "lift_opening",
+      "horizon": 8,
+      "position_effect_error_cm": 0.44606458482788136,
+      "actual_position_effect_cm": 4.428698591260821,
+      "predicted_position_effect_cm": 4.440898418426514,
+      "contact_effect_error": 0.013182070371840382,
+      "initial_visual_xyz_error_cm": 0.5711189845417908
+    },
+    {
+      "scene": 82746,
+      "variant": "suppressed_closure",
+      "horizon": 1,
+      "position_effect_error_cm": 0.009755705034960491,
+      "actual_position_effect_cm": 0.0013204865968878014,
+      "predicted_position_effect_cm": 0.00907820463180542,
+      "contact_effect_error": 3.6050237213203218e-06,
+      "initial_visual_xyz_error_cm": 0.47194663378858237
+    },
+    {
+      "scene": 82746,
+      "variant": "suppressed_closure",
+      "horizon": 4,
+      "position_effect_error_cm": 0.05209649113656671,
+      "actual_position_effect_cm": 0.01712680460309127,
+      "predicted_position_effect_cm": 0.038047514855861664,
+      "contact_effect_error": 5.820772927715249e-05,
+      "initial_visual_xyz_error_cm": 0.47194663378858237
+    },
+    {
+      "scene": 82746,
+      "variant": "suppressed_closure",
+      "horizon": 8,
+      "position_effect_error_cm": 0.926963548417077,
+      "actual_position_effect_cm": 0.12551240847574993,
+      "predicted_position_effect_cm": 1.051813006401062,
+      "contact_effect_error": 0.05895558584476627,
+      "initial_visual_xyz_error_cm": 0.47194663378858237
+    },
+    {
+      "scene": 84401,
+      "variant": "lowering_perturbation",
+      "horizon": 1,
+      "position_effect_error_cm": 0.11338431202299407,
+      "actual_position_effect_cm": 0.5057012566846145,
+      "predicted_position_effect_cm": 0.4954289197921753,
+      "contact_effect_error": 0.00018086603085976094,
+      "initial_visual_xyz_error_cm": 0.31293239249881477
+    },
+    {
+      "scene": 84401,
+      "variant": "lowering_perturbation",
+      "horizon": 4,
+      "position_effect_error_cm": 0.1967340377652096,
+      "actual_position_effect_cm": 0.5964818814521277,
+      "predicted_position_effect_cm": 0.5449551343917847,
+      "contact_effect_error": 0.0001045200497173937,
+      "initial_visual_xyz_error_cm": 0.31293239249881477
+    },
+    {
+      "scene": 84401,
+      "variant": "lowering_perturbation",
+      "horizon": 8,
+      "position_effect_error_cm": 0.21862064506504736,
+      "actual_position_effect_cm": 0.001966420433277556,
+      "predicted_position_effect_cm": 0.21737411618232727,
+      "contact_effect_error": 4.869161481716825e-05,
+      "initial_visual_xyz_error_cm": 0.31293239249881477
+    },
+    {
+      "scene": 84401,
+      "variant": "transport_opening",
+      "horizon": 1,
+      "position_effect_error_cm": 3.5468787313448282,
+      "actual_position_effect_cm": 3.7780913389677333,
+      "predicted_position_effect_cm": 0.6313467621803284,
+      "contact_effect_error": 0.0168315296232322,
+      "initial_visual_xyz_error_cm": 0.5879316233858545
+    },
+    {
+      "scene": 84401,
+      "variant": "transport_opening",
+      "horizon": 4,
+      "position_effect_error_cm": 3.538144575391512,
+      "actual_position_effect_cm": 4.594983898512854,
+      "predicted_position_effect_cm": 3.203798532485962,
+      "contact_effect_error": 0.002835241642969777,
+      "initial_visual_xyz_error_cm": 0.5879316233858545
+    },
+    {
+      "scene": 84401,
+      "variant": "transport_opening",
+      "horizon": 8,
+      "position_effect_error_cm": 3.575478161590351,
+      "actual_position_effect_cm": 6.580949974111454,
+      "predicted_position_effect_cm": 5.999448299407959,
+      "contact_effect_error": 0.003239619787564152,
+      "initial_visual_xyz_error_cm": 0.5879316233858545
+    },
+    {
+      "scene": 84674,
+      "variant": "lowering_perturbation",
+      "horizon": 1,
+      "position_effect_error_cm": 0.0426859723614797,
+      "actual_position_effect_cm": 0.226104716364219,
+      "predicted_position_effect_cm": 0.23033083975315094,
+      "contact_effect_error": 7.964718194367985e-05,
+      "initial_visual_xyz_error_cm": 0.3618623859097677
+    },
+    {
+      "scene": 84674,
+      "variant": "lowering_perturbation",
+      "horizon": 4,
+      "position_effect_error_cm": 0.13537426724467205,
+      "actual_position_effect_cm": 0.7174186482081523,
+      "predicted_position_effect_cm": 0.6076812148094177,
+      "contact_effect_error": 0.0001922514165926259,
+      "initial_visual_xyz_error_cm": 0.3618623859097677
+    },
+    {
+      "scene": 84674,
+      "variant": "lowering_perturbation",
+      "horizon": 8,
+      "position_effect_error_cm": 0.3869314977335569,
+      "actual_position_effect_cm": 0.006878876557874412,
+      "predicted_position_effect_cm": 0.38092923164367676,
+      "contact_effect_error": 0.00016268373898734959,
+      "initial_visual_xyz_error_cm": 0.3618623859097677
+    },
+    {
+      "scene": 84674,
+      "variant": "suppressed_closure",
+      "horizon": 1,
+      "position_effect_error_cm": 0.007983927886248136,
+      "actual_position_effect_cm": 0.0003706780863993406,
+      "predicted_position_effect_cm": 0.008028826676309109,
+      "contact_effect_error": 1.2543662705866154e-05,
+      "initial_visual_xyz_error_cm": 0.4537530565560754
+    },
+    {
+      "scene": 84674,
+      "variant": "suppressed_closure",
+      "horizon": 4,
+      "position_effect_error_cm": 0.07944605650738214,
+      "actual_position_effect_cm": 0.046458508828697176,
+      "predicted_position_effect_cm": 0.07939993590116501,
+      "contact_effect_error": 8.94439875385918e-05,
+      "initial_visual_xyz_error_cm": 0.4537530565560754
+    },
+    {
+      "scene": 84674,
+      "variant": "suppressed_closure",
+      "horizon": 8,
+      "position_effect_error_cm": 1.0059255606869548,
+      "actual_position_effect_cm": 0.11832049035010511,
+      "predicted_position_effect_cm": 1.1240510940551758,
+      "contact_effect_error": 0.04693826286772188,
+      "initial_visual_xyz_error_cm": 0.4537530565560754
+    },
+    {
+      "scene": 85377,
+      "variant": "lowering_perturbation",
+      "horizon": 1,
+      "position_effect_error_cm": 0.05237400839606031,
+      "actual_position_effect_cm": 0.1309836638837135,
+      "predicted_position_effect_cm": 0.09863419830799103,
+      "contact_effect_error": 0.00037549501212197356,
+      "initial_visual_xyz_error_cm": 0.7649490739088012
+    },
+    {
+      "scene": 85377,
+      "variant": "lowering_perturbation",
+      "horizon": 4,
+      "position_effect_error_cm": 0.19081333550648147,
+      "actual_position_effect_cm": 0.7474426246498255,
+      "predicted_position_effect_cm": 0.6968992948532104,
+      "contact_effect_error": 0.0005870761215192033,
+      "initial_visual_xyz_error_cm": 0.7649490739088012
+    },
+    {
+      "scene": 85377,
+      "variant": "lowering_perturbation",
+      "horizon": 8,
+      "position_effect_error_cm": 0.2505485553825628,
+      "actual_position_effect_cm": 0.01279510764718264,
+      "predicted_position_effect_cm": 0.23796528577804565,
+      "contact_effect_error": 0.000552597325319463,
+      "initial_visual_xyz_error_cm": 0.7649490739088012
+    },
+    {
+      "scene": 85377,
+      "variant": "suppressed_closure",
+      "horizon": 1,
+      "position_effect_error_cm": 0.017097760974029316,
+      "actual_position_effect_cm": 0.0028921762250603096,
+      "predicted_position_effect_cm": 0.015479626134037971,
+      "contact_effect_error": 3.994998375371021e-06,
+      "initial_visual_xyz_error_cm": 0.5838687402595567
+    },
+    {
+      "scene": 85377,
+      "variant": "suppressed_closure",
+      "horizon": 4,
+      "position_effect_error_cm": 0.06903346646363787,
+      "actual_position_effect_cm": 0.044003065516552066,
+      "predicted_position_effect_cm": 0.034779712557792664,
+      "contact_effect_error": 9.406996165732076e-06,
+      "initial_visual_xyz_error_cm": 0.5838687402595567
+    },
+    {
+      "scene": 85377,
+      "variant": "suppressed_closure",
+      "horizon": 8,
+      "position_effect_error_cm": 1.0402377433030416,
+      "actual_position_effect_cm": 0.08567726641094273,
+      "predicted_position_effect_cm": 1.1258347034454346,
+      "contact_effect_error": 0.10848378569062334,
+      "initial_visual_xyz_error_cm": 0.5838687402595567
+    },
+    {
+      "scene": 85990,
+      "variant": "lowering_perturbation",
+      "horizon": 1,
+      "position_effect_error_cm": 0.07636451732105981,
+      "actual_position_effect_cm": 0.4131505394617773,
+      "predicted_position_effect_cm": 0.359221488237381,
+      "contact_effect_error": 0.00010991328599629924,
+      "initial_visual_xyz_error_cm": 0.4016510124814788
+    },
+    {
+      "scene": 85990,
+      "variant": "lowering_perturbation",
+      "horizon": 4,
+      "position_effect_error_cm": 0.23690579198702091,
+      "actual_position_effect_cm": 0.6416450897345624,
+      "predicted_position_effect_cm": 0.48525699973106384,
+      "contact_effect_error": 3.3169693172870517e-05,
+      "initial_visual_xyz_error_cm": 0.4016510124814788
+    },
+    {
+      "scene": 85990,
+      "variant": "lowering_perturbation",
+      "horizon": 8,
+      "position_effect_error_cm": 0.41478817705045345,
+      "actual_position_effect_cm": 0.0010730336661040805,
+      "predicted_position_effect_cm": 0.41383546590805054,
+      "contact_effect_error": 4.927003950191041e-05,
+      "initial_visual_xyz_error_cm": 0.4016510124814788
+    },
+    {
+      "scene": 85990,
+      "variant": "transport_opening",
+      "horizon": 1,
+      "position_effect_error_cm": 3.9265278043398992,
+      "actual_position_effect_cm": 3.9994532230649265,
+      "predicted_position_effect_cm": 1.0133095979690552,
+      "contact_effect_error": 0.006570810384194677,
+      "initial_visual_xyz_error_cm": 0.458550313393492
+    },
+    {
+      "scene": 85990,
+      "variant": "transport_opening",
+      "horizon": 4,
+      "position_effect_error_cm": 3.882468418943793,
+      "actual_position_effect_cm": 5.219490096848113,
+      "predicted_position_effect_cm": 3.6123170852661133,
+      "contact_effect_error": 0.009819178916738261,
+      "initial_visual_xyz_error_cm": 0.458550313393492
+    },
+    {
+      "scene": 85990,
+      "variant": "transport_opening",
+      "horizon": 8,
+      "position_effect_error_cm": 3.892597289264449,
+      "actual_position_effect_cm": 7.142434830325922,
+      "predicted_position_effect_cm": 6.167511463165283,
+      "contact_effect_error": 0.012299367025813504,
+      "initial_visual_xyz_error_cm": 0.458550313393492
+    },
+    {
+      "scene": 86049,
+      "variant": "lift_opening",
+      "horizon": 1,
+      "position_effect_error_cm": 0.44541536360834183,
+      "actual_position_effect_cm": 0.5834893396483066,
+      "predicted_position_effect_cm": 0.5878430604934692,
+      "contact_effect_error": 0.043497400086683534,
+      "initial_visual_xyz_error_cm": 0.41307058366189775
+    },
+    {
+      "scene": 86049,
+      "variant": "lift_opening",
+      "horizon": 4,
+      "position_effect_error_cm": 0.4119561029115651,
+      "actual_position_effect_cm": 2.7377397858607893,
+      "predicted_position_effect_cm": 2.728950262069702,
+      "contact_effect_error": 0.007054301451717038,
+      "initial_visual_xyz_error_cm": 0.41307058366189775
+    },
+    {
+      "scene": 86049,
+      "variant": "lift_opening",
+      "horizon": 8,
+      "position_effect_error_cm": 0.5005025344538376,
+      "actual_position_effect_cm": 4.240941189900174,
+      "predicted_position_effect_cm": 4.237964153289795,
+      "contact_effect_error": 0.006042765331888707,
+      "initial_visual_xyz_error_cm": 0.41307058366189775
+    },
+    {
+      "scene": 86049,
+      "variant": "suppressed_closure",
+      "horizon": 1,
+      "position_effect_error_cm": 0.017477352198497963,
+      "actual_position_effect_cm": 0.0,
+      "predicted_position_effect_cm": 0.017477352172136307,
+      "contact_effect_error": 3.6863796594843734e-05,
+      "initial_visual_xyz_error_cm": 0.4553845077459168
+    },
+    {
+      "scene": 86049,
+      "variant": "suppressed_closure",
+      "horizon": 4,
+      "position_effect_error_cm": 0.14725211586695833,
+      "actual_position_effect_cm": 0.11445238781184551,
+      "predicted_position_effect_cm": 0.11893777549266815,
+      "contact_effect_error": 0.00011590560416152584,
+      "initial_visual_xyz_error_cm": 0.4553845077459168
+    },
+    {
+      "scene": 86049,
+      "variant": "suppressed_closure",
+      "horizon": 8,
+      "position_effect_error_cm": 0.7891091498915158,
+      "actual_position_effect_cm": 2.137883270186234,
+      "predicted_position_effect_cm": 1.9707024097442627,
+      "contact_effect_error": 0.008226897831264068,
+      "initial_visual_xyz_error_cm": 0.4553845077459168
+    },
+    {
+      "scene": 87982,
+      "variant": "lift_opening",
+      "horizon": 1,
+      "position_effect_error_cm": 0.24040254923956747,
+      "actual_position_effect_cm": 0.16340358301049157,
+      "predicted_position_effect_cm": 0.21075643599033356,
+      "contact_effect_error": 0.2247054313775152,
+      "initial_visual_xyz_error_cm": 0.4677573648869697
+    },
+    {
+      "scene": 87982,
+      "variant": "lift_opening",
+      "horizon": 4,
+      "position_effect_error_cm": 0.43765067584531203,
+      "actual_position_effect_cm": 2.4348979658969956,
+      "predicted_position_effect_cm": 2.5575144290924072,
+      "contact_effect_error": 0.0013567537227269593,
+      "initial_visual_xyz_error_cm": 0.4677573648869697
+    },
+    {
+      "scene": 87982,
+      "variant": "lift_opening",
+      "horizon": 8,
+      "position_effect_error_cm": 0.43012015792451513,
+      "actual_position_effect_cm": 4.1042323287617055,
+      "predicted_position_effect_cm": 4.196348667144775,
+      "contact_effect_error": 0.0021383698701053313,
+      "initial_visual_xyz_error_cm": 0.4677573648869697
+    },
+    {
+      "scene": 87982,
+      "variant": "transport_opening",
+      "horizon": 1,
+      "position_effect_error_cm": 4.00033075872172,
+      "actual_position_effect_cm": 3.8516064635652394,
+      "predicted_position_effect_cm": 0.8753753304481506,
+      "contact_effect_error": 0.007137253376034399,
+      "initial_visual_xyz_error_cm": 0.5471425120451625
+    },
+    {
+      "scene": 87982,
+      "variant": "transport_opening",
+      "horizon": 4,
+      "position_effect_error_cm": 3.934895230803597,
+      "actual_position_effect_cm": 4.512562104080075,
+      "predicted_position_effect_cm": 3.3495285511016846,
+      "contact_effect_error": 0.002174317435977476,
+      "initial_visual_xyz_error_cm": 0.5471425120451625
+    },
+    {
+      "scene": 87982,
+      "variant": "transport_opening",
+      "horizon": 8,
+      "position_effect_error_cm": 3.915057236675406,
+      "actual_position_effect_cm": 6.51868333148387,
+      "predicted_position_effect_cm": 5.979945659637451,
+      "contact_effect_error": 0.002928927408599217,
+      "initial_visual_xyz_error_cm": 0.5471425120451625
+    },
+    {
+      "scene": 89127,
+      "variant": "lift_opening",
+      "horizon": 1,
+      "position_effect_error_cm": 1.935818232974469,
+      "actual_position_effect_cm": 0.4219374048186837,
+      "predicted_position_effect_cm": 2.2731664180755615,
+      "contact_effect_error": 0.24888975576808056,
+      "initial_visual_xyz_error_cm": 0.4286220604249924
+    },
+    {
+      "scene": 89127,
+      "variant": "lift_opening",
+      "horizon": 4,
+      "position_effect_error_cm": 1.9757037047145543,
+      "actual_position_effect_cm": 2.61068561432073,
+      "predicted_position_effect_cm": 4.516180038452148,
+      "contact_effect_error": 0.0011680900367233942,
+      "initial_visual_xyz_error_cm": 0.4286220604249924
+    },
+    {
+      "scene": 89127,
+      "variant": "lift_opening",
+      "horizon": 8,
+      "position_effect_error_cm": 1.8017128481413303,
+      "actual_position_effect_cm": 4.243108838472644,
+      "predicted_position_effect_cm": 5.818299770355225,
+      "contact_effect_error": 0.0015446503504487434,
+      "initial_visual_xyz_error_cm": 0.4286220604249924
+    },
+    {
+      "scene": 89127,
+      "variant": "transport_opening",
+      "horizon": 1,
+      "position_effect_error_cm": 0.2518182596282672,
+      "actual_position_effect_cm": 0.04523679735470454,
+      "predicted_position_effect_cm": 0.23399649560451508,
+      "contact_effect_error": 0.019791177112589747,
+      "initial_visual_xyz_error_cm": 0.7083671140861654
+    },
+    {
+      "scene": 89127,
+      "variant": "transport_opening",
+      "horizon": 4,
+      "position_effect_error_cm": 3.9342454239916087,
+      "actual_position_effect_cm": 3.926696442872777,
+      "predicted_position_effect_cm": 2.650322198867798,
+      "contact_effect_error": 0.0025669649027501387,
+      "initial_visual_xyz_error_cm": 0.7083671140861654
+    },
+    {
+      "scene": 89127,
+      "variant": "transport_opening",
+      "horizon": 8,
+      "position_effect_error_cm": 3.958927106641261,
+      "actual_position_effect_cm": 5.585889547837179,
+      "predicted_position_effect_cm": 5.618100643157959,
+      "contact_effect_error": 0.0033400544395287093,
+      "initial_visual_xyz_error_cm": 0.7083671140861654
+    }
+  ],
+  "mode_independent": [
+    {
+      "scene": 82746,
+      "variant": "lift_opening",
+      "horizon": 1,
+      "position_effect_error_cm": 0.7362457816299217,
+      "actual_position_effect_cm": 0.7077972743185303,
+      "predicted_position_effect_cm": 0.7361960411071777,
+      "contact_effect_error": 0.04930221085669473,
+      "initial_visual_xyz_error_cm": 0.571307858522506
+    },
+    {
+      "scene": 82746,
+      "variant": "lift_opening",
+      "horizon": 4,
+      "position_effect_error_cm": 0.651776410882799,
+      "actual_position_effect_cm": 2.9339829761055447,
+      "predicted_position_effect_cm": 3.1172990798950195,
+      "contact_effect_error": 0.0014990959352871869,
+      "initial_visual_xyz_error_cm": 0.571307858522506
+    },
+    {
+      "scene": 82746,
+      "variant": "lift_opening",
+      "horizon": 8,
+      "position_effect_error_cm": 0.644576629274296,
+      "actual_position_effect_cm": 4.428698591260821,
+      "predicted_position_effect_cm": 4.498368263244629,
+      "contact_effect_error": 0.001630955956291776,
+      "initial_visual_xyz_error_cm": 0.571307858522506
+    },
+    {
+      "scene": 82746,
+      "variant": "suppressed_closure",
+      "horizon": 1,
+      "position_effect_error_cm": 0.008740515934729517,
+      "actual_position_effect_cm": 0.0013204865968878014,
+      "predicted_position_effect_cm": 0.007574168033897877,
+      "contact_effect_error": 2.6939854554560347e-06,
+      "initial_visual_xyz_error_cm": 0.45252691548018276
+    },
+    {
+      "scene": 82746,
+      "variant": "suppressed_closure",
+      "horizon": 4,
+      "position_effect_error_cm": 0.1109871729194452,
+      "actual_position_effect_cm": 0.01712680460309127,
+      "predicted_position_effect_cm": 0.09579091519117355,
+      "contact_effect_error": 9.564724102043935e-05,
+      "initial_visual_xyz_error_cm": 0.45252691548018276
+    },
+    {
+      "scene": 82746,
+      "variant": "suppressed_closure",
+      "horizon": 8,
+      "position_effect_error_cm": 1.0325899811646326,
+      "actual_position_effect_cm": 0.12551240847574993,
+      "predicted_position_effect_cm": 1.1580537557601929,
+      "contact_effect_error": 0.10567925984893616,
+      "initial_visual_xyz_error_cm": 0.45252691548018276
+    },
+    {
+      "scene": 84401,
+      "variant": "lowering_perturbation",
+      "horizon": 1,
+      "position_effect_error_cm": 0.17102819524648696,
+      "actual_position_effect_cm": 0.5057012566846145,
+      "predicted_position_effect_cm": 0.45231199264526367,
+      "contact_effect_error": 8.938004005661544e-05,
+      "initial_visual_xyz_error_cm": 0.2949604439033173
+    },
+    {
+      "scene": 84401,
+      "variant": "lowering_perturbation",
+      "horizon": 4,
+      "position_effect_error_cm": 0.23667381825550854,
+      "actual_position_effect_cm": 0.5964818814521277,
+      "predicted_position_effect_cm": 0.6287412643432617,
+      "contact_effect_error": 7.77247272102007e-05,
+      "initial_visual_xyz_error_cm": 0.2949604439033173
+    },
+    {
+      "scene": 84401,
+      "variant": "lowering_perturbation",
+      "horizon": 8,
+      "position_effect_error_cm": 0.2767778808472386,
+      "actual_position_effect_cm": 0.001966420433277556,
+      "predicted_position_effect_cm": 0.2759382426738739,
+      "contact_effect_error": 2.7695213551245008e-05,
+      "initial_visual_xyz_error_cm": 0.2949604439033173
+    },
+    {
+      "scene": 84401,
+      "variant": "transport_opening",
+      "horizon": 1,
+      "position_effect_error_cm": 3.7147274509012203,
+      "actual_position_effect_cm": 3.7780913389677333,
+      "predicted_position_effect_cm": 0.4063204526901245,
+      "contact_effect_error": 0.008605876437892826,
+      "initial_visual_xyz_error_cm": 0.5895229271433374
+    },
+    {
+      "scene": 84401,
+      "variant": "transport_opening",
+      "horizon": 4,
+      "position_effect_error_cm": 3.671275668058523,
+      "actual_position_effect_cm": 4.594983898512854,
+      "predicted_position_effect_cm": 3.014204502105713,
+      "contact_effect_error": 0.001654567764338329,
+      "initial_visual_xyz_error_cm": 0.5895229271433374
+    },
+    {
+      "scene": 84401,
+      "variant": "transport_opening",
+      "horizon": 8,
+      "position_effect_error_cm": 3.672760715897991,
+      "actual_position_effect_cm": 6.580949974111454,
+      "predicted_position_effect_cm": 5.785643100738525,
+      "contact_effect_error": 0.0014844865845589084,
+      "initial_visual_xyz_error_cm": 0.5895229271433374
+    },
+    {
+      "scene": 84674,
+      "variant": "lowering_perturbation",
+      "horizon": 1,
+      "position_effect_error_cm": 0.06949827460588116,
+      "actual_position_effect_cm": 0.226104716364219,
+      "predicted_position_effect_cm": 0.2226707935333252,
+      "contact_effect_error": 0.00017331008348264731,
+      "initial_visual_xyz_error_cm": 0.33222448233473834
+    },
+    {
+      "scene": 84674,
+      "variant": "lowering_perturbation",
+      "horizon": 4,
+      "position_effect_error_cm": 0.42837298510610367,
+      "actual_position_effect_cm": 0.7174186482081523,
+      "predicted_position_effect_cm": 0.36274245381355286,
+      "contact_effect_error": 4.020666650224788e-05,
+      "initial_visual_xyz_error_cm": 0.33222448233473834
+    },
+    {
+      "scene": 84674,
+      "variant": "lowering_perturbation",
+      "horizon": 8,
+      "position_effect_error_cm": 0.49466504188526705,
+      "actual_position_effect_cm": 0.006878876557874412,
+      "predicted_position_effect_cm": 0.48830005526542664,
+      "contact_effect_error": 6.437131924030837e-05,
+      "initial_visual_xyz_error_cm": 0.33222448233473834
+    },
+    {
+      "scene": 84674,
+      "variant": "suppressed_closure",
+      "horizon": 1,
+      "position_effect_error_cm": 0.014303625292449466,
+      "actual_position_effect_cm": 0.0003706780863993406,
+      "predicted_position_effect_cm": 0.014323177747428417,
+      "contact_effect_error": 3.272280840368088e-05,
+      "initial_visual_xyz_error_cm": 0.45415592813030986
+    },
+    {
+      "scene": 84674,
+      "variant": "suppressed_closure",
+      "horizon": 4,
+      "position_effect_error_cm": 0.08567598870850714,
+      "actual_position_effect_cm": 0.046458508828697176,
+      "predicted_position_effect_cm": 0.07296957820653915,
+      "contact_effect_error": 0.0003769438711363667,
+      "initial_visual_xyz_error_cm": 0.45415592813030986
+    },
+    {
+      "scene": 84674,
+      "variant": "suppressed_closure",
+      "horizon": 8,
+      "position_effect_error_cm": 1.252641763671936,
+      "actual_position_effect_cm": 0.11832049035010511,
+      "predicted_position_effect_cm": 1.3707022666931152,
+      "contact_effect_error": 0.13450617638106147,
+      "initial_visual_xyz_error_cm": 0.45415592813030986
+    },
+    {
+      "scene": 85377,
+      "variant": "lowering_perturbation",
+      "horizon": 1,
+      "position_effect_error_cm": 0.06201840491521672,
+      "actual_position_effect_cm": 0.1309836638837135,
+      "predicted_position_effect_cm": 0.11296415328979492,
+      "contact_effect_error": 4.314292952282509e-05,
+      "initial_visual_xyz_error_cm": 0.523000451721314
+    },
+    {
+      "scene": 85377,
+      "variant": "lowering_perturbation",
+      "horizon": 4,
+      "position_effect_error_cm": 0.2615169329868967,
+      "actual_position_effect_cm": 0.7474426246498255,
+      "predicted_position_effect_cm": 0.7836101651191711,
+      "contact_effect_error": 4.5343360397964716e-05,
+      "initial_visual_xyz_error_cm": 0.523000451721314
+    },
+    {
+      "scene": 85377,
+      "variant": "lowering_perturbation",
+      "horizon": 8,
+      "position_effect_error_cm": 0.2907081243184316,
+      "actual_position_effect_cm": 0.01279510764718264,
+      "predicted_position_effect_cm": 0.30048635601997375,
+      "contact_effect_error": 6.45820746285608e-05,
+      "initial_visual_xyz_error_cm": 0.523000451721314
+    },
+    {
+      "scene": 85377,
+      "variant": "suppressed_closure",
+      "horizon": 1,
+      "position_effect_error_cm": 0.0047571148262191545,
+      "actual_position_effect_cm": 0.0028921762250603096,
+      "predicted_position_effect_cm": 0.0027186076622456312,
+      "contact_effect_error": 2.2134963728603907e-06,
+      "initial_visual_xyz_error_cm": 0.5659583139709417
+    },
+    {
+      "scene": 85377,
+      "variant": "suppressed_closure",
+      "horizon": 4,
+      "position_effect_error_cm": 0.10943741993039713,
+      "actual_position_effect_cm": 0.044003065516552066,
+      "predicted_position_effect_cm": 0.0711865946650505,
+      "contact_effect_error": 1.9127578525512945e-05,
+      "initial_visual_xyz_error_cm": 0.5659583139709417
+    },
+    {
+      "scene": 85377,
+      "variant": "suppressed_closure",
+      "horizon": 8,
+      "position_effect_error_cm": 1.070137871231887,
+      "actual_position_effect_cm": 0.08567726641094273,
+      "predicted_position_effect_cm": 1.1548038721084595,
+      "contact_effect_error": 0.12272656797237384,
+      "initial_visual_xyz_error_cm": 0.5659583139709417
+    },
+    {
+      "scene": 85990,
+      "variant": "lowering_perturbation",
+      "horizon": 1,
+      "position_effect_error_cm": 0.23063901003634754,
+      "actual_position_effect_cm": 0.4131505394617773,
+      "predicted_position_effect_cm": 0.2343645840883255,
+      "contact_effect_error": 8.444055735405225e-05,
+      "initial_visual_xyz_error_cm": 0.4038728366739852
+    },
+    {
+      "scene": 85990,
+      "variant": "lowering_perturbation",
+      "horizon": 4,
+      "position_effect_error_cm": 0.5670808809839697,
+      "actual_position_effect_cm": 0.6416450897345624,
+      "predicted_position_effect_cm": 0.22604255378246307,
+      "contact_effect_error": 2.1533574605806887e-05,
+      "initial_visual_xyz_error_cm": 0.4038728366739852
+    },
+    {
+      "scene": 85990,
+      "variant": "lowering_perturbation",
+      "horizon": 8,
+      "position_effect_error_cm": 0.7771278417571033,
+      "actual_position_effect_cm": 0.0010730336661040805,
+      "predicted_position_effect_cm": 0.776077926158905,
+      "contact_effect_error": 2.06482633681541e-05,
+      "initial_visual_xyz_error_cm": 0.4038728366739852
+    },
+    {
+      "scene": 85990,
+      "variant": "transport_opening",
+      "horizon": 1,
+      "position_effect_error_cm": 3.849764054856534,
+      "actual_position_effect_cm": 3.9994532230649265,
+      "predicted_position_effect_cm": 0.9122068285942078,
+      "contact_effect_error": 0.006392429679787408,
+      "initial_visual_xyz_error_cm": 0.44857390878987496
+    },
+    {
+      "scene": 85990,
+      "variant": "transport_opening",
+      "horizon": 4,
+      "position_effect_error_cm": 3.774799566815538,
+      "actual_position_effect_cm": 5.219490096848113,
+      "predicted_position_effect_cm": 3.563614845275879,
+      "contact_effect_error": 0.0026068635541681338,
+      "initial_visual_xyz_error_cm": 0.44857390878987496
+    },
+    {
+      "scene": 85990,
+      "variant": "transport_opening",
+      "horizon": 8,
+      "position_effect_error_cm": 3.7338937867067314,
+      "actual_position_effect_cm": 7.142434830325922,
+      "predicted_position_effect_cm": 6.251461982727051,
+      "contact_effect_error": 0.0028064930109697648,
+      "initial_visual_xyz_error_cm": 0.44857390878987496
+    },
+    {
+      "scene": 86049,
+      "variant": "lift_opening",
+      "horizon": 1,
+      "position_effect_error_cm": 0.6817475872063719,
+      "actual_position_effect_cm": 0.5834893396483066,
+      "predicted_position_effect_cm": 0.6595044136047363,
+      "contact_effect_error": 0.08654296747408807,
+      "initial_visual_xyz_error_cm": 0.40696619598707295
+    },
+    {
+      "scene": 86049,
+      "variant": "lift_opening",
+      "horizon": 4,
+      "position_effect_error_cm": 0.6515811257717744,
+      "actual_position_effect_cm": 2.7377397858607893,
+      "predicted_position_effect_cm": 3.039196729660034,
+      "contact_effect_error": 0.0012160490447665022,
+      "initial_visual_xyz_error_cm": 0.40696619598707295
+    },
+    {
+      "scene": 86049,
+      "variant": "lift_opening",
+      "horizon": 8,
+      "position_effect_error_cm": 0.691782669071436,
+      "actual_position_effect_cm": 4.240941189900174,
+      "predicted_position_effect_cm": 4.604031562805176,
+      "contact_effect_error": 0.0011560240942950866,
+      "initial_visual_xyz_error_cm": 0.40696619598707295
+    },
+    {
+      "scene": 86049,
+      "variant": "suppressed_closure",
+      "horizon": 1,
+      "position_effect_error_cm": 0.025086041213358386,
+      "actual_position_effect_cm": 0.0,
+      "predicted_position_effect_cm": 0.025086041539907455,
+      "contact_effect_error": 1.806873873041089e-05,
+      "initial_visual_xyz_error_cm": 0.45845835110652594
+    },
+    {
+      "scene": 86049,
+      "variant": "suppressed_closure",
+      "horizon": 4,
+      "position_effect_error_cm": 0.16761236810854244,
+      "actual_position_effect_cm": 0.11445238781184551,
+      "predicted_position_effect_cm": 0.13168466091156006,
+      "contact_effect_error": 0.0001412386036463431,
+      "initial_visual_xyz_error_cm": 0.45845835110652594
+    },
+    {
+      "scene": 86049,
+      "variant": "suppressed_closure",
+      "horizon": 8,
+      "position_effect_error_cm": 0.8432919017970306,
+      "actual_position_effect_cm": 2.137883270186234,
+      "predicted_position_effect_cm": 1.8653439283370972,
+      "contact_effect_error": 0.0027194967969990103,
+      "initial_visual_xyz_error_cm": 0.45845835110652594
+    },
+    {
+      "scene": 87982,
+      "variant": "lift_opening",
+      "horizon": 1,
+      "position_effect_error_cm": 0.21700845168143254,
+      "actual_position_effect_cm": 0.16340358301049157,
+      "predicted_position_effect_cm": 0.20036646723747253,
+      "contact_effect_error": 0.1278392399350802,
+      "initial_visual_xyz_error_cm": 0.4694408846521154
+    },
+    {
+      "scene": 87982,
+      "variant": "lift_opening",
+      "horizon": 4,
+      "position_effect_error_cm": 0.42988880632614324,
+      "actual_position_effect_cm": 2.4348979658969956,
+      "predicted_position_effect_cm": 2.7307393550872803,
+      "contact_effect_error": 0.00046734108157882776,
+      "initial_visual_xyz_error_cm": 0.4694408846521154
+    },
+    {
+      "scene": 87982,
+      "variant": "lift_opening",
+      "horizon": 8,
+      "position_effect_error_cm": 0.5089915140211899,
+      "actual_position_effect_cm": 4.1042323287617055,
+      "predicted_position_effect_cm": 4.561731815338135,
+      "contact_effect_error": 0.0007843424743138409,
+      "initial_visual_xyz_error_cm": 0.4694408846521154
+    },
+    {
+      "scene": 87982,
+      "variant": "transport_opening",
+      "horizon": 1,
+      "position_effect_error_cm": 3.999638218011913,
+      "actual_position_effect_cm": 3.8516064635652394,
+      "predicted_position_effect_cm": 0.6753395795822144,
+      "contact_effect_error": 0.004829920226863275,
+      "initial_visual_xyz_error_cm": 0.5419628427402645
+    },
+    {
+      "scene": 87982,
+      "variant": "transport_opening",
+      "horizon": 4,
+      "position_effect_error_cm": 3.9640032755913963,
+      "actual_position_effect_cm": 4.512562104080075,
+      "predicted_position_effect_cm": 3.2791316509246826,
+      "contact_effect_error": 0.001251592040110457,
+      "initial_visual_xyz_error_cm": 0.5419628427402645
+    },
+    {
+      "scene": 87982,
+      "variant": "transport_opening",
+      "horizon": 8,
+      "position_effect_error_cm": 3.9460986948575383,
+      "actual_position_effect_cm": 6.51868333148387,
+      "predicted_position_effect_cm": 6.084568023681641,
+      "contact_effect_error": 0.0010579083802137272,
+      "initial_visual_xyz_error_cm": 0.5419628427402645
+    },
+    {
+      "scene": 89127,
+      "variant": "lift_opening",
+      "horizon": 1,
+      "position_effect_error_cm": 0.8326905509997133,
+      "actual_position_effect_cm": 0.4219374048186837,
+      "predicted_position_effect_cm": 0.9115616083145142,
+      "contact_effect_error": 0.37964064348489046,
+      "initial_visual_xyz_error_cm": 0.4364600595870104
+    },
+    {
+      "scene": 89127,
+      "variant": "lift_opening",
+      "horizon": 4,
+      "position_effect_error_cm": 0.858247150189952,
+      "actual_position_effect_cm": 2.61068561432073,
+      "predicted_position_effect_cm": 3.351043224334717,
+      "contact_effect_error": 0.0004016917049132947,
+      "initial_visual_xyz_error_cm": 0.4364600595870104
+    },
+    {
+      "scene": 89127,
+      "variant": "lift_opening",
+      "horizon": 8,
+      "position_effect_error_cm": 0.8994477969782259,
+      "actual_position_effect_cm": 4.243108838472644,
+      "predicted_position_effect_cm": 4.828751564025879,
+      "contact_effect_error": 0.0009226191111035101,
+      "initial_visual_xyz_error_cm": 0.4364600595870104
+    },
+    {
+      "scene": 89127,
+      "variant": "transport_opening",
+      "horizon": 1,
+      "position_effect_error_cm": 0.14247390304482555,
+      "actual_position_effect_cm": 0.04523679735470454,
+      "predicted_position_effect_cm": 0.15409445762634277,
+      "contact_effect_error": 0.010631242815482741,
+      "initial_visual_xyz_error_cm": 0.6858616524613106
+    },
+    {
+      "scene": 89127,
+      "variant": "transport_opening",
+      "horizon": 4,
+      "position_effect_error_cm": 3.869480243088113,
+      "actual_position_effect_cm": 3.926696442872777,
+      "predicted_position_effect_cm": 2.3562989234924316,
+      "contact_effect_error": 0.0013052583220390563,
+      "initial_visual_xyz_error_cm": 0.6858616524613106
+    },
+    {
+      "scene": 89127,
+      "variant": "transport_opening",
+      "horizon": 8,
+      "position_effect_error_cm": 3.790300284435765,
+      "actual_position_effect_cm": 5.585889547837179,
+      "predicted_position_effect_cm": 5.31192684173584,
+      "contact_effect_error": 0.0015560503673744581,
+      "initial_visual_xyz_error_cm": 0.6858616524613106
+    }
+  ],
+  "contact_no_action": [
+    {
+      "scene": 82746,
+      "variant": "lift_opening",
+      "horizon": 1,
+      "position_effect_error_cm": 0.7077972743185303,
+      "actual_position_effect_cm": 0.7077972743185303,
+      "predicted_position_effect_cm": 0.0,
+      "contact_effect_error": 0.16666666666666666,
+      "initial_visual_xyz_error_cm": 1.4969629519832044
+    },
+    {
+      "scene": 82746,
+      "variant": "lift_opening",
+      "horizon": 4,
+      "position_effect_error_cm": 2.9339829761055447,
+      "actual_position_effect_cm": 2.9339829761055447,
+      "predicted_position_effect_cm": 0.0,
+      "contact_effect_error": 0.16666666666666666,
+      "initial_visual_xyz_error_cm": 1.4969629519832044
+    },
+    {
+      "scene": 82746,
+      "variant": "lift_opening",
+      "horizon": 8,
+      "position_effect_error_cm": 4.428698591260821,
+      "actual_position_effect_cm": 4.428698591260821,
+      "predicted_position_effect_cm": 0.0,
+      "contact_effect_error": 0.16666666666666666,
+      "initial_visual_xyz_error_cm": 1.4969629519832044
+    },
+    {
+      "scene": 82746,
+      "variant": "suppressed_closure",
+      "horizon": 1,
+      "position_effect_error_cm": 0.0013204865968878014,
+      "actual_position_effect_cm": 0.0013204865968878014,
+      "predicted_position_effect_cm": 0.0,
+      "contact_effect_error": 0.0,
+      "initial_visual_xyz_error_cm": 0.4659522260561256
+    },
+    {
+      "scene": 82746,
+      "variant": "suppressed_closure",
+      "horizon": 4,
+      "position_effect_error_cm": 0.01712680460309127,
+      "actual_position_effect_cm": 0.01712680460309127,
+      "predicted_position_effect_cm": 0.0,
+      "contact_effect_error": 0.0,
+      "initial_visual_xyz_error_cm": 0.4659522260561256
+    },
+    {
+      "scene": 82746,
+      "variant": "suppressed_closure",
+      "horizon": 8,
+      "position_effect_error_cm": 0.12551240847574993,
+      "actual_position_effect_cm": 0.12551240847574993,
+      "predicted_position_effect_cm": 0.0,
+      "contact_effect_error": 0.0,
+      "initial_visual_xyz_error_cm": 0.4659522260561256
+    },
+    {
+      "scene": 84401,
+      "variant": "lowering_perturbation",
+      "horizon": 1,
+      "position_effect_error_cm": 0.5057012566846145,
+      "actual_position_effect_cm": 0.5057012566846145,
+      "predicted_position_effect_cm": 0.0,
+      "contact_effect_error": 0.0,
+      "initial_visual_xyz_error_cm": 0.2815496621021181
+    },
+    {
+      "scene": 84401,
+      "variant": "lowering_perturbation",
+      "horizon": 4,
+      "position_effect_error_cm": 0.5964818814521277,
+      "actual_position_effect_cm": 0.5964818814521277,
+      "predicted_position_effect_cm": 0.0,
+      "contact_effect_error": 0.0,
+      "initial_visual_xyz_error_cm": 0.2815496621021181
+    },
+    {
+      "scene": 84401,
+      "variant": "lowering_perturbation",
+      "horizon": 8,
+      "position_effect_error_cm": 0.001966420433277556,
+      "actual_position_effect_cm": 0.001966420433277556,
+      "predicted_position_effect_cm": 0.0,
+      "contact_effect_error": 0.0,
+      "initial_visual_xyz_error_cm": 0.2815496621021181
+    },
+    {
+      "scene": 84401,
+      "variant": "transport_opening",
+      "horizon": 1,
+      "position_effect_error_cm": 3.7780913389677333,
+      "actual_position_effect_cm": 3.7780913389677333,
+      "predicted_position_effect_cm": 0.0,
+      "contact_effect_error": 0.16666666666666666,
+      "initial_visual_xyz_error_cm": 0.6413007608608109
+    },
+    {
+      "scene": 84401,
+      "variant": "transport_opening",
+      "horizon": 4,
+      "position_effect_error_cm": 4.594983898512854,
+      "actual_position_effect_cm": 4.594983898512854,
+      "predicted_position_effect_cm": 0.0,
+      "contact_effect_error": 0.16666666666666666,
+      "initial_visual_xyz_error_cm": 0.6413007608608109
+    },
+    {
+      "scene": 84401,
+      "variant": "transport_opening",
+      "horizon": 8,
+      "position_effect_error_cm": 6.580949974111454,
+      "actual_position_effect_cm": 6.580949974111454,
+      "predicted_position_effect_cm": 0.0,
+      "contact_effect_error": 0.16666666666666666,
+      "initial_visual_xyz_error_cm": 0.6413007608608109
+    },
+    {
+      "scene": 84674,
+      "variant": "lowering_perturbation",
+      "horizon": 1,
+      "position_effect_error_cm": 0.226104716364219,
+      "actual_position_effect_cm": 0.226104716364219,
+      "predicted_position_effect_cm": 0.0,
+      "contact_effect_error": 0.0,
+      "initial_visual_xyz_error_cm": 0.31634662926487134
+    },
+    {
+      "scene": 84674,
+      "variant": "lowering_perturbation",
+      "horizon": 4,
+      "position_effect_error_cm": 0.7174186482081523,
+      "actual_position_effect_cm": 0.7174186482081523,
+      "predicted_position_effect_cm": 0.0,
+      "contact_effect_error": 0.0,
+      "initial_visual_xyz_error_cm": 0.31634662926487134
+    },
+    {
+      "scene": 84674,
+      "variant": "lowering_perturbation",
+      "horizon": 8,
+      "position_effect_error_cm": 0.006878876557874412,
+      "actual_position_effect_cm": 0.006878876557874412,
+      "predicted_position_effect_cm": 0.0,
+      "contact_effect_error": 0.0,
+      "initial_visual_xyz_error_cm": 0.31634662926487134
+    },
+    {
+      "scene": 84674,
+      "variant": "suppressed_closure",
+      "horizon": 1,
+      "position_effect_error_cm": 0.0003706780863993406,
+      "actual_position_effect_cm": 0.0003706780863993406,
+      "predicted_position_effect_cm": 0.0,
+      "contact_effect_error": 0.0,
+      "initial_visual_xyz_error_cm": 0.46028730122274303
+    },
+    {
+      "scene": 84674,
+      "variant": "suppressed_closure",
+      "horizon": 4,
+      "position_effect_error_cm": 0.046458508828697176,
+      "actual_position_effect_cm": 0.046458508828697176,
+      "predicted_position_effect_cm": 0.0,
+      "contact_effect_error": 0.0,
+      "initial_visual_xyz_error_cm": 0.46028730122274303
+    },
+    {
+      "scene": 84674,
+      "variant": "suppressed_closure",
+      "horizon": 8,
+      "position_effect_error_cm": 0.11832049035010511,
+      "actual_position_effect_cm": 0.11832049035010511,
+      "predicted_position_effect_cm": 0.0,
+      "contact_effect_error": 0.0,
+      "initial_visual_xyz_error_cm": 0.46028730122274303
+    },
+    {
+      "scene": 85377,
+      "variant": "lowering_perturbation",
+      "horizon": 1,
+      "position_effect_error_cm": 0.1309836638837135,
+      "actual_position_effect_cm": 0.1309836638837135,
+      "predicted_position_effect_cm": 0.0,
+      "contact_effect_error": 0.0,
+      "initial_visual_xyz_error_cm": 4.377721483688357
+    },
+    {
+      "scene": 85377,
+      "variant": "lowering_perturbation",
+      "horizon": 4,
+      "position_effect_error_cm": 0.7474426246498255,
+      "actual_position_effect_cm": 0.7474426246498255,
+      "predicted_position_effect_cm": 0.0,
+      "contact_effect_error": 0.0,
+      "initial_visual_xyz_error_cm": 4.377721483688357
+    },
+    {
+      "scene": 85377,
+      "variant": "lowering_perturbation",
+      "horizon": 8,
+      "position_effect_error_cm": 0.01279510764718264,
+      "actual_position_effect_cm": 0.01279510764718264,
+      "predicted_position_effect_cm": 0.0,
+      "contact_effect_error": 0.0,
+      "initial_visual_xyz_error_cm": 4.377721483688357
+    },
+    {
+      "scene": 85377,
+      "variant": "suppressed_closure",
+      "horizon": 1,
+      "position_effect_error_cm": 0.0028921762250603096,
+      "actual_position_effect_cm": 0.0028921762250603096,
+      "predicted_position_effect_cm": 0.0,
+      "contact_effect_error": 0.0,
+      "initial_visual_xyz_error_cm": 0.5770594789323807
+    },
+    {
+      "scene": 85377,
+      "variant": "suppressed_closure",
+      "horizon": 4,
+      "position_effect_error_cm": 0.044003065516552066,
+      "actual_position_effect_cm": 0.044003065516552066,
+      "predicted_position_effect_cm": 0.0,
+      "contact_effect_error": 0.0,
+      "initial_visual_xyz_error_cm": 0.5770594789323807
+    },
+    {
+      "scene": 85377,
+      "variant": "suppressed_closure",
+      "horizon": 8,
+      "position_effect_error_cm": 0.08567726641094273,
+      "actual_position_effect_cm": 0.08567726641094273,
+      "predicted_position_effect_cm": 0.0,
+      "contact_effect_error": 0.0,
+      "initial_visual_xyz_error_cm": 0.5770594789323807
+    },
+    {
+      "scene": 85990,
+      "variant": "lowering_perturbation",
+      "horizon": 1,
+      "position_effect_error_cm": 0.4131505394617773,
+      "actual_position_effect_cm": 0.4131505394617773,
+      "predicted_position_effect_cm": 0.0,
+      "contact_effect_error": 0.0,
+      "initial_visual_xyz_error_cm": 0.4057223368295581
+    },
+    {
+      "scene": 85990,
+      "variant": "lowering_perturbation",
+      "horizon": 4,
+      "position_effect_error_cm": 0.6416450897345624,
+      "actual_position_effect_cm": 0.6416450897345624,
+      "predicted_position_effect_cm": 0.0,
+      "contact_effect_error": 0.0,
+      "initial_visual_xyz_error_cm": 0.4057223368295581
+    },
+    {
+      "scene": 85990,
+      "variant": "lowering_perturbation",
+      "horizon": 8,
+      "position_effect_error_cm": 0.0010730336661040805,
+      "actual_position_effect_cm": 0.0010730336661040805,
+      "predicted_position_effect_cm": 0.0,
+      "contact_effect_error": 0.0,
+      "initial_visual_xyz_error_cm": 0.4057223368295581
+    },
+    {
+      "scene": 85990,
+      "variant": "transport_opening",
+      "horizon": 1,
+      "position_effect_error_cm": 3.9994532230649265,
+      "actual_position_effect_cm": 3.9994532230649265,
+      "predicted_position_effect_cm": 0.0,
+      "contact_effect_error": 0.16666666666666666,
+      "initial_visual_xyz_error_cm": 0.5040111625538574
+    },
+    {
+      "scene": 85990,
+      "variant": "transport_opening",
+      "horizon": 4,
+      "position_effect_error_cm": 5.219490096848113,
+      "actual_position_effect_cm": 5.219490096848113,
+      "predicted_position_effect_cm": 0.0,
+      "contact_effect_error": 0.16666666666666666,
+      "initial_visual_xyz_error_cm": 0.5040111625538574
+    },
+    {
+      "scene": 85990,
+      "variant": "transport_opening",
+      "horizon": 8,
+      "position_effect_error_cm": 7.142434830325922,
+      "actual_position_effect_cm": 7.142434830325922,
+      "predicted_position_effect_cm": 0.0,
+      "contact_effect_error": 0.16666666666666666,
+      "initial_visual_xyz_error_cm": 0.5040111625538574
+    },
+    {
+      "scene": 86049,
+      "variant": "lift_opening",
+      "horizon": 1,
+      "position_effect_error_cm": 0.5834893396483066,
+      "actual_position_effect_cm": 0.5834893396483066,
+      "predicted_position_effect_cm": 0.0,
+      "contact_effect_error": 0.16666666666666666,
+      "initial_visual_xyz_error_cm": 0.36874149390649064
+    },
+    {
+      "scene": 86049,
+      "variant": "lift_opening",
+      "horizon": 4,
+      "position_effect_error_cm": 2.7377397858607893,
+      "actual_position_effect_cm": 2.7377397858607893,
+      "predicted_position_effect_cm": 0.0,
+      "contact_effect_error": 0.16666666666666666,
+      "initial_visual_xyz_error_cm": 0.36874149390649064
+    },
+    {
+      "scene": 86049,
+      "variant": "lift_opening",
+      "horizon": 8,
+      "position_effect_error_cm": 4.240941189900174,
+      "actual_position_effect_cm": 4.240941189900174,
+      "predicted_position_effect_cm": 0.0,
+      "contact_effect_error": 0.16666666666666666,
+      "initial_visual_xyz_error_cm": 0.36874149390649064
+    },
+    {
+      "scene": 86049,
+      "variant": "suppressed_closure",
+      "horizon": 1,
+      "position_effect_error_cm": 0.0,
+      "actual_position_effect_cm": 0.0,
+      "predicted_position_effect_cm": 0.0,
+      "contact_effect_error": 0.0,
+      "initial_visual_xyz_error_cm": 0.46270667581559555
+    },
+    {
+      "scene": 86049,
+      "variant": "suppressed_closure",
+      "horizon": 4,
+      "position_effect_error_cm": 0.11445238781184551,
+      "actual_position_effect_cm": 0.11445238781184551,
+      "predicted_position_effect_cm": 0.0,
+      "contact_effect_error": 0.0,
+      "initial_visual_xyz_error_cm": 0.46270667581559555
+    },
+    {
+      "scene": 86049,
+      "variant": "suppressed_closure",
+      "horizon": 8,
+      "position_effect_error_cm": 2.137883270186234,
+      "actual_position_effect_cm": 2.137883270186234,
+      "predicted_position_effect_cm": 0.0,
+      "contact_effect_error": 0.16666666666666666,
+      "initial_visual_xyz_error_cm": 0.46270667581559555
+    },
+    {
+      "scene": 87982,
+      "variant": "lift_opening",
+      "horizon": 1,
+      "position_effect_error_cm": 0.16340358301049157,
+      "actual_position_effect_cm": 0.16340358301049157,
+      "predicted_position_effect_cm": 0.0,
+      "contact_effect_error": 0.16666666666666666,
+      "initial_visual_xyz_error_cm": 0.7024105302120778
+    },
+    {
+      "scene": 87982,
+      "variant": "lift_opening",
+      "horizon": 4,
+      "position_effect_error_cm": 2.4348979658969956,
+      "actual_position_effect_cm": 2.4348979658969956,
+      "predicted_position_effect_cm": 0.0,
+      "contact_effect_error": 0.16666666666666666,
+      "initial_visual_xyz_error_cm": 0.7024105302120778
+    },
+    {
+      "scene": 87982,
+      "variant": "lift_opening",
+      "horizon": 8,
+      "position_effect_error_cm": 4.1042323287617055,
+      "actual_position_effect_cm": 4.1042323287617055,
+      "predicted_position_effect_cm": 0.0,
+      "contact_effect_error": 0.16666666666666666,
+      "initial_visual_xyz_error_cm": 0.7024105302120778
+    },
+    {
+      "scene": 87982,
+      "variant": "transport_opening",
+      "horizon": 1,
+      "position_effect_error_cm": 3.8516064635652394,
+      "actual_position_effect_cm": 3.8516064635652394,
+      "predicted_position_effect_cm": 0.0,
+      "contact_effect_error": 0.16666666666666666,
+      "initial_visual_xyz_error_cm": 0.7277599866806668
+    },
+    {
+      "scene": 87982,
+      "variant": "transport_opening",
+      "horizon": 4,
+      "position_effect_error_cm": 4.512562104080075,
+      "actual_position_effect_cm": 4.512562104080075,
+      "predicted_position_effect_cm": 0.0,
+      "contact_effect_error": 0.16666666666666666,
+      "initial_visual_xyz_error_cm": 0.7277599866806668
+    },
+    {
+      "scene": 87982,
+      "variant": "transport_opening",
+      "horizon": 8,
+      "position_effect_error_cm": 6.51868333148387,
+      "actual_position_effect_cm": 6.51868333148387,
+      "predicted_position_effect_cm": 0.0,
+      "contact_effect_error": 0.16666666666666666,
+      "initial_visual_xyz_error_cm": 0.7277599866806668
+    },
+    {
+      "scene": 89127,
+      "variant": "lift_opening",
+      "horizon": 1,
+      "position_effect_error_cm": 0.4219374048186837,
+      "actual_position_effect_cm": 0.4219374048186837,
+      "predicted_position_effect_cm": 0.0,
+      "contact_effect_error": 0.16666666666666666,
+      "initial_visual_xyz_error_cm": 0.8731541528037297
+    },
+    {
+      "scene": 89127,
+      "variant": "lift_opening",
+      "horizon": 4,
+      "position_effect_error_cm": 2.61068561432073,
+      "actual_position_effect_cm": 2.61068561432073,
+      "predicted_position_effect_cm": 0.0,
+      "contact_effect_error": 0.16666666666666666,
+      "initial_visual_xyz_error_cm": 0.8731541528037297
+    },
+    {
+      "scene": 89127,
+      "variant": "lift_opening",
+      "horizon": 8,
+      "position_effect_error_cm": 4.243108838472644,
+      "actual_position_effect_cm": 4.243108838472644,
+      "predicted_position_effect_cm": 0.0,
+      "contact_effect_error": 0.16666666666666666,
+      "initial_visual_xyz_error_cm": 0.8731541528037297
+    },
+    {
+      "scene": 89127,
+      "variant": "transport_opening",
+      "horizon": 1,
+      "position_effect_error_cm": 0.04523679735470454,
+      "actual_position_effect_cm": 0.04523679735470454,
+      "predicted_position_effect_cm": 0.0,
+      "contact_effect_error": 0.0,
+      "initial_visual_xyz_error_cm": 0.9892810436152234
+    },
+    {
+      "scene": 89127,
+      "variant": "transport_opening",
+      "horizon": 4,
+      "position_effect_error_cm": 3.926696442872777,
+      "actual_position_effect_cm": 3.926696442872777,
+      "predicted_position_effect_cm": 0.0,
+      "contact_effect_error": 0.16666666666666666,
+      "initial_visual_xyz_error_cm": 0.9892810436152234
+    },
+    {
+      "scene": 89127,
+      "variant": "transport_opening",
+      "horizon": 8,
+      "position_effect_error_cm": 5.585889547837179,
+      "actual_position_effect_cm": 5.585889547837179,
+      "predicted_position_effect_cm": 0.0,
+      "contact_effect_error": 0.16666666666666666,
+      "initial_visual_xyz_error_cm": 0.9892810436152234
+    }
+  ]
+}
