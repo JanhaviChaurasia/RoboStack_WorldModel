@@ -25,3 +25,7 @@ For headless GPU rendering on Linux servers, set `export MUJOCO_GL=egl` before r
 
 - **[Simulator Guide (`docs/SIMULATOR.md`)](docs/SIMULATOR.md)** — Local installation, interactive macOS and Linux playback, observation and action spaces, and offscreen rendering.
 - **Task and Data Specification ([`docs/SHARPA_BOX_STACKING.md`](docs/SHARPA_BOX_STACKING.md), [`docs/SHARPA_VARIED_BOXES.md`](docs/SHARPA_VARIED_BOXES.md))** — Scene generation, 25-DoF action semantics, support-graph tower scoring, and per-step contact labels.
+
+## Structured world-model release
+
+[Structured world-model release — 2.82 Mean boxes](releases/structured-wm-2.82/README.md)

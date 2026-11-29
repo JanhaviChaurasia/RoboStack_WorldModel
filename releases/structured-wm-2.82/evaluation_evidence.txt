@@ -1,0 +1,22 @@
+[INPUT SHA256] c1ad90d29347be86c5af3c0bcd9a1cb3dc504a1cc39bb9fc15b494fb47182495 experiments/task_aligned_planning/final_performance_benchmark/structured_wm/full_stack_belief_v1/20261127T004626Z/observation_model.pt
+[INPUT SHA256] 60baa529bcfd8dc2440b94ecbd7fb24b7182126cefe1ce7a0efd096fa5d241ba experiments/task_aligned_planning/final_performance_benchmark/structured_wm/object_centric_belief_v2/20261127T005510Z/measurement_head.pt
+[INPUT SHA256] 3605f5faab88017407a75778442b68dc14f6b234f5f2d4950e923a04a5a231bd experiments/task_aligned_planning/final_performance_benchmark/structured_wm/contact_mode_world_model_v1/20261127T031534Z/contact_hybrid.pt
+[INPUT SHA256] fc95041a43b98465973236429f629f2997f626478fe7fc40f095b109936eb4e0 experiments/task_aligned_planning/final_performance_benchmark/structured_wm/contact_mode_temporal_multistep_v1/20261127T044459Z/temporal_action_blind/2031/residual.pt
+[INPUT SHA256] 7f1290f6e662c1b2684fe525a3eeba8985d280d4eb32bbdd125be824e9828570 experiments/task_aligned_planning/final_performance_benchmark/structured_wm/learned_stack_verification_v1/20261128T010731Z_repair_20261128T010943Z/temporal_verifier.pt
+[INPUT SHA256] 8e1e0cea81ab55d0b2223ea28fa70c429227522f2543b98c43f3ae05048788f3 checkpoints/policy/df-smwm-c1-sigma04/policy.pt
+[INPUT SHA256] 26590118c9cb38e6af88248a3379c6622c89160d605d68e7d48f586527e821aa checkpoints/jepa/smwm-c3/model.pt
+[INPUT SHA256] 806baf20fe85e4e48a071e97625624ac704a4cb5c1b1a2a98f6384ab134fa965 dataset/goals/scripted-val300-every80/goals.npz
+[INPUT SHA256] 609f6d5c0cc5cc9a302acb91ec24b2661602327fe15e1aa5b87cf077de0d28f2 assets/sharpa-size-grasps.json
+[INPUT SHA256] 7a9335e7c2d2918e81bd3eea7cc11c056d4cdd0d1528b00afeb6ea59cb458ba9 assets/sharpa-mixed-grasps.json
+[TORCH] 2.14.0+cu130
+[CUDA] True
+[GPU] NVIDIA GeForce RTX 5060 Laptop GPU
+[WORKERS] 2 [GPU] 0
+[PASS] Archived action regression 952166 1800
+[PASS] Archived action regression 926033 1800
+[PASS] Both archived action trajectories reproduced
+[PASS] Only make_agent changed; original evaluator backed up
+[MEAN PEAK BOXES] 3.25
+[AGENT TIME RATIO] 0.029782937910146395
+[MEAN PEAK BOXES] 2.82
+[AGENT TIME RATIO] 0.14507790120869143

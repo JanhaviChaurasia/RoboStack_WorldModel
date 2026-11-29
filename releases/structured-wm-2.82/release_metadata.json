@@ -1,0 +1,30 @@
+{
+  "release": "structured-wm-2.82",
+  "method": {
+    "episodes": 900,
+    "mean_peak_boxes": 2.82,
+    "mean_final_count": 2.17,
+    "mean_agent_s": 3.6915555555555555,
+    "success": 0.20333333333333334
+  },
+  "baseline": {
+    "episodes": 900,
+    "mean_peak_boxes": 1.3788888888888888,
+    "mean_final_count": 1.14,
+    "mean_agent_s": 25.445333333333327,
+    "success": 0.015555555555555555
+  },
+  "agent_time_ratio": 0.14507790120869143,
+  "evaluation_directory": "experiments/official_structured_frozen/20261129T030408Z",
+  "sampling_seeds": [
+    0,
+    2,
+    3
+  ],
+  "scene_count": 300,
+  "horizon": 1795,
+  "target_count": 4,
+  "workers": 2,
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "archived_baseline_timing_provisional": true
+}

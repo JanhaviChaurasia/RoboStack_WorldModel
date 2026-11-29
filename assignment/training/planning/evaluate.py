@@ -63,6 +63,12 @@ def make_agent(kind, checkpoint, world_model, config):
     key = (kind, checkpoint, world_model, json.dumps(config, sort_keys=True))
     if key not in _worker:
         _worker.clear()
+        if kind == 'df' and config.get('planner') == 'structured_frozen':
+            if set(config) != {'planner'}:
+                raise ValueError('Unexpected structured agent config')
+            from assignment.training.planning.structured_agent import StructuredOfficialAgent
+            _worker[key] = StructuredOfficialAgent()
+            return _worker[key]
         from assignment.training.planning.agent import GoalPlanningAgent, LatentPolicyAgent
         kwargs = dict(config)
         planner = kwargs.pop('planner', 'baseline')

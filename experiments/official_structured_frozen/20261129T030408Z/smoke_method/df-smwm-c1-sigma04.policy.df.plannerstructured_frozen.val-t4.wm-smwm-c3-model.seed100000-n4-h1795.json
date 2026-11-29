@@ -1,0 +1,117 @@
+{
+ "code": "bf11f37e53369e7d00884bfb3803081516a82423-dirty",
+ "kind": "df",
+ "policy": "checkpoints/policy/df-smwm-c1-sigma04/policy.pt",
+ "world_model": "checkpoints/jepa/smwm-c3/model.pt",
+ "config": {
+  "planner": "structured_frozen"
+ },
+ "split": "val",
+ "goals": null,
+ "sample_seed": 0,
+ "seeds": [
+  100035,
+  100060
+ ],
+ "task": {
+  "target_count": 4,
+  "horizon": 1795,
+  "terminate_on_ground": false
+ },
+ "summary": {
+  "episodes": 4,
+  "success": 0.25,
+  "reached": {
+   "placed>=1": 1.0,
+   "placed>=2": 1.0,
+   "placed>=3": 0.75,
+   "placed>=4": 0.5
+  },
+  "max_placed_hist": {
+   "2": 1,
+   "3": 1,
+   "4": 2
+  },
+  "grasped": 1.0,
+  "lifted": 1.0,
+  "mean_steps_success": 1614.0,
+  "ground_fall_episodes": 0.0,
+  "mean_max_placed": 3.25
+ },
+ "wall_s": 15.9,
+ "episodes": [
+  {
+   "scene_seed": 100035,
+   "success": false,
+   "steps": 1795,
+   "max_placed": 2,
+   "final_count": 2,
+   "first_placement_step": 417,
+   "ground_falls": 0,
+   "grasp_steps": 644,
+   "lifted_steps": 506,
+   "stage_steps": [
+    417,
+    1159
+   ],
+   "agent_s": 1.3,
+   "seconds": 6.9
+  },
+  {
+   "scene_seed": 100038,
+   "success": false,
+   "steps": 1795,
+   "max_placed": 4,
+   "final_count": 1,
+   "first_placement_step": 346,
+   "ground_falls": 0,
+   "grasp_steps": 797,
+   "lifted_steps": 626,
+   "stage_steps": [
+    346,
+    781,
+    1183,
+    1621
+   ],
+   "agent_s": 1.3,
+   "seconds": 7.4
+  },
+  {
+   "scene_seed": 100057,
+   "success": false,
+   "steps": 1795,
+   "max_placed": 3,
+   "final_count": 3,
+   "first_placement_step": 810,
+   "ground_falls": 0,
+   "grasp_steps": 669,
+   "lifted_steps": 547,
+   "stage_steps": [
+    810,
+    1145,
+    1502
+   ],
+   "agent_s": 2.2,
+   "seconds": 8.0
+  },
+  {
+   "scene_seed": 100060,
+   "success": true,
+   "steps": 1614,
+   "max_placed": 4,
+   "final_count": 4,
+   "first_placement_step": 422,
+   "ground_falls": 0,
+   "grasp_steps": 879,
+   "lifted_steps": 703,
+   "stage_steps": [
+    422,
+    733,
+    1173,
+    1605
+   ],
+   "agent_s": 1.1,
+   "seconds": 6.9
+  }
+ ]
+}

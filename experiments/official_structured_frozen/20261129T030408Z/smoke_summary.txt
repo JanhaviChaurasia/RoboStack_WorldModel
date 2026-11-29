@@ -1,0 +1,62 @@
+{
+  "method": {
+    "episodes": 4,
+    "mean_peak_boxes": 3.25,
+    "mean_final_count": 2.5,
+    "mean_agent_s": 1.475,
+    "reached": {
+      "1": 1.0,
+      "2": 1.0,
+      "3": 0.75,
+      "4": 0.5
+    },
+    "success": 0.25
+  },
+  "baseline": {
+    "episodes": 4,
+    "mean_peak_boxes": 2.0,
+    "mean_final_count": 1.5,
+    "mean_agent_s": 49.525,
+    "reached": {
+      "1": 1.0,
+      "2": 0.5,
+      "3": 0.25,
+      "4": 0.25
+    },
+    "success": 0.0
+  },
+  "agent_s_ratio": 0.029782937910146395,
+  "archived_baseline": false,
+  "per_seed": {
+    "0": {
+      "method": {
+        "episodes": 4,
+        "mean_peak_boxes": 3.25,
+        "mean_final_count": 2.5,
+        "mean_agent_s": 1.475,
+        "reached": {
+          "1": 1.0,
+          "2": 1.0,
+          "3": 0.75,
+          "4": 0.5
+        },
+        "success": 0.25
+      },
+      "baseline": {
+        "episodes": 4,
+        "mean_peak_boxes": 2.0,
+        "mean_final_count": 1.5,
+        "mean_agent_s": 49.525,
+        "reached": {
+          "1": 1.0,
+          "2": 0.5,
+          "3": 0.25,
+          "4": 0.25
+        },
+        "success": 0.0
+      }
+    }
+  }
+}
+[MEAN PEAK BOXES] 3.25
+[AGENT TIME RATIO] 0.029782937910146395
