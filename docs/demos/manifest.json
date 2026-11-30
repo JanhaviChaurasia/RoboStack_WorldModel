@@ -1,0 +1,32 @@
+[
+  {
+    "scene": 101310,
+    "peak": 4,
+    "final": 4,
+    "steps": 1575,
+    "success": true,
+    "video": "contactwm_scene_101310.mp4",
+    "reference_commit": "ef86596",
+    "matches_archived_evaluation": true
+  },
+  {
+    "scene": 102307,
+    "peak": 4,
+    "final": 4,
+    "steps": 1565,
+    "success": true,
+    "video": "contactwm_scene_102307.mp4",
+    "reference_commit": "ef86596",
+    "matches_archived_evaluation": true
+  },
+  {
+    "scene": 100057,
+    "peak": 3,
+    "final": 3,
+    "steps": 1795,
+    "success": false,
+    "video": "contactwm_scene_100057.mp4",
+    "reference_commit": "ef86596",
+    "matches_archived_evaluation": true
+  }
+]
