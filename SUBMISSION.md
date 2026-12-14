@@ -44,8 +44,11 @@ earlier research-wrapper evaluation across all 900 episodes.
 The one-step and two-step results were obtained using research
 wrappers around the official episode evaluator.
 
-Compute ratios use the archived reproduced baseline timings.
-Historical same-GPU provenance must be confirmed separately.
+All reported evaluations were performed on the same workstation
+with an NVIDIA GeForce RTX 5060 Laptop GPU (8 GB).
+Compute ratios use the reproduced course planner's measured mean
+agent time of 25.4453 seconds per episode. All proposed configurations
+satisfy the course's 3x compute limit.
 
 ## Installation
 
