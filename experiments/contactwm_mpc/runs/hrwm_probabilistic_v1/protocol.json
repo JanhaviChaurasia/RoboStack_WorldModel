@@ -1,0 +1,89 @@
+{
+  "folds": [
+    [
+      47097,
+      31172,
+      42206,
+      4408,
+      40615,
+      82188,
+      46244,
+      45901,
+      18855,
+      7363,
+      65876,
+      77109
+    ],
+    [
+      78257,
+      29611,
+      1177,
+      97853,
+      69623,
+      99756,
+      391,
+      95440,
+      79956,
+      70883,
+      74897,
+      39987
+    ],
+    [
+      64737,
+      24046,
+      34203,
+      52968,
+      72701,
+      59898,
+      66037,
+      42921,
+      85355,
+      27065,
+      39499
+    ],
+    [
+      5742,
+      14754,
+      86713,
+      56649,
+      4447,
+      86819,
+      241,
+      32719,
+      59180,
+      21909,
+      93809
+    ]
+  ],
+  "modes": {
+    "compact1": [
+      false,
+      1,
+      false
+    ],
+    "rich1": [
+      true,
+      1,
+      false
+    ],
+    "rich3": [
+      true,
+      3,
+      false
+    ],
+    "masked3": [
+      true,
+      3,
+      true
+    ]
+  },
+  "epochs": 60,
+  "source_index_sha256": "7d70fe4e1dcd031713a77a6cbee5a278217a6fd2d587cafb5f9cd305c643f036",
+  "script_sha256": "4fd93862b5f994c018d2e45b763566af22ffd37ff38aea7244277095f916a950",
+  "base_sha256": "778a739382c51caebdbd3bdf29e89e9e54ca87aec382caa56fe9aca5954da166",
+  "development_only": true,
+  "simulator": false,
+  "objective": "expected_max_conditional_mode_paths",
+  "rich_context": "local_8x14_full_bounds_filter; core+mean_command_history",
+  "physical_labels": "aggregate_and_set_position_supervision_only"
+}
