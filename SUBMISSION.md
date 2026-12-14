@@ -2,7 +2,7 @@
 
 CIS 6280 — Fall 2026, University of Pennsylvania
 
-**Authors:** Janhavi Chaurasia and Sumukh Shrote
+**Authors:** Janhavi Chaurasia, Sumukh Shrote and Yohan Vinu
 
 **Track:** Training
 
