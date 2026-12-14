@@ -1,0 +1,100 @@
+{
+ "complete": true,
+ "episodes": 900,
+ "independent_scenes": 300,
+ "sample_seeds": [
+  0,
+  2,
+  3
+ ],
+ "candidate": {
+  "episodes": 900,
+  "success": 0.18333333333333332,
+  "reached": {
+   "placed>=1": 0.9933333333333333,
+   "placed>=2": 0.92,
+   "placed>=3": 0.61,
+   "placed>=4": 0.21333333333333335
+  },
+  "max_placed_hist": {
+   "0": 6,
+   "1": 66,
+   "2": 279,
+   "3": 357,
+   "4": 192
+  },
+  "grasped": 1.0,
+  "lifted": 1.0,
+  "mean_steps_success": 1626.7636363636364,
+  "ground_fall_episodes": 0.12666666666666668,
+  "mean_max_placed": 2.736666666666667,
+  "mean_final_count": 2.15,
+  "mean_agent_s": 1.2473333333333332,
+  "four_final_rate": 0.18333333333333332,
+  "intervention_rate": 0.5133333333333333,
+  "mean_interventions": 0.64,
+  "mean_planning_s": 0.007029535612414798
+ },
+ "frozen_2_82": {
+  "episodes": 900,
+  "success": 0.20333333333333334,
+  "reached": {
+   "placed>=1": 0.9933333333333333,
+   "placed>=2": 0.9466666666666667,
+   "placed>=3": 0.6433333333333333,
+   "placed>=4": 0.23666666666666666
+  },
+  "max_placed_hist": {
+   "0": 6,
+   "1": 42,
+   "2": 273,
+   "3": 366,
+   "4": 213
+  },
+  "grasped": 1.0,
+  "lifted": 1.0,
+  "mean_steps_success": 1618.5901639344263,
+  "ground_fall_episodes": 0.12666666666666668,
+  "mean_max_placed": 2.82,
+  "mean_final_count": 2.17,
+  "mean_agent_s": 3.6915555555555555,
+  "four_final_rate": 0.20333333333333334
+ },
+ "paired_comparison": {
+  "max_placed": {
+   "gain": -0.08333333333333333,
+   "ci95": [
+    -0.15333333333333332,
+    -0.013333333333333334
+   ],
+   "higher": 29,
+   "lower": 51,
+   "equal": 220,
+   "independent_scenes": 300
+  },
+  "final_count": {
+   "gain": -0.02,
+   "ci95": [
+    -0.14,
+    0.1
+   ],
+   "higher": 44,
+   "lower": 54,
+   "equal": 202,
+   "independent_scenes": 300
+  },
+  "success": {
+   "gain": -0.02,
+   "ci95": [
+    -0.056666666666666664,
+    0.016666666666666666
+   ],
+   "higher": 13,
+   "lower": 19,
+   "equal": 268,
+   "independent_scenes": 300
+  }
+ },
+ "training": false,
+ "official_evaluation": true
+}

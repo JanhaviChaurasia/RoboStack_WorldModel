@@ -1,0 +1,123 @@
+{
+ "scene_seed": 79310,
+ "success": false,
+ "steps": 1795,
+ "max_placed": 3,
+ "final_count": 3,
+ "first_placement_step": 430,
+ "ground_falls": 0,
+ "grasp_steps": 702,
+ "lifted_steps": 568,
+ "stage_steps": [
+  430,
+  1361,
+  1729
+ ],
+ "agent_s": 1.2,
+ "seconds": 7.2,
+ "evaluation_arm": "expanded_220_d1_recovery",
+ "sample_seed": 0,
+ "decisions": [
+  {
+   "step": 503,
+   "observation_step": 500,
+   "remaining": 1292,
+   "stable": [
+    1
+   ],
+   "candidates": [
+    2,
+    3,
+    0
+   ],
+   "belief_sha256": "e6e4014a28ad6344c3983b747f48bee43ca86a89d48356bfd05032ad2949d549",
+   "generated_prefix": "41cdc401c7d09b5ec69d905dce17092c5026c4a27a7471f17aef2fa0d5731969",
+   "executed_prefix": "4872909078a096b98fad77991233af323c68931bdb5e3e8d39ba925ba7385a8f",
+   "priority": 1,
+   "raw_priority": 1,
+   "recovery_blocked": false,
+   "depth": 1,
+   "values": [
+    1.3861394337240198,
+    1.9238203425280516,
+    1.6852999648392144
+   ],
+   "per_model_values": [
+    [
+     1.1297395152359968,
+     1.4700892488239332,
+     1.1116376362391747
+    ],
+    [
+     1.4224912675330414,
+     2.0320554232865105,
+     2.0997084775270194
+    ],
+    [
+     1.806307129818015,
+     2.0903115757682826,
+     2.0529970293748194
+    ],
+    [
+     1.1860198223090266,
+     2.1028251222334804,
+     1.4768567162158432
+    ]
+   ],
+   "controller_stop": false,
+   "target": 3
+  },
+  {
+   "step": 687,
+   "observation_step": 685,
+   "remaining": 1108,
+   "stable": [
+    1
+   ],
+   "candidates": [
+    2,
+    3,
+    0
+   ],
+   "belief_sha256": "5bc15de0007ab79dd82eb618541fa97ca8cd40f6f14c217a798d5e57dd4dedfa",
+   "generated_prefix": "5da0c873c409e7a90ae5e1bbab153782808c42d7699193abfe75dded3cacfd21",
+   "executed_prefix": "ab8e6d7e3909a16b521524fe49a9718813c029941c2651da97c3aa9a2ec0ff17",
+   "priority": 0,
+   "raw_priority": 2,
+   "recovery_blocked": true,
+   "depth": 1,
+   "values": [
+    1.2169768029994883,
+    1.244030357747397,
+    1.3768048067438938
+   ],
+   "per_model_values": [
+    [
+     1.1039521265556687,
+     1.1160887759993785,
+     1.1054769683731138
+    ],
+    [
+     1.1764707723399623,
+     1.1314950509142363,
+     2.15485789887025
+    ],
+    [
+     1.4200016602582763,
+     1.3739670505194226,
+     1.1393414127407595
+    ],
+    [
+     1.1674826528440463,
+     1.3545705535565502,
+     1.1075429469914524
+    ]
+   ],
+   "controller_stop": false,
+   "target": 2
+  }
+ ],
+ "interventions": 1,
+ "planning_s": 0.004471838969038799,
+ "action_sha256": "d64a84cb0defe92e48308f44e6f41f51e82c884a7be1799643543608806d2997"
+}

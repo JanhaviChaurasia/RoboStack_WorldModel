@@ -1,0 +1,21 @@
+{
+ "scene_seed": 100038,
+ "success": false,
+ "steps": 1795,
+ "max_placed": 4,
+ "final_count": 1,
+ "first_placement_step": 346,
+ "ground_falls": 0,
+ "grasp_steps": 797,
+ "lifted_steps": 626,
+ "stage_steps": [
+  346,
+  781,
+  1183,
+  1621
+ ],
+ "agent_s": 1.3,
+ "seconds": 7.4,
+ "evaluation_arm": "nominal",
+ "sample_seed": 0
+}

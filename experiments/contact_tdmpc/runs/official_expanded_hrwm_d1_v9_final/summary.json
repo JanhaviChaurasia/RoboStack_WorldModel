@@ -1,0 +1,100 @@
+{
+ "complete": true,
+ "episodes": 900,
+ "independent_scenes": 300,
+ "sample_seeds": [
+  0,
+  2,
+  3
+ ],
+ "candidate": {
+  "episodes": 900,
+  "success": 0.20333333333333334,
+  "reached": {
+   "placed>=1": 0.9933333333333333,
+   "placed>=2": 0.9133333333333333,
+   "placed>=3": 0.6133333333333333,
+   "placed>=4": 0.24
+  },
+  "max_placed_hist": {
+   "0": 6,
+   "1": 72,
+   "2": 270,
+   "3": 336,
+   "4": 216
+  },
+  "grasped": 1.0,
+  "lifted": 1.0,
+  "mean_steps_success": 1622.360655737705,
+  "ground_fall_episodes": 0.11333333333333333,
+  "mean_max_placed": 2.76,
+  "mean_final_count": 2.2133333333333334,
+  "mean_agent_s": 1.2481111111111112,
+  "four_final_rate": 0.20333333333333334,
+  "intervention_rate": 0.5566666666666666,
+  "mean_interventions": 0.7066666666666667,
+  "mean_planning_s": 0.003414213579671923
+ },
+ "frozen_2_82": {
+  "episodes": 900,
+  "success": 0.20333333333333334,
+  "reached": {
+   "placed>=1": 0.9933333333333333,
+   "placed>=2": 0.9466666666666667,
+   "placed>=3": 0.6433333333333333,
+   "placed>=4": 0.23666666666666666
+  },
+  "max_placed_hist": {
+   "0": 6,
+   "1": 42,
+   "2": 273,
+   "3": 366,
+   "4": 213
+  },
+  "grasped": 1.0,
+  "lifted": 1.0,
+  "mean_steps_success": 1618.5901639344263,
+  "ground_fall_episodes": 0.12666666666666668,
+  "mean_max_placed": 2.82,
+  "mean_final_count": 2.17,
+  "mean_agent_s": 3.6915555555555555,
+  "four_final_rate": 0.20333333333333334
+ },
+ "paired_comparison": {
+  "max_placed": {
+   "gain": -0.06,
+   "ci95": [
+    -0.13333333333333333,
+    0.01008333333333212
+   ],
+   "higher": 36,
+   "lower": 49,
+   "equal": 215,
+   "independent_scenes": 300
+  },
+  "final_count": {
+   "gain": 0.043333333333333335,
+   "ci95": [
+    -0.07333333333333333,
+    0.16
+   ],
+   "higher": 48,
+   "lower": 51,
+   "equal": 201,
+   "independent_scenes": 300
+  },
+  "success": {
+   "gain": 0.0,
+   "ci95": [
+    -0.03666666666666667,
+    0.03666666666666667
+   ],
+   "higher": 14,
+   "lower": 14,
+   "equal": 272,
+   "independent_scenes": 300
+  }
+ },
+ "training": false,
+ "official_evaluation": true
+}

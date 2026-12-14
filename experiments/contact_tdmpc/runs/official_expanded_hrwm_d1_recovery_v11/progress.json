@@ -1,0 +1,13 @@
+{
+ "completed": 900,
+ "total": 900,
+ "sample_seed": 3,
+ "sample_completed": 300,
+ "candidate_peak": 2.8,
+ "candidate_final": 2.223333333333333,
+ "matched_baseline_peak": 2.82,
+ "matched_baseline_final": 2.17,
+ "peak_gain": -0.020000000000000018,
+ "final_gain": 0.05333333333333323,
+ "intervention_rate": 0.45
+}

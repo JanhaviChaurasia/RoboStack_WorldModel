@@ -1,0 +1,222 @@
+{
+ "seed": 79310,
+ "mode": "compact_d1",
+ "peak": 3,
+ "final": 3,
+ "result": {
+  "seed": 79310,
+  "variant": "nominal",
+  "max_placed": 3,
+  "final_count": 3,
+  "steps": 1795,
+  "stage_steps": [
+   430,
+   1361,
+   1729
+  ],
+  "success": false,
+  "agent_s": 1.307326061069034,
+  "controller_failed_grasps": 4,
+  "failed_grasp_events": [
+   {
+    "step": 645,
+    "object": 3,
+    "reason": "early_visual_lift_failure"
+   },
+   {
+    "step": 839,
+    "object": 2,
+    "reason": "lost_object"
+   },
+   {
+    "step": 919,
+    "object": 2,
+    "reason": "lost_object"
+   },
+   {
+    "step": 1015,
+    "object": 2,
+    "reason": "early_visual_lift_failure"
+   }
+  ],
+  "recoveries": 4,
+  "recovery_steps": [
+   686,
+   875,
+   958,
+   1054
+  ],
+  "failed_grasp_phase_ticks": 33,
+  "phase_ticks": {
+   "home": 160,
+   "clear": 39,
+   "approach": 196,
+   "descend": 226,
+   "close": 175,
+   "lift": 179,
+   "transport": 252,
+   "lower": 174,
+   "release": 90,
+   "retreat": 40,
+   "settle": 186,
+   "failed_grasp": 33,
+   "park": 45
+  },
+  "event_counts": {
+   "clear": 7,
+   "approach": 7,
+   "descend": 7,
+   "close": 7,
+   "lift": 7,
+   "transport": 5,
+   "lower": 3,
+   "release": 3,
+   "retreat": 3,
+   "settle": 6,
+   "placement_result": 6,
+   "select": 6,
+   "failed_grasp": 4,
+   "recovery": 4
+  },
+  "corrections": []
+ },
+ "decisions": [
+  {
+   "step": 503,
+   "observation_step": 500,
+   "remaining": 1292,
+   "stable": [
+    1
+   ],
+   "candidates": [
+    2,
+    3,
+    0
+   ],
+   "belief_sha256": "e6e4014a28ad6344c3983b747f48bee43ca86a89d48356bfd05032ad2949d549",
+   "generated_prefix": "41cdc401c7d09b5ec69d905dce17092c5026c4a27a7471f17aef2fa0d5731969",
+   "executed_prefix": "4872909078a096b98fad77991233af323c68931bdb5e3e8d39ba925ba7385a8f",
+   "priority": 1,
+   "depth": 1,
+   "values": [
+    -1000000000.0,
+    1.9238203425280516,
+    -1000000000.0
+   ],
+   "per_model_values": [
+    [
+     1.1297395152359968,
+     1.4700892488239332,
+     1.1116376362391747
+    ],
+    [
+     1.4224912675330414,
+     2.0320554232865105,
+     2.0997084775270194
+    ],
+    [
+     1.806307129818015,
+     2.0903115757682826,
+     2.0529970293748194
+    ],
+    [
+     1.1860198223090266,
+     2.1028251222334804,
+     1.4768567162158432
+    ]
+   ],
+   "controller_stop": false,
+   "target": 3
+  },
+  {
+   "step": 687,
+   "observation_step": 685,
+   "remaining": 1108,
+   "stable": [
+    1
+   ],
+   "candidates": [
+    2,
+    3,
+    0
+   ],
+   "belief_sha256": "5bc15de0007ab79dd82eb618541fa97ca8cd40f6f14c217a798d5e57dd4dedfa",
+   "generated_prefix": "5da0c873c409e7a90ae5e1bbab153782808c42d7699193abfe75dded3cacfd21",
+   "executed_prefix": "ab8e6d7e3909a16b521524fe49a9718813c029941c2651da97c3aa9a2ec0ff17",
+   "priority": 0,
+   "depth": 1,
+   "values": [
+    1.2169768029994883,
+    -1000000000.0,
+    -1000000000.0
+   ],
+   "per_model_values": [
+    [
+     1.1039521265556687,
+     1.1160887759993785,
+     1.1054769683731138
+    ],
+    [
+     1.1764707723399623,
+     1.1314950509142363,
+     2.15485789887025
+    ],
+    [
+     1.4200016602582763,
+     1.3739670505194226,
+     1.1393414127407595
+    ],
+    [
+     1.1674826528440463,
+     1.3545705535565502,
+     1.1075429469914524
+    ]
+   ],
+   "controller_stop": false,
+   "target": 2
+  }
+ ],
+ "interventions": 1,
+ "planning_s": 0.008578542998293415,
+ "action_sha256": "d64a84cb0defe92e48308f44e6f41f51e82c884a7be1799643543608806d2997",
+ "repair": "d1_recovery",
+ "repair_calls": [
+  {
+   "step": 503,
+   "stable": [
+    1
+   ],
+   "raw_priority": 1,
+   "repaired_priority": 1,
+   "values": [
+    1.3861394337240198,
+    1.9238203425280516,
+    1.6852999648392144
+   ],
+   "progress": [
+    0.20754818618297577,
+    0.5926898717880249,
+    0.41821834444999695
+   ]
+  },
+  {
+   "step": 687,
+   "stable": [
+    1
+   ],
+   "raw_priority": 2,
+   "repaired_priority": 0,
+   "values": [
+    1.2169768029994883,
+    1.244030357747397,
+    1.3768048067438938
+   ],
+   "progress": [
+    0.07741133123636246,
+    0.0636063665151596,
+    0.2237294316291809
+   ]
+  }
+ ],
+ "repair_planning_s": 0.008571190002840012
+}

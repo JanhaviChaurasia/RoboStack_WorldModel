@@ -1,0 +1,76 @@
+{
+ "seed": 7760,
+ "mode": "compact_d2",
+ "peak": 1,
+ "final": 1,
+ "result": {
+  "seed": 7760,
+  "variant": "nominal",
+  "max_placed": 1,
+  "final_count": 1,
+  "steps": 1795,
+  "stage_steps": [
+   1123
+  ],
+  "success": false,
+  "agent_s": 1.2667380619677715,
+  "controller_failed_grasps": 2,
+  "failed_grasp_events": [
+   {
+    "step": 250,
+    "object": 0,
+    "reason": "early_visual_lift_failure"
+   },
+   {
+    "step": 390,
+    "object": 0,
+    "reason": "early_visual_lift_failure"
+   }
+  ],
+  "recoveries": 3,
+  "recovery_steps": [
+   289,
+   430,
+   1194
+  ],
+  "failed_grasp_phase_ticks": 19,
+  "phase_ticks": {
+   "home": 160,
+   "clear": 34,
+   "approach": 166,
+   "descend": 207,
+   "close": 125,
+   "lift": 128,
+   "failed_grasp": 19,
+   "settle": 155,
+   "transport": 292,
+   "lower": 302,
+   "release": 90,
+   "retreat": 72,
+   "park": 45
+  },
+  "event_counts": {
+   "clear": 6,
+   "approach": 6,
+   "descend": 6,
+   "close": 5,
+   "lift": 5,
+   "failed_grasp": 2,
+   "settle": 5,
+   "placement_result": 5,
+   "recovery": 3,
+   "select": 5,
+   "transport": 3,
+   "lower": 3,
+   "release": 3,
+   "retreat": 3
+  },
+  "corrections": []
+ },
+ "decisions": [],
+ "interventions": 0,
+ "planning_s": 0.0,
+ "action_sha256": "c125d7132a7562665b855d4776eafcc239587f309f9e979af698fdf5f9c213bb",
+ "evaluation_arm": "expanded_220_d1",
+ "planning_depth_calls": []
+}

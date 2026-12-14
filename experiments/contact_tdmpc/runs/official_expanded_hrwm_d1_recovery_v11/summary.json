@@ -1,0 +1,138 @@
+{
+ "complete": true,
+ "episodes": 900,
+ "independent_scenes": 300,
+ "sample_seeds": [
+  0,
+  2,
+  3
+ ],
+ "candidate": {
+  "episodes": 900,
+  "success": 0.2,
+  "reached": {
+   "placed>=1": 0.9933333333333333,
+   "placed>=2": 0.93,
+   "placed>=3": 0.64,
+   "placed>=4": 0.23666666666666666
+  },
+  "max_placed_hist": {
+   "0": 6,
+   "1": 57,
+   "2": 261,
+   "3": 363,
+   "4": 213
+  },
+  "grasped": 1.0,
+  "lifted": 1.0,
+  "mean_steps_success": 1620.45,
+  "ground_fall_episodes": 0.10333333333333333,
+  "mean_max_placed": 2.8,
+  "mean_final_count": 2.223333333333333,
+  "mean_agent_s": 1.3222222222222222,
+  "four_final_rate": 0.2,
+  "intervention_rate": 0.45,
+  "mean_interventions": 0.5466666666666666,
+  "mean_planning_s": 0.0038729637118457404
+ },
+ "frozen_2_82": {
+  "episodes": 900,
+  "success": 0.20333333333333334,
+  "reached": {
+   "placed>=1": 0.9933333333333333,
+   "placed>=2": 0.9466666666666667,
+   "placed>=3": 0.6433333333333333,
+   "placed>=4": 0.23666666666666666
+  },
+  "max_placed_hist": {
+   "0": 6,
+   "1": 42,
+   "2": 273,
+   "3": 366,
+   "4": 213
+  },
+  "grasped": 1.0,
+  "lifted": 1.0,
+  "mean_steps_success": 1618.5901639344263,
+  "ground_fall_episodes": 0.12666666666666668,
+  "mean_max_placed": 2.82,
+  "mean_final_count": 2.17,
+  "mean_agent_s": 3.6915555555555555,
+  "four_final_rate": 0.20333333333333334
+ },
+ "paired_comparison": {
+  "max_placed": {
+   "gain": -0.02,
+   "ci95": [
+    -0.08666666666666667,
+    0.043333333333333335
+   ],
+   "higher": 33,
+   "lower": 37,
+   "equal": 230,
+   "independent_scenes": 300
+  },
+  "final_count": {
+   "gain": 0.05333333333333334,
+   "ci95": [
+    -0.06333333333333334,
+    0.17
+   ],
+   "higher": 43,
+   "lower": 42,
+   "equal": 215,
+   "independent_scenes": 300
+  },
+  "success": {
+   "gain": -0.0033333333333333335,
+   "ci95": [
+    -0.03666666666666667,
+    0.03
+   ],
+   "higher": 13,
+   "lower": 14,
+   "equal": 273,
+   "independent_scenes": 300
+  }
+ },
+ "paired_vs_expanded_d1": {
+  "max_placed": {
+   "gain": 0.04,
+   "ci95": [
+    0.0033333333333333335,
+    0.08
+   ],
+   "higher": 16,
+   "lower": 7,
+   "equal": 277,
+   "independent_scenes": 300
+  },
+  "final_count": {
+   "gain": 0.01,
+   "ci95": [
+    -0.04666666666666667,
+    0.06666666666666667
+   ],
+   "higher": 17,
+   "lower": 12,
+   "equal": 271,
+   "independent_scenes": 300
+  },
+  "success": {
+   "gain": -0.0033333333333333335,
+   "ci95": [
+    -0.01,
+    0.0
+   ],
+   "higher": 0,
+   "lower": 1,
+   "equal": 299,
+   "independent_scenes": 300
+  }
+ },
+ "recovery_blocks": 144,
+ "recovery_affected_episodes": 144,
+ "adaptive_benchmark": true,
+ "training": false,
+ "official_evaluation": true
+}

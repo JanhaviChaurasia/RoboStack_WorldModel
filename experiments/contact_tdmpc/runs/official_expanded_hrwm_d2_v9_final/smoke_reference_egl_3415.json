@@ -1,0 +1,159 @@
+{
+ "seed": 3415,
+ "mode": "compact_d2",
+ "peak": 4,
+ "final": 4,
+ "result": {
+  "seed": 3415,
+  "variant": "nominal",
+  "max_placed": 4,
+  "final_count": 4,
+  "steps": 1607,
+  "stage_steps": [
+   460,
+   784,
+   1129,
+   1598
+  ],
+  "success": true,
+  "agent_s": 1.1570969840104226,
+  "controller_failed_grasps": 0,
+  "failed_grasp_events": [],
+  "recoveries": 0,
+  "recovery_steps": [],
+  "failed_grasp_phase_ticks": 0,
+  "phase_ticks": {
+   "home": 160,
+   "clear": 20,
+   "approach": 136,
+   "descend": 204,
+   "close": 100,
+   "lift": 152,
+   "transport": 336,
+   "lower": 223,
+   "release": 120,
+   "retreat": 63,
+   "settle": 93
+  },
+  "event_counts": {
+   "clear": 4,
+   "approach": 4,
+   "descend": 4,
+   "close": 4,
+   "lift": 4,
+   "transport": 4,
+   "lower": 4,
+   "release": 4,
+   "retreat": 4,
+   "settle": 3,
+   "placement_result": 3,
+   "select": 3
+  },
+  "corrections": []
+ },
+ "decisions": [
+  {
+   "step": 529,
+   "observation_step": 525,
+   "remaining": 1266,
+   "stable": [
+    2
+   ],
+   "candidates": [
+    0,
+    1,
+    3
+   ],
+   "belief_sha256": "4ea88b7f962052bf9f3c027e31d18b88a934515ca1f54c0316fee9b200ee3143",
+   "generated_prefix": "8a581c467827d457d876b5337e437aad1144fa7da7617da88923913f1c8ffb99",
+   "executed_prefix": "cf883aa1e17a8983335393531d533fa15d6270f5e15d8e8fa01cdf9501628d39",
+   "priority": 0,
+   "depth": 2,
+   "values": [
+    3.0767051240697527,
+    2.449084406508865,
+    2.948114828739342
+   ],
+   "per_model_values": [
+    [
+     2.960312777360778,
+     2.098425491531361,
+     2.914973592948735
+    ],
+    [
+     3.1305389624154123,
+     2.6827242212227302,
+     3.0223940943912595
+    ],
+    [
+     3.154697923848855,
+     2.385316301825031,
+     2.690530091548408
+    ],
+    [
+     3.061270832653966,
+     2.6298716114563376,
+     3.1645615360689647
+    ]
+   ],
+   "controller_stop": false,
+   "target": 0
+  },
+  {
+   "step": 847,
+   "observation_step": 845,
+   "remaining": 948,
+   "stable": [
+    2,
+    0
+   ],
+   "candidates": [
+    1,
+    3
+   ],
+   "belief_sha256": "2071cf0e05ba73230d1e44b6ec7faa5d7c1b58b409da60670303877bdec5e969",
+   "generated_prefix": "06724062c7f3aba50c761831992382abdb2355148dcbbc46f31f8d0e0d5b418f",
+   "executed_prefix": "b043907d84b0e44907433e1f7eec1052b8a2daa1f15425d4e8ce98000c5b6b0c",
+   "priority": 0,
+   "depth": 1,
+   "values": [
+    3.158874980325345,
+    2.850233758383547
+   ],
+   "per_model_values": [
+    [
+     3.1062661529402247,
+     3.091060163686052
+    ],
+    [
+     3.1926951273111626,
+     2.644454523967579
+    ],
+    [
+     3.229309742001351,
+     2.72002132065827
+    ],
+    [
+     3.1072288990486414,
+     2.9453990252222866
+    ]
+   ],
+   "controller_stop": false,
+   "target": 1
+  }
+ ],
+ "interventions": 0,
+ "planning_s": 0.008799424016615376,
+ "action_sha256": "9bd4a4b9f118a2a66904c70d3b16b824158bf10052573376ce2a3a1005dd34b9",
+ "evaluation_arm": "expanded_220_d2",
+ "planning_depth_calls": [
+  {
+   "requested": 2,
+   "executed": 2
+  },
+  {
+   "requested": 1,
+   "executed": 1
+  }
+ ]
+}

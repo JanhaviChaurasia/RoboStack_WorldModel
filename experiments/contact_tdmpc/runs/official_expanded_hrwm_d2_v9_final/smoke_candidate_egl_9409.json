@@ -1,0 +1,22 @@
+{
+ "scene_seed": 9409,
+ "success": false,
+ "steps": 1795,
+ "max_placed": 1,
+ "final_count": 1,
+ "first_placement_step": 1569,
+ "ground_falls": 1,
+ "grasp_steps": 693,
+ "lifted_steps": 515,
+ "stage_steps": [
+  1569
+ ],
+ "agent_s": 1.1,
+ "seconds": 6.7,
+ "evaluation_arm": "expanded_220_d2",
+ "sample_seed": 0,
+ "decisions": [],
+ "interventions": 0,
+ "planning_s": 0.0,
+ "action_sha256": "adca1d76db06fa6e5b54951faa47998c32338d3897ed9b1a37122ff4a49ab984"
+}
