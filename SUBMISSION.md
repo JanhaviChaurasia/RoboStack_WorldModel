@@ -152,8 +152,7 @@ not an independent generalization test.
 
 ## AI use
 
-OpenAI ChatGPT assisted with research brainstorming, experimental
-design, implementation, debugging, terminal scripts, analysis and
+Generative AI assisted with implementation, debugging, terminal scripts, analysis and
 report preparation. Experiments were executed on the local workstation,
 and reported measurements come from saved evaluation artifacts.
 
