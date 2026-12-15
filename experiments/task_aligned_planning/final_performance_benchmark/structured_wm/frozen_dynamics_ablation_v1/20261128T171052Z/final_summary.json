@@ -1,0 +1,141 @@
+{
+  "scenes": [
+    953108,
+    961188,
+    924007,
+    988597,
+    927153,
+    960594,
+    956421,
+    961830,
+    981191,
+    906655,
+    933609,
+    956621,
+    956030,
+    901238,
+    907587,
+    998102,
+    978194,
+    993053,
+    901764,
+    939819,
+    964925,
+    978467,
+    936935,
+    908818,
+    953853,
+    935376,
+    938116,
+    952653,
+    935139,
+    958255
+  ],
+  "performance": {
+    "full_temporal": {
+      "episodes": 30,
+      "mean_height_cm": 16.295496769720128,
+      "median_height_cm": 15.497444424936628,
+      "mean_count": 2.3666666666666667,
+      "zero_stacks": 2,
+      "at_least_three": 14,
+      "full_stacks": 7
+    },
+    "backbone_only": {
+      "episodes": 30,
+      "mean_height_cm": 10.59776360195273,
+      "median_height_cm": 5.4991478297258425,
+      "mean_count": 1.5666666666666667,
+      "zero_stacks": 10,
+      "at_least_three": 9,
+      "full_stacks": 8
+    },
+    "no_action": {
+      "episodes": 30,
+      "mean_height_cm": 3.6324945924961383,
+      "median_height_cm": 0.0,
+      "mean_count": 0.5333333333333333,
+      "zero_stacks": 20,
+      "at_least_three": 2,
+      "full_stacks": 0
+    },
+    "measurement_persistence": {
+      "episodes": 30,
+      "mean_height_cm": 0.0,
+      "median_height_cm": 0.0,
+      "mean_count": 0.0,
+      "zero_stacks": 30,
+      "at_least_three": 0,
+      "full_stacks": 0
+    }
+  },
+  "paired": {
+    "temporal_residual_contribution": {
+      "mean_gain_cm": 5.697733167767401,
+      "ci95_cm": [
+        2.4323530248679535,
+        9.097105775609787
+      ],
+      "wins": 16,
+      "losses": 4,
+      "ties": 10,
+      "new_full_stacks": 0,
+      "lost_full_stacks": 1
+    },
+    "full_vs_no_action": {
+      "mean_gain_cm": 12.663002177223992,
+      "ci95_cm": [
+        9.11411110301548,
+        16.046257299204516
+      ],
+      "wins": 27,
+      "losses": 1,
+      "ties": 2,
+      "new_full_stacks": 7,
+      "lost_full_stacks": 0
+    },
+    "full_vs_measurement_persistence": {
+      "mean_gain_cm": 16.295496769720128,
+      "ci95_cm": [
+        12.979919857933282,
+        19.511702647346063
+      ],
+      "wins": 28,
+      "losses": 0,
+      "ties": 2,
+      "new_full_stacks": 7,
+      "lost_full_stacks": 0
+    },
+    "backbone_vs_no_action": {
+      "mean_gain_cm": 6.965269009456592,
+      "ci95_cm": [
+        3.682312939034646,
+        10.51434426855932
+      ],
+      "wins": 15,
+      "losses": 1,
+      "ties": 14,
+      "new_full_stacks": 8,
+      "lost_full_stacks": 0
+    },
+    "backbone_vs_persistence": {
+      "mean_gain_cm": 10.59776360195273,
+      "ci95_cm": [
+        6.665850125399803,
+        14.730006335296261
+      ],
+      "wins": 20,
+      "losses": 0,
+      "ties": 10,
+      "new_full_stacks": 8,
+      "lost_full_stacks": 0
+    }
+  },
+  "new_evaluation_episodes": 90,
+  "archived_episodes_reused": 30,
+  "new_training_runs": 0,
+  "verifier_and_guard_frozen": true,
+  "learned_grasp_enabled": false,
+  "official_metric": "final_stable_height_m",
+  "evaluation_note": "Matched ablations on previously evaluated fresh benchmark scenes; no model fitting."
+}
